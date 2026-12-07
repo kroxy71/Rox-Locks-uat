@@ -1,27 +1,27 @@
 {
  "version": 1,
  "start": 1000,
- "bankroll": 1620.45,
- "at_risk": 350,
- "updated": "2026-12-05T23:35:40Z",
+ "bankroll": 1746.15,
+ "at_risk": 0,
+ "updated": "2026-12-07T16:11:38Z",
  "record": {
-  "w": 71,
-  "l": 107,
+  "w": 79,
+  "l": 115,
   "p": 0
  },
  "public_record": {
-  "w": 86,
-  "l": 45,
+  "w": 95,
+  "l": 48,
   "p": 0
  },
- "public_bankroll": 799.57,
+ "public_bankroll": 787.52,
  "kingcap_record": {
-  "w": 12,
-  "l": 11,
+  "w": 16,
+  "l": 12,
   "p": 0
  },
- "kingcap_profit": -18.41,
- "note": "Deadline passed without KingCap's picks (11:00 AM ET); no expert or capper picks today. Already graded this morning (no pending bets). Placed 8 bets, $225 at risk: three NHL anytime-goal props (Lehkonen +180, Connor +135, Olofsson +230, edges 7-8%), longshot UCLA +530. No ML side cleared the strict filters (every edge under 2.5% with 2+ sources below the price), so both singles (North Texas, Canadiens) and both parlays (Stars+Georgia, Stars+Hurricanes) are lean fills; Indiana kept out of the parlays because the longshot is on UCLA. No NFL today (no TD prop). 6 public shadow bets from ScoresAndOdds. Wake Forest-Miami and Toledo-Buffalo had no edge (not bet).",
+ "kingcap_profit": 17.23,
+ "note": "Waiting for KingCap's picks (bets by 6:00 PM ET). Graded 8 Sunday bets (4-4, +$114.89): Cam Ward TD +500 and Isaiah Likely TD +260 hit, Cardinals ML +184 won, Broncos+Nuggets parlay won; Jaguars, Bengals+49ers parlay, DJ Moore TD and Burrow longshot lost. Public 4-2 (-$25.26). closing lines: 6 legs, 4 bets updated; all time beat 25, even 21, missed 19.",
  "bets": [
   {
    "id": "2026-11-08-1",
@@ -8533,8 +8533,14 @@
      "book": "DraftKings",
      "model_p": 0.391,
      "implied_p": 0.3704,
-     "status": "pending",
-     "result": ""
+     "status": "lost",
+     "result": "UTSA 39-38",
+     "close": {
+      "odds": 170,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "even"
     }
    ],
    "odds": 170,
@@ -8545,9 +8551,10 @@
    "edge": 0.0206,
    "sources": "Model 39.1% vs DraftKings +170 (37.0%); market no-vig 35.9%, Kalshi/Polymarket/ProphetX 35.4%, ESPN 51.9%, OddsShark UTSA by 4.4",
    "why": "Lean: best ML edge on the board (+2.1%) driven by ESPN's 52% projection, but Kalshi and OddsShark sit slightly under the price, so it misses the strict filter.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -25,
+   "result": "UTSA 39-38",
+   "clv": "even"
   },
   {
    "id": "2026-12-05-2",
@@ -8568,8 +8575,14 @@
      "book": "FanDuel",
      "model_p": 0.5517,
      "implied_p": 0.5327,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "Canadiens 4-2",
+     "close": {
+      "odds": -108,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
     }
    ],
    "odds": -114,
@@ -8580,9 +8593,10 @@
    "edge": 0.019,
    "sources": "Model 55.2% vs FanDuel -114 (53.3%); market 51.4%, Kalshi/Polymarket 51.0%, OddsShark MTL 2.99-2.92; goalies Jacob Fowler .913 vs Akira Schmid .887; sharp money on Montreal (43% bets, 76% money)",
    "why": "Lean: the goalie edge (Fowler over Schmid) and sharp money tilt a coin-flip line toward Montreal, but the market sources alone sit near 51%.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 21.93,
+   "result": "Canadiens 4-2",
+   "clv": "missed"
   },
   {
    "id": "2026-12-05-3",
@@ -8603,8 +8617,14 @@
      "book": "FanDuel",
      "model_p": 0.7568,
      "implied_p": 0.7895,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "Stars 5-2",
+     "close": {
+      "odds": -395,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "beat"
     },
     {
      "sp": "NCAAF",
@@ -8618,8 +8638,14 @@
      "book": "FanDuel",
      "model_p": 0.7169,
      "implied_p": 0.7826,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "Georgia 34-17",
+     "close": {
+      "odds": -298,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
     }
    ],
    "odds": -162,
@@ -8630,9 +8656,10 @@
    "edge": -0.0753,
    "sources": "Dallas model 75.7% (market 75.6%, Kalshi/Poly 77.1%, OddsShark Dallas by 2.0); Georgia model 71.7% (market 74.6%, Kalshi/Poly/ProphetX 74.6%, ESPN 66.6%, OddsShark 27.7-18.0); FanDuel -375 x -360",
    "why": "Lean: no leg cleared the edge bar today, so this pairs two of the day's most likely winners in different games (Indiana left out because the longshot is on UCLA).",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 15.46,
+   "result": "Stars 5-2; Georgia 34-17",
+   "clv": "even"
   },
   {
    "id": "2026-12-05-4",
@@ -8653,8 +8680,14 @@
      "book": "FanDuel",
      "model_p": 0.7568,
      "implied_p": 0.7895,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "Stars 5-2",
+     "close": {
+      "odds": -395,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "beat"
     },
     {
      "sp": "NHL",
@@ -8668,8 +8701,14 @@
      "book": "FanDuel",
      "model_p": 0.7098,
      "implied_p": 0.7403,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "Hurricanes 4-3",
+     "close": {
+      "odds": -258,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
     }
    ],
    "odds": -141,
@@ -8680,9 +8719,10 @@
    "edge": -0.0472,
    "sources": "Dallas model 75.7% (Oettinger .910 vs Lankinen .821); Carolina model 71.0% (market 71.0%, Kalshi/Poly 70.9%, OddsShark Carolina by 1.8); FanDuel -375 x -285",
    "why": "Lean: second pairing of the highest-probability sides in different games; the price runs slightly under fair, so it is a filler for the daily card.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 17.78,
+   "result": "Stars 5-2; Hurricanes 4-3",
+   "clv": "even"
   },
   {
    "id": "2026-12-05-5",
@@ -8704,8 +8744,8 @@
      "book": "FanDuel",
      "model_p": 0.4377,
      "implied_p": 0.3571,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "1 goal"
     }
    ],
    "odds": 180,
@@ -8716,9 +8756,9 @@
    "edge": 0.0806,
    "sources": "2.4 shots/G, 19 G in 28 GP; model 43.8% vs FanDuel +180 (35.7%); on Colorado's 2nd power-play unit (RotoWire)",
    "why": "Lehkonen has 19 goals in 28 games on a hot finishing rate, and the model rates him 8 points above the +180 price.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 45.0,
+   "result": "1 goal"
   },
   {
    "id": "2026-12-05-6",
@@ -8740,8 +8780,8 @@
      "book": "FanDuel",
      "model_p": 0.4975,
      "implied_p": 0.4255,
-     "status": "pending",
-     "result": ""
+     "status": "lost",
+     "result": "0 goals"
     }
    ],
    "odds": 135,
@@ -8752,9 +8792,9 @@
    "edge": 0.072,
    "sources": "4.1 shots/G, 22 G in 30 GP; model 49.7% vs FanDuel +135 (42.6%); top power-play unit; Vegas starter Carter Hart .887",
    "why": "Connor leads this slate in goals and shots, and the model has him close to a coin flip to score against a .887 goalie.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -25,
+   "result": "0 goals"
   },
   {
    "id": "2026-12-05-7",
@@ -8776,8 +8816,8 @@
      "book": "FanDuel",
      "model_p": 0.3729,
      "implied_p": 0.303,
-     "status": "pending",
-     "result": ""
+     "status": "lost",
+     "result": "0 goals"
     }
    ],
    "odds": 230,
@@ -8788,9 +8828,9 @@
    "edge": 0.0699,
    "sources": "2.3 shots/G, 10 G in 17 GP; model 37.3% vs FanDuel +230 (30.3%); top power-play unit with Eichel and Marner; Winnipeg starter Stuart Skinner .888",
    "why": "Olofsson finishes at a high rate on Vegas's top power play, and +230 prices him well below the model's 37%.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -25,
+   "result": "0 goals"
   },
   {
    "id": "2026-12-05-8",
@@ -8812,8 +8852,14 @@
      "book": "FanDuel",
      "model_p": 0.1563,
      "implied_p": 0.1587,
-     "status": "pending",
-     "result": ""
+     "status": "lost",
+     "result": "Indiana 31-21",
+     "close": {
+      "odds": 490,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "beat"
     }
    ],
    "odds": 530,
@@ -8824,9 +8870,10 @@
    "edge": -0.0024,
    "sources": "Model 15.6% x 6.30 = 0.98 expected return; market no-vig 16.0%, Kalshi/Polymarket 14.5%, ESPN 16.7%, OddsShark Indiana by 14.7; FanDuel +530 (best price, DraftKings +470)",
    "why": "The day's long shot with the best expected return (0.98, just above the 0.95 bar): UCLA at +530 at FanDuel, the best price on a 14-point underdog.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -50,
+   "result": "Indiana 31-21",
+   "clv": "beat"
   },
   {
    "id": "2026-12-05-k9",
@@ -8839,8 +8886,8 @@
      "sp": "NHL",
      "game": "Tampa Bay Lightning @ Ottawa Senators",
      "start": "2026-12-06T00:00Z",
-     "status": "pending",
-     "result": "",
+     "status": "won",
+     "result": "Senators 4-0",
      "kind": "ml",
      "sel": "Ottawa Senators ML",
      "team": "Ottawa Senators",
@@ -8848,7 +8895,13 @@
      "odds": -170,
      "book": "DraftKings",
      "model_p": 0.6046,
-     "implied_p": 0.6296
+     "implied_p": 0.6296,
+     "close": {
+      "odds": -170,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "even"
     }
    ],
    "odds": -170,
@@ -8859,9 +8912,10 @@
    "edge": -0.0251,
    "sources": "Market 60%, Kalshi/Polymarket 60% | KingCap Medium, 5 sites agree, 0 disagree",
    "why": "Model 60% vs DraftKings -170 (63%); KingCap confidence Medium.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 14.71,
+   "result": "Senators 4-0",
+   "clv": "even"
   },
   {
    "id": "2026-12-05-k10",
@@ -8874,8 +8928,8 @@
      "sp": "NHL",
      "game": "Toronto Maple Leafs @ Carolina Hurricanes",
      "start": "2026-12-06T00:00Z",
-     "status": "pending",
-     "result": "",
+     "status": "won",
+     "result": "Hurricanes 4-3",
      "kind": "ml",
      "sel": "Carolina Hurricanes ML",
      "team": "Carolina Hurricanes",
@@ -8883,7 +8937,13 @@
      "odds": -270,
      "book": "DraftKings",
      "model_p": 0.6983,
-     "implied_p": 0.7297
+     "implied_p": 0.7297,
+     "close": {
+      "odds": -258,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
     }
    ],
    "odds": -270,
@@ -8894,9 +8954,10 @@
    "edge": -0.0315,
    "sources": "Market 70%, Kalshi/Polymarket 70%, goalies Bussi 0.903 (Likely) vs Stolarz 0.907 (Confirmed) -0.4 pts | KingCap Medium, 5 sites agree, 0 disagree",
    "why": "Model 70% vs DraftKings -270 (73%); KingCap confidence Medium.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 9.26,
+   "result": "Hurricanes 4-3",
+   "clv": "missed"
   },
   {
    "id": "2026-12-05-k11",
@@ -8909,8 +8970,8 @@
      "sp": "NHL",
      "game": "Philadelphia Flyers @ Minnesota Wild",
      "start": "2026-12-06T01:00Z",
-     "status": "pending",
-     "result": "",
+     "status": "won",
+     "result": "Wild 2-1",
      "kind": "ml",
      "sel": "Minnesota Wild ML",
      "team": "Minnesota Wild",
@@ -8918,7 +8979,13 @@
      "odds": -198,
      "book": "DraftKings",
      "model_p": 0.6496,
-     "implied_p": 0.6644
+     "implied_p": 0.6644,
+     "close": {
+      "odds": -198,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "even"
     }
    ],
    "odds": -198,
@@ -8929,9 +8996,10 @@
    "edge": -0.0149,
    "sources": "Market 64%, Kalshi/Polymarket 64%, goalies Gustavsson 0.891 (Likely) vs Woll 0.888 (Confirmed) +0.9 pts | KingCap Medium, 4 sites agree, 1 disagree",
    "why": "Model 65% vs DraftKings -198 (66%); KingCap confidence Medium.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 12.63,
+   "result": "Wild 2-1",
+   "clv": "even"
   },
   {
    "id": "2026-12-05-k12",
@@ -8944,8 +9012,8 @@
      "sp": "NBA",
      "game": "Boston Celtics @ Detroit Pistons",
      "start": "2026-12-06T00:30Z",
-     "status": "pending",
-     "result": "",
+     "status": "won",
+     "result": "29 PRA (23/1/5)",
      "kind": "prop",
      "sel": "Payton Pritchard pra over 19.5",
      "player": "Payton Pritchard",
@@ -8967,9 +9035,9 @@
    "edge": -0.0322,
    "sources": "Prop no-vig 48% | KingCap High, 0 sites agree, 0 disagree",
    "why": "Model 48% vs DraftKings -104 (51%); KingCap confidence High.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 24.04,
+   "result": "29 PRA (23/1/5)"
   },
   {
    "id": "2026-12-05-k13",
@@ -8982,8 +9050,8 @@
      "sp": "NBA",
      "game": "Boston Celtics @ Detroit Pistons",
      "start": "2026-12-06T00:30Z",
-     "status": "pending",
-     "result": "",
+     "status": "lost",
+     "result": "5 rebounds",
      "kind": "prop",
      "sel": "Mitchell Robinson rebounds over 5.5",
      "player": "Mitchell Robinson",
@@ -9005,9 +9073,364 @@
    "edge": -0.0371,
    "sources": "Prop no-vig 54% | KingCap High, 0 sites agree, 0 disagree",
    "why": "Model 54% vs DraftKings -136 (58%); KingCap confidence High.",
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -25,
+   "result": "5 rebounds"
+  },
+  {
+   "id": "2026-12-06-1",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "ml",
+   "title": "Jaguars ML",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "ml",
+     "game": "Jacksonville Jaguars @ Chicago Bears",
+     "start": "2026-12-06T18:00Z",
+     "sel": "Jacksonville Jaguars ML",
+     "team": "Jacksonville Jaguars",
+     "opp": "Chicago Bears",
+     "odds": 148,
+     "book": "FanDuel",
+     "model_p": 0.4225,
+     "implied_p": 0.4032,
+     "status": "lost",
+     "result": "Bears 27-9",
+     "close": {
+      "odds": 151,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
+    }
+   ],
+   "odds": 148,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 37.0,
+   "model_p": 0.4225,
+   "edge": 0.0193,
+   "sources": "Market 39%, Kalshi/Poly/ProphetX 39%, ESPN 51%, OddsShark 44%; Dimers 39% (context); public 83% on Chicago",
+   "why": "Model 42% vs FanDuel +148 (40%); ESPN has it a coin flip (51% Jaguars) and OddsShark projects 22-20 Bears, closer than the line.",
+   "status": "lost",
+   "profit": -25,
+   "result": "Bears 27-9",
+   "clv": "missed"
+  },
+  {
+   "id": "2026-12-06-2",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "ml",
+   "title": "Cardinals ML",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "ml",
+     "game": "Philadelphia Eagles @ Arizona Cardinals",
+     "start": "2026-12-06T21:05Z",
+     "sel": "Arizona Cardinals ML",
+     "team": "Arizona Cardinals",
+     "opp": "Philadelphia Eagles",
+     "odds": 184,
+     "book": "FanDuel",
+     "model_p": 0.3786,
+     "implied_p": 0.3521,
+     "status": "won",
+     "result": "Cardinals 39-38",
+     "close": {
+      "odds": 171,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "beat"
+    }
+   ],
+   "odds": 184,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 46.0,
+   "model_p": 0.3786,
+   "edge": 0.0265,
+   "sources": "Market 34%, Kalshi/Poly/ProphetX 34%, ESPN 41%, OddsShark 50%; OddsShark projects ARI 20.1-19.9; public 92% on Philadelphia",
+   "why": "Model 38% vs FanDuel +184 (35%); OddsShark picks Arizona outright and ESPN gives them 41%, above the market's 34%.",
+   "status": "won",
+   "profit": 46.0,
+   "result": "Cardinals 39-38",
+   "clv": "beat"
+  },
+  {
+   "id": "2026-12-06-3",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "parlay",
+   "title": "2-leg ML parlay",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "ml",
+     "game": "Cincinnati Bengals @ Cleveland Browns",
+     "start": "2026-12-06T18:00Z",
+     "sel": "Cincinnati Bengals ML",
+     "team": "Cincinnati Bengals",
+     "opp": "Cleveland Browns",
+     "odds": -330,
+     "book": "FanDuel",
+     "model_p": 0.7581,
+     "implied_p": 0.7674,
+     "status": "lost",
+     "result": "Browns 27-10",
+     "close": {
+      "odds": -359,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "beat"
+    },
+    {
+     "sp": "NFL",
+     "kind": "ml",
+     "game": "San Francisco 49ers @ New York Giants",
+     "start": "2026-12-06T18:00Z",
+     "sel": "San Francisco 49ers ML",
+     "team": "San Francisco 49ers",
+     "opp": "New York Giants",
+     "odds": -370,
+     "book": "FanDuel",
+     "model_p": 0.7751,
+     "implied_p": 0.7872,
+     "status": "won",
+     "result": "49ers 33-23",
+     "close": {
+      "odds": -330,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
+    }
+   ],
+   "odds": -153,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 16.38,
+   "model_p": 0.5876,
+   "edge": -0.0166,
+   "sources": "Bengals: Market 74%, Kalshi/Poly/ProphetX 76%, ESPN 87%, OddsShark 65%; 49ers: Market 76%, Kalshi/Poly/ProphetX 76%, ESPN 84%, OddsShark 77%",
+   "why": "The only two sides with model_p above 65% and edge >= -1.5%: Bengals 76% and 49ers 78% (ESPN 87% and 84%).",
+   "status": "lost",
+   "profit": -25,
+   "result": "Browns 27-10; 49ers 33-23",
+   "clv": "even"
+  },
+  {
+   "id": "2026-12-06-4",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "parlay",
+   "title": "2-leg ML parlay",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "ml",
+     "game": "Miami Dolphins @ Denver Broncos",
+     "start": "2026-12-06T21:05Z",
+     "sel": "Denver Broncos ML",
+     "team": "Denver Broncos",
+     "opp": "Miami Dolphins",
+     "odds": -2500,
+     "book": "FanDuel",
+     "model_p": 0.8926,
+     "implied_p": 0.9615,
+     "status": "won",
+     "result": "Broncos 41-10",
+     "close": {
+      "odds": -1780,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
+    },
+    {
+     "sp": "NBA",
+     "kind": "ml",
+     "game": "Sacramento Kings @ Denver Nuggets",
+     "start": "2026-12-07T02:00Z",
+     "sel": "Denver Nuggets ML",
+     "team": "Denver Nuggets",
+     "opp": "Sacramento Kings",
+     "odds": -900,
+     "book": "FanDuel",
+     "model_p": 0.8464,
+     "implied_p": 0.9,
+     "status": "won",
+     "result": "Nuggets 115-102",
+     "close": {
+      "odds": -880,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
+    }
+   ],
+   "odds": -643,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 3.89,
+   "model_p": 0.7555,
+   "edge": -0.1099,
+   "sources": "Broncos: Market 93%, Kalshi/Poly/ProphetX 92%, ESPN 93%, OddsShark 85%; Nuggets: Market 86%, Kalshi/Poly/ProphetX 88%, ESPN 87%, OddsShark 85%",
+   "why": "Lean: daily-minimum fill with the two highest-probability sides on the board (Broncos 89%, Nuggets 85%), heavy chalk with a small payout.",
+   "status": "won",
+   "profit": 3.89,
+   "result": "Broncos 41-10; Nuggets 115-102",
+   "clv": "missed"
+  },
+  {
+   "id": "2026-12-06-5",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "prop",
+   "title": "DJ Moore anytime TD",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "atd",
+     "game": "Buffalo Bills @ New England Patriots",
+     "start": "2026-12-06T21:25Z",
+     "sel": "DJ Moore anytime TD",
+     "team": "Buffalo Bills",
+     "opp": "New England Patriots",
+     "player": "DJ Moore",
+     "odds": 250,
+     "book": "FanDuel",
+     "model_p": 0.363,
+     "implied_p": 0.2857,
+     "status": "lost",
+     "result": "0 TD (4 rec, 35 yds)"
+    }
+   ],
+   "odds": 250,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 62.5,
+   "model_p": 0.363,
+   "edge": 0.0773,
+   "sources": "Covers 0.47 TDs (37%), 4 TD in 9 G (2 in last 4) -> season 34%; model 36% vs FanDuel +250 (29%)",
+   "why": "Model 36% vs FanDuel +250 (29%): Covers projects 0.47 TDs and he has 4 scores in 9 games.",
+   "status": "lost",
+   "profit": -25,
+   "result": "0 TD (4 rec, 35 yds)"
+  },
+  {
+   "id": "2026-12-06-6",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "prop",
+   "title": "Cam Ward anytime TD",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "atd",
+     "game": "Washington Commanders @ Tennessee Titans",
+     "start": "2026-12-06T18:00Z",
+     "sel": "Cam Ward anytime TD",
+     "team": "Tennessee Titans",
+     "opp": "Washington Commanders",
+     "player": "Cam Ward",
+     "odds": 500,
+     "book": "FanDuel",
+     "model_p": 0.228,
+     "implied_p": 0.1667,
+     "status": "won",
+     "result": "1 TD (rushing)"
+    }
+   ],
+   "odds": 500,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 125.0,
+   "model_p": 0.228,
+   "edge": 0.0613,
+   "sources": "Covers 0.22 TDs (20%), 4 rush TD in 11 G (2 in last 4) -> season 30%; ParlayScience on his rushing yards over; model 23% vs FanDuel +500 (17%)",
+   "why": "Model 23% vs FanDuel +500 (17%): a running quarterback with 4 rushing scores, 2 in his last 4 games.",
+   "status": "won",
+   "profit": 125.0,
+   "result": "1 TD (rushing)"
+  },
+  {
+   "id": "2026-12-06-7",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "prop",
+   "title": "Isaiah Likely anytime TD",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "atd",
+     "game": "San Francisco 49ers @ New York Giants",
+     "start": "2026-12-06T18:00Z",
+     "sel": "Isaiah Likely anytime TD",
+     "team": "New York Giants",
+     "opp": "San Francisco 49ers",
+     "player": "Isaiah Likely",
+     "odds": 260,
+     "book": "FanDuel",
+     "model_p": 0.334,
+     "implied_p": 0.2778,
+     "status": "won",
+     "result": "1 TD (receiving)"
+    }
+   ],
+   "odds": 260,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 65.0,
+   "model_p": 0.334,
+   "edge": 0.0562,
+   "sources": "Covers 0.35 TDs (30%), 7 TD in 11 G -> season 43%; model 33% vs FanDuel +260 (28%)",
+   "why": "Model 33% vs FanDuel +260 (28%): 7 touchdowns in 11 games, the Giants' top red-zone target.",
+   "status": "won",
+   "profit": 65.0,
+   "result": "1 TD (receiving)"
+  },
+  {
+   "id": "2026-12-06-8",
+   "date": "2026-12-06",
+   "placed": "2026-12-06T17:30:31Z",
+   "cat": "longshot",
+   "title": "Joe Burrow anytime TD",
+   "call": "Going for it: Joe Burrow runs one in vs the Browns (+550) - $50 pays $275.00",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "atd",
+     "game": "Cincinnati Bengals @ Cleveland Browns",
+     "start": "2026-12-06T18:00Z",
+     "sel": "Joe Burrow anytime TD",
+     "team": "Cincinnati Bengals",
+     "opp": "Cleveland Browns",
+     "player": "Joe Burrow",
+     "odds": 550,
+     "book": "FanDuel",
+     "model_p": 0.222,
+     "implied_p": 0.1538,
+     "status": "lost",
+     "result": "0 TD"
+    }
+   ],
+   "odds": 550,
+   "book": "FanDuel",
+   "stake": 50,
+   "to_win": 275.0,
+   "model_p": 0.222,
+   "edge": 0.0682,
+   "sources": "Covers 0.21 TDs (19%), 4 rush TD in 11 G (2 in last 4) -> season 30%; model 22% vs FanDuel +550 (15%); expected return 0.222 x 7.5 = 1.44",
+   "why": "Highest expected return of every +400-or-longer candidate (1.44, ahead of Cam Ward TD 1.37 and Dolphins ML 1.33).",
+   "status": "lost",
+   "profit": -50,
+   "result": "0 TD"
   }
  ],
  "public": [
@@ -11251,9 +11674,9 @@
    "pct_bets": 89,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 12.5,
+   "result": "UTSA 39-38"
   },
   {
    "id": "2026-12-05-p2",
@@ -11268,9 +11691,9 @@
    "pct_bets": 57,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -25,
+   "result": "Canadiens 4-2"
   },
   {
    "id": "2026-12-05-p3",
@@ -11285,9 +11708,9 @@
    "pct_bets": 93,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 3.33,
+   "result": "Indiana 31-21"
   },
   {
    "id": "2026-12-05-p4",
@@ -11302,9 +11725,9 @@
    "pct_bets": 97,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 6.67,
+   "result": "Stars 5-2"
   },
   {
    "id": "2026-12-05-p5",
@@ -11319,9 +11742,9 @@
    "pct_bets": 88,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 6.94,
+   "result": "Georgia 34-17"
   },
   {
    "id": "2026-12-05-p6",
@@ -11336,9 +11759,111 @@
    "pct_bets": 95,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "won",
+   "profit": 8.77,
+   "result": "Hurricanes 4-3"
+  },
+  {
+   "id": "2026-12-06-p1",
+   "date": "2026-12-06",
+   "sp": "NFL",
+   "game": "Jacksonville Jaguars @ Chicago Bears",
+   "start": "2026-12-06T18:00Z",
+   "sel": "Chicago Bears ML",
+   "team": "Chicago Bears",
+   "opp": "Jacksonville Jaguars",
+   "odds": -176,
+   "pct_bets": 83,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "won",
+   "profit": 14.2,
+   "result": "Bears 27-9"
+  },
+  {
+   "id": "2026-12-06-p2",
+   "date": "2026-12-06",
+   "sp": "NFL",
+   "game": "Philadelphia Eagles @ Arizona Cardinals",
+   "start": "2026-12-06T21:05Z",
+   "sel": "Philadelphia Eagles ML",
+   "team": "Philadelphia Eagles",
+   "opp": "Arizona Cardinals",
+   "odds": -220,
+   "pct_bets": 92,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "lost",
+   "profit": -25,
+   "result": "Cardinals 39-38"
+  },
+  {
+   "id": "2026-12-06-p3",
+   "date": "2026-12-06",
+   "sp": "NFL",
+   "game": "Cincinnati Bengals @ Cleveland Browns",
+   "start": "2026-12-06T18:00Z",
+   "sel": "Cincinnati Bengals ML",
+   "team": "Cincinnati Bengals",
+   "opp": "Cleveland Browns",
+   "odds": -330,
+   "pct_bets": 96,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "lost",
+   "profit": -25,
+   "result": "Browns 27-10"
+  },
+  {
+   "id": "2026-12-06-p4",
+   "date": "2026-12-06",
+   "sp": "NFL",
+   "game": "San Francisco 49ers @ New York Giants",
+   "start": "2026-12-06T18:00Z",
+   "sel": "San Francisco 49ers ML",
+   "team": "San Francisco 49ers",
+   "opp": "New York Giants",
+   "odds": -370,
+   "pct_bets": 95,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "won",
+   "profit": 6.76,
+   "result": "49ers 33-23"
+  },
+  {
+   "id": "2026-12-06-p5",
+   "date": "2026-12-06",
+   "sp": "NFL",
+   "game": "Miami Dolphins @ Denver Broncos",
+   "start": "2026-12-06T21:05Z",
+   "sel": "Denver Broncos ML",
+   "team": "Denver Broncos",
+   "opp": "Miami Dolphins",
+   "odds": -2500,
+   "pct_bets": 97,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "won",
+   "profit": 1.0,
+   "result": "Broncos 41-10"
+  },
+  {
+   "id": "2026-12-06-p6",
+   "date": "2026-12-06",
+   "sp": "NBA",
+   "game": "Sacramento Kings @ Denver Nuggets",
+   "start": "2026-12-07T02:00Z",
+   "sel": "Denver Nuggets ML",
+   "team": "Denver Nuggets",
+   "opp": "Sacramento Kings",
+   "odds": -900,
+   "pct_bets": 95,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "won",
+   "profit": 2.78,
+   "result": "Nuggets 115-102"
   }
  ],
  "days": [
@@ -12124,14 +12649,77 @@
    },
    "bankroll": 1620.45,
    "public_bankroll": 799.57
+  },
+  {
+   "date": "2026-12-05",
+   "bot": {
+    "w": 4,
+    "l": 4,
+    "p": 0,
+    "profit": -24.83
+   },
+   "public": {
+    "w": 5,
+    "l": 1,
+    "p": 0,
+    "profit": 13.21
+   },
+   "kingcap": {
+    "w": 4,
+    "l": 1,
+    "p": 0,
+    "profit": 35.64
+   },
+   "smart": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "bankroll": 1631.26,
+   "public_bankroll": 812.78
+  },
+  {
+   "date": "2026-12-06",
+   "bot": {
+    "w": 4,
+    "l": 4,
+    "p": 0,
+    "profit": 114.89
+   },
+   "public": {
+    "w": 4,
+    "l": 2,
+    "p": 0,
+    "profit": -25.26
+   },
+   "kingcap": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "smart": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "bankroll": 1746.15,
+   "public_bankroll": 787.52
   }
  ],
- "graded_at": "2026-12-05T15:08:22Z",
+ "graded_at": "2026-12-07T16:11:38Z",
  "smart_record": {
   "w": 0,
   "l": 0,
   "p": 0
  },
  "smart_profit": 0,
- "waiting": null
+ "waiting": {
+  "until": "2026-12-07T23:00:00Z",
+  "kingcap": 0,
+  "cappers": 0,
+  "at": "2026-12-07T16:11:38Z"
+ }
 }
