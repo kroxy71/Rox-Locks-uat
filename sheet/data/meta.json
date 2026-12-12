@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-12-12T02:12:20.165321+00:00",
+ "built_utc": "2026-12-12T02:15:24.286305+00:00",
  "source": "ESPN public JSON (site.api.espn.com)",
  "nfl": {
   "games": 194,
@@ -24,5 +24,13 @@
   "upcoming": 1,
   "first": "2026-08-29",
   "last": "2026-12-06"
+ },
+ "nba": {
+  "games": 355,
+  "team_rows": 710,
+  "player_rows": 7820,
+  "upcoming": 60,
+  "first": "2026-10-20",
+  "last": "2026-12-11"
  }
 }
