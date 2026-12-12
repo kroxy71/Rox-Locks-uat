@@ -353,6 +353,10 @@ header .tabs{display:flex;justify-content:center;gap:clamp(14px,3.2vw,36px);max-
 @media (max-width:760px){header .tabs{display:grid;grid-template-columns:1fr auto 1fr;justify-items:center;gap:2px 8px}header .tab{font-size:15px;letter-spacing:.03em;padding:8px 4px 7px}}
 @media (max-width:360px){header .tab{font-size:14px;letter-spacing:0;padding-inline:4px}}
 .brand-r{gap:14px}@media (max-width:560px){header .brand-r{gap:8px}}@media (max-width:400px){header .mark{font-size:22px}header .mark small{font-size:10px;letter-spacing:0}}@media (max-width:360px){header .brand-r{gap:4px}header .mark{font-size:20px}}
+/* Dec 12i (Keith): on computers the header uses the whole page width: logo dead center, load time and icons out at the edges, tabs spread wide */
+@media (min-width:761px){header .brand,header .tabs{max-width:none!important;width:100%}header .tabs{justify-content:space-between;gap:8px}}
+@media (min-width:1000px){header .tab{font-size:20px;padding-inline:14px}header .mark{font-size:52px;transform:translateX(-3.5px) skewX(-6deg)}header .wrap{gap:14px}}
+@media (max-width:999.98px){header .live{display:none}}
 main .wrap{padding-block:14px 40px;display:grid;gap:14px}
 .days{grid-column:1/-1;display:flex;justify-content:safe center;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
 .days::-webkit-scrollbar{display:none}.days:empty{display:none}
@@ -599,7 +603,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding-bottom:24px}
   .brand,.tabs{max-width:640px;margin-inline:auto}
   /* Picks: the Computer on the left, picks on the right, the pair centered under the header */
   main .wrap{grid-template-columns:320px minmax(0,1fr);gap:20px;align-items:start}
-  #bot{display:block;position:sticky;top:126px;max-height:calc(100vh - 146px);overflow-y:auto}
+  #bot{display:block;position:sticky;top:146px;max-height:calc(100vh - 166px);overflow-y:auto}
   #bot:empty{display:none}
 }
 @media (min-width:1340px){.wrap{max-width:1180px}main .wrap{grid-template-columns:340px minmax(0,1fr)}}
@@ -750,7 +754,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-12h";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-12i";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
