@@ -49,7 +49,7 @@ img{max-width:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.45}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head)}
 .wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head);color:var(--head-ink)}header .wrap{padding-block:12px 0;display:grid;gap:10px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head);color:var(--head-ink)}.tagline-g{color:var(--gold);vertical-align:-2px;margin-block:-2px;margin-right:6px}header .wrap{padding-block:12px 0;display:grid;gap:10px}
 .brand{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;width:100%;margin-inline:auto}
 .brand .mark{grid-column:2;text-align:center;transform-origin:center bottom}
 .brand .brand-r{grid-column:3;justify-self:end}
@@ -355,7 +355,10 @@ header .tabs{display:flex;justify-content:center;gap:clamp(14px,3.2vw,36px);max-
 .brand-r{gap:14px}@media (max-width:560px){header .brand-r{gap:8px}}@media (max-width:400px){header .mark{font-size:22px}header .mark small{font-size:10px;letter-spacing:0}}@media (max-width:360px){header .brand-r{gap:4px}header .mark{font-size:20px}}
 /* Dec 12i (Keith): on computers the header uses the whole page width: logo dead center, load time and icons out at the edges, tabs spread wide */
 @media (min-width:761px){header .brand,header .tabs{max-width:none!important;width:100%}header .tabs{justify-content:space-between;gap:8px}}
-@media (min-width:1000px){header .tab{font-size:20px;padding-inline:14px}header .mark{font-size:52px;transform:translateX(-3.5px) skewX(-6deg)}header .wrap{gap:14px}}
+@media (min-width:1000px){header .tab{font-size:20px;padding-inline:14px}header .mark{font-size:52px;transform:translateX(-6.8px) skewX(-6deg)}header .wrap{gap:14px}}
+@media (min-width:561px){header .mark small{transform:translateX(8px) skewX(6deg)}}@media (max-width:360px){.tagline-g{display:none}}
+/* the same empty strip on the left as the scrollbar takes on the right, so the page is centered in the whole window */
+@media (min-width:761px){body{padding-left:calc(100vw - 100%)}header{margin-left:calc((100% - 100vw)/2);padding-left:calc((100vw - 100%)/2)}}
 @media (max-width:999.98px){header .live{display:none}}
 main .wrap{padding-block:14px 40px;display:grid;gap:14px}
 .days{grid-column:1/-1;display:flex;justify-content:safe center;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
@@ -710,7 +713,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     <div class="brand">
       <div class="brand-l"><button class="upd" id="upd" type="button" aria-expanded="false" aria-controls="fresh" title="When the picks were loaded" hidden><small>Picks loaded</small><b id="updT"></b></button>
         <div class="fresh" id="fresh" hidden></div></div>
-      <h1 class="mark">Rox <span>Locks</span><small id="checked">Every capper, graded live.</small></h1>
+      <h1 class="mark">Rox <span>Locks</span><small id="checked"><svg class="tagline-g" viewBox="0 0 24 16" width="21" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 14.5 8 7.5l4.5 4L22 2M16 2h6v6"/></svg>Every capper, graded live.</small></h1>
       <div class="brand-r">
         <span class="live" id="live" hidden><i aria-hidden="true"></i>Live</span>
         <button class="refresh bell" id="alerts" type="button" aria-pressed="false" aria-label="Picks alerts" title="Get an alert when KingCap's picks are in" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
@@ -754,7 +757,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-12i";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-12j";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
