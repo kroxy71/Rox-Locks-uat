@@ -348,6 +348,11 @@ body[data-tab="bot"] #view .tp{margin-bottom:0!important}
 @media (max-width:520px){.tabs{display:flex;justify-content:space-between;gap:2px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{flex:1 1 auto;font-size:14px;letter-spacing:0;padding:10px 2px 9px}}
 @media (max-width:400px){.tab{font-size:13px}}
 @media (max-width:360px){.tab{font-size:12px}}
+/* Dec 12h (Keith): the top buttons spaced out and centered: one row, or two rows of three on phones */
+header .tabs{display:flex;justify-content:center;gap:clamp(14px,3.2vw,36px);max-width:none;overflow:visible}header .tab{flex:0 0 auto;white-space:nowrap;padding-inline:8px}
+@media (max-width:760px){header .tabs{display:grid;grid-template-columns:1fr auto 1fr;justify-items:center;gap:2px 8px}header .tab{font-size:15px;letter-spacing:.03em;padding:8px 4px 7px}}
+@media (max-width:360px){header .tab{font-size:14px;letter-spacing:0;padding-inline:4px}}
+.brand-r{gap:14px}@media (max-width:560px){header .brand-r{gap:8px}}@media (max-width:400px){header .mark{font-size:22px}header .mark small{font-size:10px;letter-spacing:0}}@media (max-width:360px){header .brand-r{gap:4px}header .mark{font-size:20px}}
 main .wrap{padding-block:14px 40px;display:grid;gap:14px}
 .days{grid-column:1/-1;display:flex;justify-content:safe center;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
 .days::-webkit-scrollbar{display:none}.days:empty{display:none}
@@ -745,7 +750,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-12g";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-12h";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
