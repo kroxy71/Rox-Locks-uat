@@ -641,6 +641,9 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding-bottom:24px}
 /* most agreed bet (Dec 12e) */
 .agbox{display:grid;gap:14px;margin:0 0 16px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.ag-bet{display:grid;gap:5px;min-width:0}.ag-bet+.ag-bet{border-top:1px solid var(--line);padding-top:14px}
 .ag-bet h2{margin:0;font:600 14px/1.3 var(--f-body);color:var(--muted)}.agb-pick{color:var(--ink);font:800 26px/1.1 var(--f-display);text-wrap:balance;overflow-wrap:anywhere}.ag-game,.ag-idea{margin:0;font-size:15px}.ag-game{color:var(--muted)}.ag-who{display:flex;flex-wrap:wrap;gap:6px}.ag-idea{margin-top:4px}.agbox .fine{margin:0}
+.ag-bet .l3-h{font:800 22px/1.15 var(--f-display);color:var(--ink)}.l3-t{display:grid;gap:8px;min-width:0;border-top:1px solid var(--line);padding-top:12px}.l3-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.l3-legs{list-style:none;margin:0;padding:0;display:grid;gap:8px}.l3-legs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}.l3-legs b{font-weight:700}.l3-legs span{color:var(--muted);font-variant-numeric:tabular-nums}
+.l3-legs .r-hit b{color:var(--good)}.l3-legs .r-miss b{color:var(--bad)}.l3-all{margin:0;font-weight:700}.l3-more{display:grid;gap:12px}.l3-more>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--accent)}.l3-more[open]>.l3-t{margin-top:12px}
 .kc-big>b{font:800 clamp(24px,5.4vw,32px)/1.12 var(--f-display);letter-spacing:.01em;text-wrap:balance}
 /* the other cappers' bets on Picks (Dec 12) */
 .cap-board{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0}
@@ -742,7 +745,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-12e";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-12f";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -797,7 +800,8 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   }
   const cntOn = !!COUNTER_URL && location.hostname === "kroxy71.github.io" && !lsGet("rl-nocount");
   let devId = lsGet("rl-dev");
-  if (cntOn && !devId) { devId = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g, "").slice(0, 24); lsSet("rl-dev", devId); }
+  const newDev = () => { devId = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g, "").slice(0, 24); lsSet("rl-dev", devId); };
+  if (cntOn && !devId) newDev();
   const siteKind = /\/Rox-Locks-uat\//.test(location.pathname) ? "uat" : "live";
   function cnt(kind, tab, secs){
     if (!cntOn) return;
@@ -834,7 +838,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     const { key } = await fetch(COUNTER_URL + "/vapid").then(r => r.json());
     let sub = await reg.pushManager.getSubscription();
     if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: u8(key) });
-    const r = await postJSON("/subscribe", { sub: sub.toJSON(), site: siteKind });
+    const r = await postJSON("/subscribe", { sub: sub.toJSON(), site: siteKind, d: devId || (newDev(), devId) });
     if (!r.ok) throw new Error("subscribe " + r.status);
     paintAlerts(true);
     alertTip("Alerts are on. You'll get one when KingCap's picks are in.");
@@ -853,7 +857,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     });
     // already on: show it, and re-send the subscription so the Worker's copy stays current
     currentSub().then(s => {
-      if (s && Notification.permission === "granted") { paintAlerts(true); postJSON("/subscribe", { sub: s.toJSON(), site: siteKind }).catch(() => {}); }
+      if (s && Notification.permission === "granted") { paintAlerts(true); postJSON("/subscribe", { sub: s.toJSON(), site: siteKind, d: devId || (newDev(), devId) }).catch(() => {}); }
     }).catch(() => {});
   }
   // time on a tab only counts while the page is on screen
@@ -1063,7 +1067,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     const n = g.items.length;
     head.append(el("span","when", (n > 1 ? n + " updates · last " : "Sent ") + fmtTime(g.date) + " ET"));
     view.append(head);
-    if (t === "picks" && dayOf(g) === todayET()) view.append(swEl(), agreeCard());
+    if (t === "picks" && dayOf(g) === todayET()) view.append(swEl(), agreeCard(), legsCard());
     if (t === "picks") {
       const bar = sportBar(daySports(g)); if (bar) view.append(bar);
       const gl = glance(g); if (gl) view.append(gl); const lv = liveSection(g); if (lv) view.append(lv);
@@ -1934,7 +1938,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     } finally { st.capBusy = false; }
     if (st.tab === "results" || st.tab === "bot") render();
     if (st.tab === "center") centerKick(true);
-    if (st.tab === "picks") { cbFill(); swPaint(); agreeFill(); }
+    if (st.tab === "picks") { cbFill(); swPaint(); agreeFill(); legsFill(); }
     freshness();
   }
   setInterval(() => { if ((st.tab === "picks" || st.tab === "results" || st.tab === "bot" || st.tab === "center") && document.visibilityState === "visible") capRefresh(); }, 90000);
@@ -4113,7 +4117,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   function renderToday(view, today){
     st.spEff = ""; liveCur = null;
     const head = el("div", "slip-head"); head.append(el("h2", null, "Today · " + fmtDay(new Date(today + "T12:00:00"))));
-    view.append(head, swEl(), agreeCard(), capBoard());
+    view.append(head, swEl(), agreeCard(), legsCard(), capBoard());
   }
 
   // ---------- Dec 8b: every source's legs in one list (What's Hitting, consensus, Today strip) ----------
@@ -4201,7 +4205,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     return (IDEA[key] = null);
   }
   function agreeCard(){
-    const box = el("section", "agbox"), day = todayET(), c = gc.data[day]; box.setAttribute("aria-label", "Most agreed bet"); box.hidden = true;
+    const box = el("section", "agbox ag-top"), day = todayET(), c = gc.data[day]; box.setAttribute("aria-label", "Most agreed bet"); box.hidden = true;
     if (!st.net) return box;   // the real data isn't in yet: load() fills this in
     if (!c || Date.now() - c.at > 5 * 60e3) centerBuild(day).then(() => { if (st.tab === "picks") agreeFill(); }).catch(() => {});
     const L = c ? agreeTop(c) : []; if (!L.length) return box;
@@ -4220,7 +4224,38 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
       if (a.agree.w + a.agree.l) box.append(el("p", "fine", "This season, bets shared by 2 or more went " + t(a.agree) + ". Bets only one had went " + t(a.alone) + ".")); }
     return box;
   }
-  const agreeFill = () => document.querySelectorAll("#view .agbox").forEach(b => b.replaceWith(agreeCard()));
+  const agreeFill = () => document.querySelectorAll("#view .ag-top").forEach(b => b.replaceWith(agreeCard()));
+  // ---------- Strongest legs (Picks, Dec 12f): the 3 likeliest legs of each 8+ leg capper ticket, from data/legs.json (routine/legstudy.py) ----------
+  const bl = { d: null, at: 0, busy: false };
+  function legsLoad(){
+    if (bl.busy || Date.now() - bl.at < 5 * 60e3) return; bl.busy = true;
+    getJSON("data/legs.json").then(d => { bl.d = d; }).catch(() => {}).finally(() => { bl.busy = false; bl.at = Date.now(); if (st.tab === "picks") legsFill(); });
+  }
+  function legsCard(){
+    const box = el("section", "agbox legs3"), today = todayET(); box.setAttribute("aria-label", "Strongest legs"); box.hidden = true;
+    legsLoad();
+    const d = bl.d, B = st.cap && Array.isArray(st.cap.bets) ? st.cap.bets : []; if (!d || !Array.isArray(d.tickets)) return box;
+    const all3 = t => t.legs.reduce((a, x) => a * x.p, 1);
+    const L = d.tickets.filter(t => t.date >= today && t.legs.length === 3 && !capGone(t.capper)).map(t => ({ t, b: B.find(b => b.capper === t.capper && b.post === t.post && b.title === t.title) })).filter(x => x.b && x.t.legs.every(l => x.b.legs[l.i]))
+      .sort((a, b) => a.t.date.localeCompare(b.t.date) || all3(b.t) - all3(a.t));
+    if (!L.length) return box;
+    box.hidden = false;
+    const head = el("div", "ag-bet"), r = d.record || {};
+    head.append(el("h2", "l3-h", "Strongest legs on the big tickets"));
+    if (r.tickets) head.append(el("p", "ag-game", "On " + r.tickets + " past tickets, our top 3 legs hit " + Math.round(100 * r.top[0] / r.top[1]) + "% of the time (all legs: " + Math.round(100 * r.all[0] / r.all[1]) + "%). All three hit on " + r.three + " of " + r.tickets + "."));
+    box.append(head);
+    const one = ({ t, b }) => {
+      const e = el("div", "l3-t"), top = el("div", "l3-top"), ul = el("ul", "l3-legs");
+      top.append(srcTag(capName2(t.capper), t.capper), el("span", null, b.legs.length + " legs" + (b.odds ? " · " + b.odds : "") + (t.date !== today ? " · " + fmtDay(new Date(t.date + "T12:00:00")) : "")));
+      t.legs.forEach(x => { const l = b.legs[x.i], li = el("li", "r-" + l.res); li.append(el("b", null, (l.res === "hit" || l.res === "miss" ? CAP_MARK[l.res] + " " : "") + l.text), el("span", null, Math.round(100 * x.p) + "% · " + x.l10[0] + " of last " + x.l10[1])); ul.append(li); });
+      e.append(top, ul, el("p", "l3-all", "All three together: about " + Math.round(100 * all3(t)) + "%")); return e;
+    };
+    L.slice(0, 3).forEach(x => box.append(one(x)));
+    if (L.length > 3) { const m = el("details", "l3-more"); m.open = !!st.l3Open; m.addEventListener("toggle", () => { st.l3Open = m.open; }); m.append(el("summary", null, (L.length - 3) + " more ticket" + (L.length > 4 ? "s" : ""))); L.slice(3).forEach(x => m.append(one(x))); box.append(m); }
+    box.append(el("p", "fine", "The chance comes from how often each player did it before this game, last 10 and season. It doesn't know about injuries, the opponent or the odds you'd get."));
+    return box;
+  }
+  const legsFill = () => document.querySelectorAll("#view .legs3").forEach(b => b.replaceWith(legsCard()));
   const LKIND = { ml: "Moneyline", spread: "Spread", total: "Over/under", prop: "Player props", atd: "Anytime TD", atg: "Anytime goal" };
   const RES_OF = { won: "hit", lost: "miss", push: "push", void: "push" };
   // one row per graded pick (KingCap) or leg (Computer, cappers): { src, name, d, sp, kind, stat, res, key, okey }
