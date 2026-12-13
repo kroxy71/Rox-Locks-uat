@@ -8,6 +8,8 @@
 
 The rule is H4 from nhl_model.py, frozen on Dec 13 2026: model + price blend learned on earlier days only, bet when the chance makes the price
 worth 3% or more. At most 5, strongest first (by quarter-Kelly size, so a long shot needs a bigger edge). $10 pretend stakes.
+From Dec 14 2026 only odds of +400 or shorter (Keith: the first day was all long shots). The limit was chosen after seeing how the odds ranges did
+on past games, so those returns don't count as proof. The 100 / 300 pick count starts Dec 14; the four Dec 13 picks stay and are graded.
 Nothing here is a proven edge: the test on past seasons came close but did not pass. A saved pick is never changed or removed;
 only its result and the latest price before the game are filled in.
 """
@@ -31,6 +33,7 @@ PICKS = os.path.join(D.REPO, 'data', 'nhl_picks.json')
 MASTER = os.path.join(D.OUT, 'nhl_picks_master.json')   # the record itself, outside the repo: a site update can't drop a saved pick
 LAB = os.path.join(D.REPO, 'sheet', 'data', 'nhl_xg.json')
 KEY, EDGE, MOST, STAKE, LATEST = 'gtest', 0.03, 5, 10, 17
+LONGEST, COUNT_FROM = 5.0, '2026-12-14'   # +400 as decimal odds; first day that counts toward 100 and 300
 DRY = '--dry' in sys.argv
 NAME = {v: k for k, v in M.TEAM.items()}
 NAME['UTA'] = 'Utah Mammoth'
@@ -158,7 +161,7 @@ def chances(off, L, day):
 
 
 def choose(use):
-    good = [o for o in use if o['p'] * o['odds'] - 1 >= EDGE]
+    good = [o for o in use if o['p'] * o['odds'] - 1 >= EDGE and o['odds'] <= LONGEST + 1e-9]
     return sorted(good, key=lambda o: -(o['p'] * o['odds'] - 1) / (o['odds'] - 1))[:MOST], len(good)
 
 
@@ -269,6 +272,7 @@ def write(f, d):
 
 def main():
     S = D.load(MASTER) if os.path.exists(MASTER) else D.load(PICKS) if os.path.exists(PICKS) else {'capper': {'name': 'Goal Test', 'trial': True, 'test': True, 'style': 'Our own expected-goals model on anytime goals. Paper bets only; not proven.'}, 'from': D.today(), 'days': {}, 'bets': []}
+    S['from'] = COUNT_FROM
     if 'prices' in sys.argv or ('auto' in sys.argv and D.today() in S['days']):
         if prices(S):
             S['updated'] = now().isoformat(timespec='minutes')

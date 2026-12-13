@@ -776,7 +776,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-13e";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-13f";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -1720,10 +1720,11 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     st.legs = null;
   }
   function gtNote(){
-    const s = capperStats(GT), done = s.w + s.l, n = el("p", "fine gt-note");
-    n.append(el("b", null, "This is a test, not advice. "), "Our own hockey model picks up to 5 anytime goals each morning, with $10 pretend bets. It hasn't proven it can win. ");
+    const from = (st.gt || {}).from || "", on = d => d >= from, s = capperStats(GT, on), early = capperStats(GT, d => d < from).bets, done = s.w + s.l, n = el("p", "fine gt-note");
+    n.append(el("b", null, "This is a test, not advice. "), "Our own hockey model picks up to 5 anytime goals each morning at +400 or shorter, with $10 pretend bets. It hasn't proven it can win. ");
     n.append(done ? "So far: " + s.w + "-" + s.l + ", " + capMoney(s.profit) + ". " : "No results yet. ");
-    const B = ((st.cap || {}).bets || []).filter(b => b.capper === GT && (b.res === "win" || b.res === "loss") && b.last), dec = o => { o = parseInt(o, 10); return o > 0 ? o / 100 : 100 / -o; };
+    if (early) n.append("The " + early + " picks from Dec 13 came before the +400 limit, so they don't count here. ");
+    const B = ((st.cap || {}).bets || []).filter(b => b.capper === GT && on(b.date) && (b.res === "win" || b.res === "loss") && b.last), dec = o => { o = parseInt(o, 10); return o > 0 ? o / 100 : 100 / -o; };
     if (B.length) n.append("The odds got shorter after " + B.filter(b => dec(b.last) < dec(b.odds)).length + " of " + B.length + " picks, which is a good sign when it's most of them. ");
     n.append("We'll review it at 100 picks and decide at 300.");
     return n;
