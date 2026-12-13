@@ -686,7 +686,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding-bottom:24px}
 .cb-sec>summary::after{content:"▸";color:var(--muted);flex:none}.cb-sec[open]>summary::after{content:"▾"}
 .cb-sec .cb-n{margin-left:auto;text-align:right;font-size:14px;color:var(--muted);min-width:0}.cb-sec .cb-n b{color:var(--ink)}.cb-sec .cb-n .lv{all:unset;color:var(--live);font-weight:700}
 .cb-sec .hit-tag{position:static;flex:none}
-.cb-sec .cap-bets{padding:0 10px 10px}.cb-day{font:600 14px var(--f-body);color:var(--muted);margin:4px 4px 0}
+.gt-note{margin:0;padding:0 14px 10px;max-width:75ch}.cb-sec .cap-bets{padding:0 10px 10px}.cb-day{font:600 14px var(--f-body);color:var(--muted);margin:4px 4px 0}
 .cb-sec .cap-bet{background:var(--bg)}.cb-sec .cap-bet.r-live{background:var(--live-bg)}
 .score{display:grid;gap:6px;margin-bottom:12px}.score .fine{margin:0;font-size:12px;color:var(--muted)}
 .rl-site-link,p:has(> a[href*="tinyurl.com/RoxLocks"]){display:none!important}.brk[hidden]{display:none}.brk{display:grid;gap:14px;padding:12px 14px 14px;border-top:1px solid var(--line)}.brk h4{margin:0 0 6px;font:800 15px var(--f-display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
@@ -776,7 +776,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-13d";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-13e";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -1385,7 +1385,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   setInterval(() => { if (document.visibilityState !== "visible") return; swPaint(); kwLoad(); const nx = swNext(); if ((nx && nx.now) || (sw.d && sw.d.state === "live") || Date.now() - sw.at > 5 * 60e3) swLoad(true); }, 60000);
   setTimeout(() => { swLoad(false); kwLoad(); }, 1500);
   // ---------- source colors and the "who" filter (Dec 7b) ----------
-  const SRCC = { kc: ["FFC21A", "FFC21A"], bot: ["5F6B00", "C0CA33"], bae: ["5E35B1", "B39DDB"], cody: ["1565C0", "64B5F6"], dan: ["00796B", "4DB6AC"],
+  const SRCC = { gtest: ["455A64", "B0BEC5"], kc: ["FFC21A", "FFC21A"], bot: ["5F6B00", "C0CA33"], bae: ["5E35B1", "B39DDB"], cody: ["1565C0", "64B5F6"], dan: ["00796B", "4DB6AC"],
     ps: ["BF360C", "FF8A65"], jd: ["4E5D6C", "B0BEC5"], debt: ["2E7D32", "81C784"],
     matty: ["00838F", "4DD0E1"], chedz: ["B71C1C", "FF5252"], rio: ["6D4C41", "BCAAA4"], brookie: ["1A237E", "8C9EFF"], joke: ["424242", "E0E0E0"], stim: ["AD5A00", "FFA040"], me: ["6200EA", "B388FF"] };
   const SRC_FB = [["5D4037", "BCAAA4"], ["283593", "9FA8DA"], ["37474F", "90A4AE"]];
@@ -1706,6 +1706,27 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     st.cap.cappers = Object.assign({}, st.cap.cappers, { [MY]: { name: "My bets", mine: true } });
     st.cap.bets = st.cap.bets.filter(b => b.capper !== MY).concat(myLoad().map(b => Object.assign({}, b, { capper: MY })));
     st.legs = null;
+  }
+  // ---- Goal Test (Dec 13e): our own hockey goal model's paper picks (data/nhl_picks.json, written by routine/nhl_picks.py on Keith's PC).
+  // Joins the cappers as an on-trial source: graded and shown, but kept out of the rankings, the agreed bets and the Computer.
+  const GT = "gtest";
+  function gtMerge(f){
+    if (f && Array.isArray(f.bets)) st.gt = f;
+    const d = st.gt; if (!d || !st.cap || !Array.isArray(st.cap.bets)) return;
+    if (st.cap.gtAt === d.updated && st.cap.bets.some(b => b.capper === GT)) return;   // same file: keep what the page has graded since
+    st.cap.gtAt = d.updated;
+    st.cap.cappers = Object.assign({}, st.cap.cappers, { [GT]: d.capper });
+    st.cap.bets = st.cap.bets.filter(b => b.capper !== GT).concat(d.bets.map(b => Object.assign({}, b, { capper: GT })));
+    st.legs = null;
+  }
+  function gtNote(){
+    const s = capperStats(GT), done = s.w + s.l, n = el("p", "fine gt-note");
+    n.append(el("b", null, "This is a test, not advice. "), "Our own hockey model picks up to 5 anytime goals each morning, with $10 pretend bets. It hasn't proven it can win. ");
+    n.append(done ? "So far: " + s.w + "-" + s.l + ", " + capMoney(s.profit) + ". " : "No results yet. ");
+    const B = ((st.cap || {}).bets || []).filter(b => b.capper === GT && (b.res === "win" || b.res === "loss") && b.last), dec = o => { o = parseInt(o, 10); return o > 0 ? o / 100 : 100 / -o; };
+    if (B.length) n.append("The odds got shorter after " + B.filter(b => dec(b.last) < dec(b.odds)).length + " of " + B.length + " picks, which is a good sign when it's most of them. ");
+    n.append("We'll review it at 100 picks and decide at 300.");
+    return n;
   }
   const myStore = () => mySave(((st.cap && st.cap.bets) || []).filter(b => b.capper === MY));
   // ---- My bets sync (Dec 10b): through Keith's Cloudflare worker, keyed by a private code saved here as rl-sync.
@@ -2156,7 +2177,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
       ul.append(li); });
     det.append(ul); if (glShow(b)) betLines(b, det, sm, ul);
     const meta = el("div", "cap-meta");
-    if (b.capper !== MY) { const a = el("a", null, "See the post");
+    if (b.capper !== MY && !info.test) { const a = el("a", null, "See the post");
       a.href = info.site === "x" ? "https://x.com/" + info.handle + "/status/" + b.post : "https://www.instagram.com/p/" + b.post + "/"; a.target = "_blank"; a.rel = "noopener"; meta.append(a); }
     if (b.note) meta.append(el("span", null, b.note));
     if (b.capper === MY) meta.append(myActs(b));
@@ -2292,6 +2313,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
       const tkN = q => l.filter(b => tkNew(b.date) && tkCap(b) === q).length, th = tkN("hit"), to = tkN("one");
       if (th) num.append(" ", el("span", "tk-b", "🎟️ " + (th > 1 ? th + " FULL TICKETS HIT" : "FULL TICKET HIT"))); if (to) num.append(" ", el("span", "tk-b", "🔥 " + (to > 1 ? to + " TICKETS 1 LEG AWAY" : "1 LEG AWAY")));
       sm.append(num); sec.append(sm);
+      if (k === GT) sec.append(gtNote());
       const wrap = el("div", "cap-bets"); let day = today;
       const order = () => l.slice().sort((a, b) => a.date.localeCompare(b.date) || (b.res === "live") - (a.res === "live") || (betStart(a) === betStart(b) ? 0 : betStart(a) - betStart(b))), shown = order();
       const resort = () => { if (!l.every(betNow)) Promise.all(l.map(betGames)).then(() => { if (sec.isConnected && sec.open && order().some((b, i) => b !== shown[i])) cbFill(); }).catch(() => {}); };
@@ -5497,7 +5519,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
   const net = { full: 0, upd: "", emails: null, botUpd: "" };
   const BUNDLE = "bundle-" + siteKind;
   function applyData(d){
-    const { emails, slips, bot, hist, base, graded, cappers, overs } = d;
+    const { emails, slips, bot, hist, base, graded, cappers, overs, gtest } = d;
     if (overs && overs.nfl) st.overs = overs;
     st.graded = graded && typeof graded === "object" ? graded : null;
     st.base0 = Array.isArray(base) ? base.filter(x => x && x.d && x.t && x.res) : [];
@@ -5509,6 +5531,7 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
     if (cappers && Array.isArray(cappers.bets) && (!st.cap || st.cap.err || !Array.isArray(st.cap.bets) || st.capN !== cappers.bets.length || st.cap.to !== cappers.to)) { st.cap = Object.assign({}, cappers); st.capN = cappers.bets.length; myMerge(); }
     if (cappers && cappers.loaded && st.cap) st.cap.loaded = cappers.loaded;   // the line above only runs when bets were added
     else if (!st.cap || !Array.isArray(st.cap.bets)) myMerge();
+    gtMerge(gtest);
     onSlips(slips);
     onEmails(Array.isArray(emails) ? emails : []);
     freshness();
@@ -5533,10 +5556,10 @@ html.xmas .xm-str{display:block;position:absolute;left:0;right:0;top:100%;height
       const lt = await getJSON("data/latest.json").catch(() => null);
       const upd = (lt && lt.updated) || "";
       const needEmails = force === true || !net.emails || !upd || upd !== net.upd || Date.now() - net.full > 30 * 60e3;
-      const [emails, slips, bot, hist, base, graded, cappers, overs] = await Promise.all([needEmails ? getJSON("data/emails.json") : Promise.resolve(net.emails), getJSON("data/slips.json").catch(() => []), getJSON(LIVEP("data/bot.json")).catch(() => null), getJSON(LIVEP("data/history.json")).catch(() => []), getJSON(LIVEP("routine/baseline.json")).catch(() => []), getJSON("data/graded.json").catch(() => null), getJSON("data/cappers.json").catch(() => null), st.overs && !needEmails ? Promise.resolve(st.overs) : getJSON("data/overs.json").catch(() => null)]);
+      const [emails, slips, bot, hist, base, graded, cappers, overs, gtest] = await Promise.all([needEmails ? getJSON("data/emails.json") : Promise.resolve(net.emails), getJSON("data/slips.json").catch(() => []), getJSON(LIVEP("data/bot.json")).catch(() => null), getJSON(LIVEP("data/history.json")).catch(() => []), getJSON(LIVEP("routine/baseline.json")).catch(() => []), getJSON("data/graded.json").catch(() => null), getJSON("data/cappers.json").catch(() => null), st.overs && !needEmails ? Promise.resolve(st.overs) : getJSON("data/overs.json").catch(() => null), getJSON("data/nhl_picks.json").catch(() => null)]);
       if (needEmails) { net.full = Date.now(); net.upd = upd; net.emails = emails; }
       st.net = true; st.fromCache = false; st.loadedAt = new Date();
-      const d = { emails, slips, bot, hist, base, graded, cappers, overs };
+      const d = { emails, slips, bot, hist, base, graded, cappers, overs, gtest };
       applyData(d);
       const bu = (bot && bot.updated) || "";
       if (needEmails || bu !== net.botUpd) { net.botUpd = bu; saveBundle(d); }
