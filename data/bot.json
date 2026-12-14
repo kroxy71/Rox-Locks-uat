@@ -1,27 +1,27 @@
 {
  "version": 1,
  "start": 1000,
- "bankroll": 1388.15,
+ "bankroll": 1338.15,
  "at_risk": 0,
- "updated": "2026-12-13T16:11:24Z",
+ "updated": "2026-12-14T16:11:04Z",
  "record": {
   "w": 91,
-  "l": 142,
+  "l": 143,
   "p": 0
  },
  "public_record": {
-  "w": 112,
+  "w": 113,
   "l": 56,
   "p": 0
  },
- "public_bankroll": 805.04,
+ "public_bankroll": 806.43,
  "kingcap_record": {
   "w": 22,
   "l": 14,
-  "p": 0
+  "p": 1
  },
  "kingcap_profit": 86.74,
- "note": "Waiting for KingCap's picks (bets by 12:30 PM ET). Graded 6: own 0-4 (-$200, all four NHL anytime-goal props incl. Solberg longshot), Smart 0-2 (-$50, Senators lost 1-0); no public bets pending. Closing lines: 5 legs, 2 bets updated; all time beat 37, even 31, missed 33.",
+ "note": "Waiting for KingCap's picks (bets by 6:00 PM ET). Graded 1 (0-1, -$50.00): Dolphins +980 longshot lost, Bears 29-23; public Bears ML won +$1.39. closing lines: 1 legs, 1 bets updated; all time beat 38, even 31, missed 33",
  "bets": [
   {
    "id": "2026-11-08-1",
@@ -12169,6 +12169,49 @@
    "profit": -25.0,
    "result": "Lost: Senators fell 1-0 to Oilers",
    "clv": "beat"
+  },
+  {
+   "id": "2026-12-13-1",
+   "date": "2026-12-13",
+   "placed": "2026-12-13T17:30:17Z",
+   "cat": "longshot",
+   "title": "Dolphins ML",
+   "call": "Going for it: the 1-11 Dolphins upset the 10-2 Bears (+980) - $50 pays $490.00",
+   "legs": [
+    {
+     "sp": "NFL",
+     "kind": "ml",
+     "game": "Chicago Bears @ Miami Dolphins",
+     "start": "2026-12-13T18:00:00Z",
+     "sel": "Miami Dolphins ML",
+     "team": "Miami Dolphins",
+     "opp": "Chicago Bears",
+     "odds": 980,
+     "book": "FanDuel",
+     "model_p": 0.1052,
+     "implied_p": 0.0926,
+     "status": "lost",
+     "result": "Bears 29-23",
+     "close": {
+      "odds": 890,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "beat"
+    }
+   ],
+   "odds": 980,
+   "book": "FanDuel",
+   "stake": 50,
+   "to_win": 490.0,
+   "model_p": 0.1052,
+   "edge": 0.0126,
+   "sources": "Market 9%, Kalshi/Polymarket/ProphetX 7.5%, ESPN 6%, OddsShark CHI 26.5-14.3 (15% floor), sharp money on Miami (14% of money on 2% of bets); line moved Bears -5.5 to -16.5 with QB Kyle McCord starting",
+   "why": "Highest expected return of any +400 shot today (1.14): model 10.5% vs FanDuel +980 (9.3%), with OddsShark and sharp money nudging Miami above the market.",
+   "status": "lost",
+   "profit": -50.0,
+   "result": "Bears 29-23",
+   "clv": "beat"
   }
  ],
  "public": [
@@ -15027,6 +15070,23 @@
    "status": "lost",
    "profit": -25,
    "result": "Sharks 5-2"
+  },
+  {
+   "id": "2026-12-13-p1",
+   "date": "2026-12-13",
+   "sp": "NFL",
+   "game": "Chicago Bears @ Miami Dolphins",
+   "start": "2026-12-13T18:00:00Z",
+   "sel": "Chicago Bears ML",
+   "team": "Chicago Bears",
+   "opp": "Miami Dolphins",
+   "odds": -1800,
+   "pct_bets": 98,
+   "source": "ScoresAndOdds",
+   "stake": 25,
+   "status": "won",
+   "profit": 1.39,
+   "result": "Bears 29-23"
   }
  ],
  "days": [
@@ -15975,7 +16035,7 @@
    "kingcap": {
     "w": 3,
     "l": 0,
-    "p": 0,
+    "p": 1,
     "profit": 59.75
    },
    "smart": {
@@ -16044,9 +16104,38 @@
    },
    "bankroll": 1388.15,
    "public_bankroll": 805.04
+  },
+  {
+   "date": "2026-12-13",
+   "bot": {
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "profit": -50.0
+   },
+   "public": {
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "profit": 1.39
+   },
+   "kingcap": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "smart": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "bankroll": 1338.15,
+   "public_bankroll": 806.43
   }
  ],
- "graded_at": "2026-12-13T16:11:15Z",
+ "graded_at": "2026-12-14T16:11:04Z",
  "smart_record": {
   "w": 1,
   "l": 6,
@@ -16054,9 +16143,9 @@
  },
  "smart_profit": -58.75,
  "waiting": {
-  "until": "2026-12-13T17:30:00Z",
+  "until": "2026-12-14T23:00:00Z",
   "kingcap": 0,
-  "cappers": 43,
-  "at": "2026-12-13T16:11:24Z"
+  "cappers": 0,
+  "at": "2026-12-14T16:11:04Z"
  }
 }
