@@ -10,6 +10,10 @@ The rule is H4 from nhl_model.py, frozen on Dec 13 2026: model + price blend lea
 worth 3% or more. At most 5, strongest first (by quarter-Kelly size, so a long shot needs a bigger edge). $10 pretend stakes.
 From Dec 14 2026 only odds of +400 or shorter (Keith: the first day was all long shots). The limit was chosen after seeing how the odds ranges did
 on past games, so those returns don't count as proof. The 100 / 300 pick count starts Dec 14; the four Dec 13 picks stay and are graded.
+Dec 18 2026 (Keith): tonight's opposing goalie is now given to the model (ESPN's probable starter, else the team's last starter, or on a back-to-back
+its other goalie). Before that every pick was scored against a league-average goalie. The rule changed, so the record was wiped (Keith, Dec 18; backup nhl_picks_master_before_2026-12-18.json) and the 100 / 300 count restarts Dec 18
+(COUNT_FROM); earlier picks stay on the record. Each pick's note also lists the numbers behind it: last 5 and 10 games, the opponent's chances
+allowed, the goalie's save % and goals saved vs expected (shown only; tests found they add nothing beyond what the model already uses).
 Nothing here is a proven edge: the test on past seasons came close but did not pass. A saved pick is never changed or removed;
 only its result and the latest price before the game are filled in.
 """
@@ -33,7 +37,8 @@ PICKS = os.path.join(D.REPO, 'data', 'nhl_picks.json')
 MASTER = os.path.join(D.OUT, 'nhl_picks_master.json')   # the record itself, outside the repo: a site update can't drop a saved pick
 LAB = os.path.join(D.REPO, 'sheet', 'data', 'nhl_xg.json')
 KEY, EDGE, MOST, STAKE, LATEST = 'gtest', 0.03, 5, 10, 17
-LONGEST, COUNT_FROM = 5.0, '2026-12-14'   # +400 as decimal odds; first day that counts toward 100 and 300
+LONGEST, COUNT_FROM = 5.0, '2026-12-18'   # +400 as decimal odds; first day that counts toward 100 and 300 (Dec 14 until the goalie fix)
+RULE = 'H4 + goalie (Dec 18)'
 DRY = '--dry' in sys.argv
 NAME = {v: k for k, v in M.TEAM.items()}
 NAME['UTA'] = 'Utah Mammoth'
@@ -66,8 +71,13 @@ def slate(day):
     for e in j.get('events') or []:
         c = {x['homeAway']: x['team']['displayName'] for x in e['competitions'][0]['competitors']}
         if M.TEAM.get(c['home']) and M.TEAM.get(c['away']):
+            gk = {}   # team -> ESPN's probable starting goalie (name)
+            for x in e['competitions'][0]['competitors']:
+                for pr in x.get('probables') or []:
+                    if pr.get('name') == 'probableStartingGoalie' and (pr.get('athlete') or {}).get('displayName'):
+                        gk[M.TEAM.get(x['team']['displayName'])] = pr['athlete']['displayName']
             out.append({'id': e['id'], 'start': e['date'], 'home': M.TEAM[c['home']], 'away': M.TEAM[c['away']], 'state': e['status']['type']['state'],
-                        'ok': e['status']['type']['name'] not in ('STATUS_POSTPONED', 'STATUS_CANCELED')})
+                        'ok': e['status']['type']['name'] not in ('STATUS_POSTPONED', 'STATUS_CANCELED'), 'gk': gk})
     return out
 
 
@@ -115,13 +125,52 @@ def roster(before):
     return out, last
 
 
+def starts(day):
+    """team -> [(date, goalie id)] of this season's starts before day, oldest first"""
+    out = collections.defaultdict(list)
+    for g in D.load(D.path('games.json')):
+        if g['season'] == D.SEASONS[-1] and g['date'] < day:
+            for b in D.load(D.path('game', '%d.json' % g['id']))['box']:
+                if b[3] == 'G' and b[8]:
+                    out[b[2]].append((g['date'], b[0]))
+    return {t: sorted(v) for t, v in out.items()}
+
+
+def starter(team, probable, day, last, S):
+    """tonight's goalie for team: (NHL id, name, where it came from) or None"""
+    gs = {pid: v[2] for pid, v in last.items() if v[1] == 'G' and v[0] == team}
+    if probable:
+        f = M.fold(probable)
+        hit = [pid for pid, nm in gs.items() if M.fold(nm) == f] or [pid for pid, nm in gs.items() if M.fold(nm).split()[-1:] == f.split()[-1:]]
+        if len(hit) == 1:
+            return hit[0], gs[hit[0]], 'ESPN probable'
+    st = S.get(team) or []
+    if not st:
+        return None
+    yday = (datetime.date.fromisoformat(day) - datetime.timedelta(days=1)).isoformat()
+    if st[-1][0] == yday:   # played last night: the other goalie with the most of the last 10 starts usually goes
+        c = collections.Counter(pid for _, pid in st[-10:] if pid != st[-1][1])
+        if c:
+            pid = c.most_common(1)[0][0]
+            return pid, gs.get(pid) or (last.get(pid) or ('', '', str(pid)))[2], 'back-to-back backup'
+    pid = st[-1][1]
+    return pid, gs.get(pid) or (last.get(pid) or ('', '', str(pid)))[2], 'last start'
+
+
 def offers_today(games, day):
-    R, _ = roster(day)
+    R, last = roster(day)
+    S = starts(day)
     px = {e['id']: goal_prices(e['id']) for e in games}
     names = espn_names({a for p in px.values() for a in p})
     up, off, lost = [], [], 0
     for n, e in enumerate(games):
-        box = []
+        box, gks = [], {}
+        for t in (e['home'], e['away']):   # tonight's goalies, so the model knows who the shooters face
+            s = starter(t, e.get('gk', {}).get(t), day, last, S)
+            if s:
+                gks[t] = s
+                box.append([s[0], s[1], t, 'G', 0, 0, 0, '0:00', 1])
+                print('goalie %s %s (%s)' % (t, s[1], s[2]))
         for a, o in px[e['id']].items():
             m = [x for x in R.get(M.fold(names.get(a, '')), []) if x[1] in (e['home'], e['away'])]
             if len(m) != 1:
@@ -129,7 +178,8 @@ def offers_today(games, day):
                 continue
             pid, t, pos, nm = m[0]
             box.append([pid, nm, t, pos, 0, 0, 0, '0:00', 0])
-            off.append({'pid': pid, 'name': names[a], 'aid': a, 'team': t, 'opp': e['away'] if t == e['home'] else e['home'], 'odds': o, 'e': e})
+            opp = e['away'] if t == e['home'] else e['home']
+            off.append({'pid': pid, 'name': names[a], 'aid': a, 'team': t, 'opp': opp, 'odds': o, 'e': e, 'gk': gks.get(opp)})
         up.append(({'id': n + 1, 'date': day, 'season': D.SEASONS[-1], 'home': e['home'], 'away': e['away'], 'up': 1}, {'shots': [], 'box': box}))
     print('today: %d games, %d goal prices matched, %d not (new player or name)' % (len(games), len(off), lost))
     return up, off
@@ -202,12 +252,15 @@ def prices(S):
 
 
 # ---------- expected-goals tables for the Stats page ----------
-def lab(use, picks, day):
+def tables(day):
+    """this season's skater, team and goalie numbers before day (Stats & Matchups and the pick notes)"""
     bx = np.load(D.path('xg.npy'))
     P, T, GK = collections.defaultdict(list), collections.defaultdict(list), collections.defaultdict(list)
     ice = {}
     games = [g for g in D.load(D.path('games.json')) if g['season'] == D.SEASONS[-1] and g['date'] < day]
     for d in sorted({g['date'] for g in games}):
+        if not os.path.exists(D.path('toi', d + '.json')):   # Dec 18: the NHL stats site refuses these since Dec 16; box-score ice time is used
+            continue
         for r in D.load(D.path('toi', d + '.json')):
             ice[(r[0], r[1])] = (r[4] / 60, r[5] / 60)
     _, last = roster(day)
@@ -254,6 +307,39 @@ def lab(use, picks, day):
         h = np.array(H[-n:] if n else H, float)
         return [len(h), r2(h[:, 0].sum() * k), int(h[:, 1].sum()), int(h[:, 2].sum())]
     go = [[pid, last[pid][2], last[pid][0], gc(H, 10), gc(H, 0)] for pid, H in GK.items() if len(H) >= 3 and pid in last]
+    return {'sk': sk, 'te': te, 'go': go, 'games': games}
+
+
+def why(o, tb):
+    """the numbers behind a pick, for its note: form, the opponent's defense, tonight's goalie"""
+    out = []
+    s = next((x for x in tb['sk'] if x[0] == o['pid']), None)
+    if s:
+        f5, f10 = s[4], s[5]
+        out.append('Last %d: %d G on %d shots (%.1f xG)' % (f5[0], f5[2], f5[3], f5[1]) + ' · last %d: %d G, %d shots' % (f10[0], f10[2], f10[3]))
+    te = {x[0]: x[1] for x in tb['te'] if x[1][0]}
+    if o['opp'] in te:
+        by = sorted(te, key=lambda t: -te[t][5])   # xG allowed a game, last 10
+        r = by.index(o['opp']) + 1
+        out.append('%s allow the %s-most chances (last 10)' % (o['opp'], ordinal(r)))
+    gk = o.get('gk')
+    if gk:
+        g = next((x for x in tb['go'] if x[0] == gk[0]), None)
+        if g and g[4][0]:
+            n, xga, ga, sv = g[4]
+            out.append('vs %s %s, %d GP' % (gk[1], ('.%03d' % round(1000 * sv / (sv + ga))) if sv + ga else '', n) + (', %+.1f goals saved vs expected' % (xga - ga)) + ('' if gk[2] == 'ESPN probable' else ' (goalie not confirmed: %s)' % gk[2]))
+        else:
+            out.append('vs %s (few games this season)' % gk[1])
+    return ' · '.join(out)
+
+
+def ordinal(n):
+    return '%d%s' % (n, 'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th'))
+
+
+def lab(use, picks, day, tb=None):
+    tb = tb or tables(day)
+    sk, te, go, games = tb['sk'], tb['te'], tb['go'], tb['games']
     ids = {o['pid'] for o in picks}
     tn = [{'id': o['pid'], 'opp': o['opp'], 'home': o['team'] == o['e']['home'], 'at': o['e']['start'], 'odds': am(o['odds']), 'p': round(o['p'], 3), 'pick': o['pid'] in ids} for o in use]
     return {'updated': now().isoformat(timespec='minutes'), 'through': games[-1]['date'], 'day': day, 'games': len(games),
@@ -292,15 +378,20 @@ def main():
     use = chances(off, L, day) if len(L) and off else []
     picks = []
     priced = len({o['e']['id'] for o in use})
+    tb = None
     if t.hour < 12 and priced < 0.75 * len(todo):
         print('only %d of %d games have prices yet; picks wait for the next run' % (priced, len(todo)))
-    elif day not in S['days'] and use and t.hour < LATEST:
+    late = t.hour >= LATEST and '--now' not in sys.argv   # --now: make today's picks after 5 PM (by hand, while games are still to start)
+    if not (t.hour < 12 and priced < 0.75 * len(todo)) and day not in S['days'] and use and not late:
+        tb = tables(day)
         picks, good = choose(use)
         S['days'][day] = {'at': t.isoformat(timespec='minutes'), 'offers': len(use), 'worth': good, 'picks': len(picks)}
         for o in picks:
-            S['bets'].append({'capper': KEY, 'post': 'g%s-%d' % (day, o['pid']), 'date': day, 'title': o['name'] + ' anytime goal', 'odds': am(o['odds']), 'stake': STAKE,
+            w = why(o, tb)
+            S['bets'].append({'capper': KEY, 'post': 'g%s-%d' % (day, o['pid']), 'date': day, 'title': o['name'] + ' anytime goal', 'odds': am(o['odds']), 'stake': STAKE, 'rule': RULE,
+                              'goalie': '%s (%s)' % (o['gk'][1], o['gk'][2]) if o.get('gk') else '',
                               'legs': [{'text': o['name'] + ' anytime goal', 'spec': {'k': 'p', 'sp': 'NHL', 'player': o['name'], 'stat': 'atg', 'min': 1, 'team': NAME[o['team']]}, 'res': 'pending'}],
-                              'note': 'Our chance %.0f%%, the price needs %.0f%%. Worth it at %s or better. Saved %s ET, %s, $10 pretend bet.' % (100 * o['p'], 100 / o['odds'], worth(o['p']), t.strftime('%I:%M %p').lstrip('0'), 'DraftKings price'),
+                              'note': 'Our chance %.0f%%, the price needs %.0f%%. Worth it at %s or better. Saved %s ET, %s, $10 pretend bet.' % (100 * o['p'], 100 / o['odds'], worth(o['p']), t.strftime('%I:%M %p').lstrip('0'), 'DraftKings price') + (' ' + w + '.' if w else ''),
                               'res': 'pending', 'profit': None, 'live': True, 'p': round(o['p'], 4), 'model': round(o['m'], 4), 'saved': t.isoformat(timespec='seconds'),
                               'last': am(o['odds']), 'lastAt': t.isoformat(timespec='minutes'), 'pid': o['pid'], 'aid': o['aid'], 'eid': o['e']['id'], 'start': o['e']['start'], 'home': o['e']['home']})
             print('PICK %-24s %s v %s %s ours %.1f%% model %.1f%%' % (o['name'], o['team'], o['opp'], am(o['odds']), 100 * o['p'], 100 * o['m']))
@@ -309,7 +400,7 @@ def main():
     write(MASTER, S)
     write(PICKS, S)
     today = {b['pid'] for b in S['bets'] if b['date'] == day}
-    write(LAB, lab(use, [o for o in use if o['pid'] in today], day))
+    write(LAB, lab(use, [o for o in use if o['pid'] in today], day, tb))
 
 
 if __name__ == '__main__':
