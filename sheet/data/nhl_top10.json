@@ -1,0 +1,434 @@
+{
+ "day": "2026-12-22",
+ "made": "2026-12-24T14:26-05:00",
+ "r": 19.3,
+ "games": [
+  {
+   "id": "401892983",
+   "away": "STL",
+   "home": "TBL",
+   "start": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "401892984",
+   "away": "BOS",
+   "home": "NYI",
+   "start": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "401892985",
+   "away": "NJD",
+   "home": "NYR",
+   "start": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "401892986",
+   "away": "BUF",
+   "home": "PIT",
+   "start": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "401892987",
+   "away": "MTL",
+   "home": "CBJ",
+   "start": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "401892988",
+   "away": "TOR",
+   "home": "DET",
+   "start": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "401892989",
+   "away": "WPG",
+   "home": "NSH",
+   "start": "2026-12-23T01:00Z"
+  },
+  {
+   "id": "401892990",
+   "away": "CGY",
+   "home": "DAL",
+   "start": "2026-12-23T01:00Z"
+  },
+  {
+   "id": "401892991",
+   "away": "LAK",
+   "home": "MIN",
+   "start": "2026-12-23T01:00Z"
+  },
+  {
+   "id": "401892993",
+   "away": "VGK",
+   "home": "ANA",
+   "start": "2026-12-23T02:30Z"
+  },
+  {
+   "id": "401892992",
+   "away": "SJS",
+   "home": "SEA",
+   "start": "2026-12-23T02:40Z"
+  }
+ ],
+ "shots": [
+  {
+   "pid": 8483445,
+   "name": "Cutter Gauthier",
+   "team": "ANA",
+   "opp": "VGK",
+   "eid": "401892993",
+   "start": "2026-12-23T02:30Z",
+   "xs": 4.11,
+   "p2": 0.894,
+   "p3": 0.749,
+   "p4": 0.567,
+   "line": {
+    "need": 4,
+    "odds": "-120",
+    "p": 0.567,
+    "price": 0.545
+   },
+   "value": null,
+   "sog": 4
+  },
+  {
+   "pid": 8485366,
+   "name": "Matthew Schaefer",
+   "team": "NYI",
+   "opp": "BOS",
+   "eid": "401892984",
+   "start": "2026-12-23T00:00Z",
+   "xs": 3.75,
+   "p2": 0.866,
+   "p3": 0.697,
+   "p4": 0.503,
+   "line": {
+    "need": 4,
+    "odds": "-105",
+    "p": 0.503,
+    "price": 0.512
+   },
+   "value": null,
+   "sog": 7
+  },
+  {
+   "pid": 8476453,
+   "name": "Nikita Kucherov",
+   "team": "TBL",
+   "opp": "STL",
+   "eid": "401892983",
+   "start": "2026-12-23T00:00Z",
+   "xs": 3.68,
+   "p2": 0.859,
+   "p3": 0.686,
+   "p4": 0.49,
+   "line": {
+    "need": 4,
+    "odds": "+105",
+    "p": 0.49,
+    "price": 0.488
+   },
+   "value": null,
+   "sog": 3
+  },
+  {
+   "pid": 8481559,
+   "name": "Jack Hughes",
+   "team": "NJD",
+   "opp": "NYR",
+   "eid": "401892985",
+   "start": "2026-12-23T00:00Z",
+   "xs": 3.67,
+   "p2": 0.859,
+   "p3": 0.685,
+   "p4": 0.488,
+   "line": {
+    "need": 4,
+    "odds": "+115",
+    "p": 0.488,
+    "price": 0.465
+   },
+   "value": null,
+   "sog": 6
+  },
+  {
+   "pid": 8476887,
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "WPG",
+   "eid": "401892989",
+   "start": "2026-12-23T01:00Z",
+   "xs": 3.61,
+   "p2": 0.852,
+   "p3": 0.674,
+   "p4": 0.475,
+   "line": {
+    "need": 4,
+    "odds": "+145",
+    "p": 0.475,
+    "price": 0.408
+   },
+   "value": {
+    "need": 4,
+    "odds": "+145",
+    "p": 0.475,
+    "price": 0.408,
+    "edge": 0.164,
+    "hit": true
+   },
+   "sog": 4
+  },
+  {
+   "pid": 8484801,
+   "name": "Macklin Celebrini",
+   "team": "SJS",
+   "opp": "SEA",
+   "eid": "401892992",
+   "start": "2026-12-23T02:40Z",
+   "xs": 3.57,
+   "p2": 0.848,
+   "p3": 0.668,
+   "p4": 0.467,
+   "line": {
+    "need": 4,
+    "odds": "-125",
+    "p": 0.467,
+    "price": 0.556
+   },
+   "value": null,
+   "sog": 2
+  },
+  {
+   "pid": 8477956,
+   "name": "David Pastrnak",
+   "team": "BOS",
+   "opp": "NYI",
+   "eid": "401892984",
+   "start": "2026-12-23T00:00Z",
+   "xs": 3.5,
+   "p2": 0.841,
+   "p3": 0.656,
+   "p4": 0.454,
+   "line": {
+    "need": 4,
+    "odds": "+105",
+    "p": 0.454,
+    "price": 0.488
+   },
+   "value": null,
+   "sog": 1
+  },
+  {
+   "pid": 8481557,
+   "name": "Matt Boldy",
+   "team": "MIN",
+   "opp": "LAK",
+   "eid": "401892991",
+   "start": "2026-12-23T01:00Z",
+   "xs": 3.48,
+   "p2": 0.839,
+   "p3": 0.653,
+   "p4": 0.45,
+   "line": {
+    "need": 4,
+    "odds": "-105",
+    "p": 0.45,
+    "price": 0.512
+   },
+   "value": null,
+   "sog": 3
+  },
+  {
+   "pid": 8478398,
+   "name": "Kyle Connor",
+   "team": "WPG",
+   "opp": "NSH",
+   "eid": "401892989",
+   "start": "2026-12-23T01:00Z",
+   "xs": 3.38,
+   "p2": 0.828,
+   "p3": 0.636,
+   "p4": 0.431,
+   "line": {
+    "need": 4,
+    "odds": "+100",
+    "p": 0.431,
+    "price": 0.5
+   },
+   "value": null,
+   "sog": 4
+  },
+  {
+   "pid": 8479337,
+   "name": "Alex DeBrincat",
+   "team": "DET",
+   "opp": "TOR",
+   "eid": "401892988",
+   "start": "2026-12-23T00:00Z",
+   "xs": 3.36,
+   "p2": 0.826,
+   "p3": 0.632,
+   "p4": 0.427,
+   "line": {
+    "need": 4,
+    "odds": "-115",
+    "p": 0.427,
+    "price": 0.535
+   },
+   "value": null,
+   "sog": 2
+  }
+ ],
+ "shots_value": [
+  {
+   "pid": 8476887,
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "WPG",
+   "eid": "401892989",
+   "start": "2026-12-23T01:00Z",
+   "xs": 3.61,
+   "p2": 0.852,
+   "p3": 0.674,
+   "p4": 0.475,
+   "line": {
+    "need": 4,
+    "odds": "+145",
+    "p": 0.475,
+    "price": 0.408
+   },
+   "value": {
+    "need": 4,
+    "odds": "+145",
+    "p": 0.475,
+    "price": 0.408,
+    "edge": 0.164,
+    "hit": true
+   },
+   "sog": 4
+  },
+  {
+   "pid": 8477498,
+   "name": "Darnell Nurse",
+   "team": "SJS",
+   "opp": "SEA",
+   "eid": "401892992",
+   "start": "2026-12-23T02:40Z",
+   "xs": 1.73,
+   "p2": 0.506,
+   "p3": 0.253,
+   "p4": 0.106,
+   "line": {
+    "need": 2,
+    "odds": "+115",
+    "p": 0.506,
+    "price": 0.465
+   },
+   "value": {
+    "need": 2,
+    "odds": "+115",
+    "p": 0.506,
+    "price": 0.465,
+    "edge": 0.088,
+    "hit": false
+   },
+   "sog": 1
+  },
+  {
+   "pid": 8477149,
+   "name": "Scott Sabourin",
+   "team": "TBL",
+   "opp": "STL",
+   "eid": "401892983",
+   "start": "2026-12-23T00:00Z",
+   "xs": 0.8,
+   "p2": 0.192,
+   "p3": 0.05,
+   "p4": 0.011,
+   "line": {
+    "need": 1,
+    "odds": "+100",
+    "p": 0.542,
+    "price": 0.5
+   },
+   "value": {
+    "need": 1,
+    "odds": "+100",
+    "p": 0.542,
+    "price": 0.5,
+    "edge": 0.084,
+    "hit": false
+   },
+   "sog": 0
+  },
+  {
+   "pid": 8475765,
+   "name": "Vladimir Tarasenko",
+   "team": "NYR",
+   "opp": "NJD",
+   "eid": "401892985",
+   "start": "2026-12-23T00:00Z",
+   "xs": 1.62,
+   "p2": 0.474,
+   "p3": 0.226,
+   "p4": 0.09,
+   "line": {
+    "need": 2,
+    "odds": "+125",
+    "p": 0.474,
+    "price": 0.444
+   },
+   "value": {
+    "need": 2,
+    "odds": "+125",
+    "p": 0.474,
+    "price": 0.444,
+    "edge": 0.067,
+    "hit": false
+   },
+   "sog": 1
+  }
+ ],
+ "goals": [],
+ "priced": {
+  "shots": 200,
+  "goals": 0,
+  "players": 400
+ },
+ "graded": true,
+ "record": {
+  "nights": 1,
+  "since": "2026-12-22",
+  "tot": {
+   "top_shots": 36,
+   "top_n": 10,
+   "top_3plus": 7,
+   "top_expected": 36.11,
+   "value_bets": 4,
+   "value_hits": 1,
+   "value_profit": -1.55,
+   "goal_n": 0,
+   "goal_hits": 0,
+   "goal_expected": 0,
+   "goal_value_bets": 0,
+   "goal_value_profit": 0
+  },
+  "last": [
+   {
+    "top_shots": 36,
+    "top_n": 10,
+    "top_3plus": 7,
+    "top_expected": 36.11,
+    "value_bets": 4,
+    "value_hits": 1,
+    "value_profit": -1.55,
+    "goal_n": 0,
+    "goal_hits": 0,
+    "goal_expected": 0,
+    "goal_value_bets": 0,
+    "goal_value_profit": 0,
+    "day": "2026-12-22"
+   }
+  ]
+ }
+}
