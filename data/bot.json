@@ -2,8 +2,8 @@
  "version": 1,
  "start": 1000,
  "bankroll": 601.13,
- "at_risk": 0,
- "updated": "2026-12-24T16:01:31Z",
+ "at_risk": 100,
+ "updated": "2026-12-25T23:02:47Z",
  "record": {
   "w": 96,
   "l": 166,
@@ -21,7 +21,7 @@
   "p": 1
  },
  "kingcap_profit": -133.2,
- "note": "Waiting for KingCap's picks (bets by 6:00 PM ET). Graded last night: own bets 0-1, -$50.00 (Bucks lost 96-104); KingCap 1-4, -$78.07 (Suggs over 29.5 PRA hit); Smart 0-1, -$25.00 (Wizards lost); public 1-0, +$4.81. Closing lines: 2 legs, 2 bets updated; all time beat 53, even 39, missed 39.",
+ "note": "No bets of my own today: rechecked at 6 PM ET with fresh prices and the experts' picks (11 KingCap, 48 cappers), and nothing met the rules in the three games left. NFL: Rams +168 was the best side (38.5% vs 37.3%, +1.2 points), short of the 1.5 needed, and the line moved toward Seattle. NBA ML singles cut back (beat 3, missed 11), so they need +4 points; Thunder, Timberwolves, Nuggets and Warriors were all below zero. No parlay (no side at 65%). No goal prop (no NHL tonight). No longshot: no underdog at +400 or longer, NFL teams are not allowed, and a parlay needs 3 games. No public bets, since there were no games to compare. No new grading: no pending bet's game has gone final since the 5 PM run.",
  "bets": [
   {
    "id": "2026-11-08-1",
@@ -15299,6 +15299,191 @@
    "profit": -25,
    "result": "Wizards 112-125",
    "clv": "beat"
+  },
+  {
+   "id": "2026-12-25-k1",
+   "date": "2026-12-25",
+   "placed": "2026-12-25T17:21:07Z",
+   "cat": "kingcap",
+   "title": "KingCap: Buffalo Bills/Denver Broncos over 53.5",
+   "legs": [
+    {
+     "sp": "NFL",
+     "game": "Buffalo Bills @ Denver Broncos",
+     "start": "2026-12-25T21:30Z",
+     "status": "pending",
+     "result": "",
+     "kind": "total",
+     "sel": "Buffalo Bills/Denver Broncos over 53.5",
+     "ou": "over",
+     "line": 53.5,
+     "team": "Buffalo Bills",
+     "opp": "Denver Broncos",
+     "odds": -105,
+     "book": "DraftKings",
+     "model_p": 0.5005,
+     "implied_p": 0.5122,
+     "close": {
+      "odds": -105,
+      "line": 53.5,
+      "book": "DraftKings"
+     },
+     "clv": "even"
+    }
+   ],
+   "odds": -105,
+   "book": "DraftKings",
+   "stake": 25,
+   "to_win": 23.81,
+   "model_p": 0.5005,
+   "edge": -0.0117,
+   "sources": "Total no-vig 50% | KingCap Medium, 1 sites agree, 1 disagree",
+   "why": "Model 50% vs DraftKings -105 (51%); KingCap confidence Medium.",
+   "status": "pending",
+   "profit": null,
+   "result": "",
+   "clv": "even"
+  },
+  {
+   "id": "2026-12-25-k2",
+   "date": "2026-12-25",
+   "placed": "2026-12-25T17:21:07Z",
+   "cat": "kingcap",
+   "title": "KingCap: Walker Kessler rebounds over 11.5",
+   "legs": [
+    {
+     "sp": "NBA",
+     "game": "Philadelphia 76ers @ Los Angeles Lakers",
+     "start": "2026-12-25T22:00Z",
+     "status": "pending",
+     "result": "",
+     "kind": "prop",
+     "sel": "Walker Kessler rebounds over 11.5",
+     "player": "Walker Kessler",
+     "team": "Los Angeles Lakers",
+     "stat": "rebounds",
+     "ou": "over",
+     "line": 11.5,
+     "odds": -122,
+     "book": "FanDuel",
+     "model_p": 0.5188,
+     "implied_p": 0.5495
+    }
+   ],
+   "odds": -122,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 20.49,
+   "model_p": 0.5188,
+   "edge": -0.0308,
+   "sources": "Prop no-vig 52% | KingCap Medium, 0 sites agree, 0 disagree",
+   "why": "Model 52% vs FanDuel -122 (55%); KingCap confidence Medium.",
+   "status": "pending",
+   "profit": null,
+   "result": ""
+  },
+  {
+   "id": "2026-12-25-k3",
+   "date": "2026-12-25",
+   "placed": "2026-12-25T17:21:07Z",
+   "cat": "kingcap",
+   "title": "KingCap: LaMelo Ball threes over 3.5",
+   "legs": [
+    {
+     "sp": "NBA",
+     "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+     "start": "2026-12-26T01:00Z",
+     "status": "pending",
+     "result": "",
+     "kind": "prop",
+     "sel": "LaMelo Ball threes over 3.5",
+     "player": "LaMelo Ball",
+     "team": "Minnesota Timberwolves",
+     "stat": "threes",
+     "ou": "over",
+     "line": 3.5,
+     "odds": -142,
+     "book": "FanDuel",
+     "model_p": 0.552,
+     "implied_p": 0.5868
+    }
+   ],
+   "odds": -142,
+   "book": "FanDuel",
+   "stake": 25,
+   "to_win": 17.61,
+   "model_p": 0.552,
+   "edge": -0.0348,
+   "sources": "Prop no-vig 55% | KingCap Medium, 0 sites agree, 0 disagree",
+   "why": "Model 55% vs FanDuel -142 (59%); KingCap confidence Medium.",
+   "status": "pending",
+   "profit": null,
+   "result": ""
+  },
+  {
+   "title": "2-leg Smart parlay: Boston Celtics + Buffalo Bills/Denver Broncos over 53.5",
+   "legs": [
+    {
+     "sp": "NBA",
+     "kind": "ml",
+     "game": "Miami Heat @ Boston Celtics",
+     "start": "2026-12-25T19:30Z",
+     "sel": "Boston Celtics ML",
+     "team": "Boston Celtics",
+     "opp": "Miami Heat",
+     "odds": -230,
+     "book": "FanDuel",
+     "model_p": 0.6872,
+     "implied_p": 0.697,
+     "status": "won",
+     "result": "Celtics 131-85",
+     "close": {
+      "odds": -230,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "even"
+    },
+    {
+     "sp": "NFL",
+     "game": "Buffalo Bills @ Denver Broncos",
+     "start": "2026-12-25T21:30Z",
+     "status": "pending",
+     "result": "",
+     "kind": "total",
+     "sel": "Buffalo Bills/Denver Broncos over 53.5",
+     "ou": "over",
+     "line": 53.5,
+     "team": "Buffalo Bills",
+     "opp": "Denver Broncos",
+     "odds": -105,
+     "book": "DraftKings",
+     "model_p": 0.5005,
+     "implied_p": 0.5122,
+     "close": {
+      "odds": -105,
+      "line": 53.5,
+      "book": "DraftKings"
+     },
+     "clv": "even"
+    }
+   ],
+   "odds": 180,
+   "book": "best price per leg",
+   "to_win": 45.03,
+   "model_p": 0.3439,
+   "edge": -0.013,
+   "sources": "Boston Celtics ML 69% (model pick); Buffalo Bills/Denver Broncos over 53.5 50% (KingCap pick (Medium), model agrees)",
+   "why": "Model 34% to hit vs 36% priced in; expected value -4% of the stake.",
+   "id": "2026-12-25-s4",
+   "date": "2026-12-25",
+   "placed": "2026-12-25T17:21:10Z",
+   "cat": "smart",
+   "stake": 25,
+   "status": "pending",
+   "profit": null,
+   "result": "",
+   "clv": "even"
   }
  ],
  "public": [
@@ -19801,17 +19986,12 @@
    "public_bankroll": 810.76
   }
  ],
- "graded_at": "2026-12-24T16:01:20Z",
+ "graded_at": "2026-12-25T22:04:05Z",
  "smart_record": {
   "w": 5,
   "l": 17,
   "p": 0
  },
  "smart_profit": -132.39,
- "waiting": {
-  "until": "2026-12-24T23:00:00Z",
-  "kingcap": 0,
-  "cappers": 2,
-  "at": "2026-12-24T16:01:31Z"
- }
+ "waiting": null
 }
