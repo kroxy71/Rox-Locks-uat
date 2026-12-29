@@ -1171,7 +1171,7 @@
   }
   function renderTop(segHtml, gamesView) {
     // Dec 24 (Keith): several nights (last graded, tonight, previews of the next game days); pick one with the day buttons
-    const all = (S.top && (S.top.nights || [S.top])) || [], tdy = dayKey(new Date().toISOString());
+    const tdy = dayKey(new Date().toISOString()), all = three((S.top && (S.top.nights || [S.top])) || [], tdy);
     if (S.xgv.d == null || !all.some((n) => n.day === S.xgv.d)) S.xgv.d = (all.find((n) => n.day >= tdy) || all[all.length - 1] || {}).day;
     const T = all.find((n) => n.day === S.xgv.d), pc = (v) => Math.round(100 * v) + '%', chip = '<span class="count-pill" title="Our chance is worth more than the DraftKings price">\ud83d\udcb2 value</span>';
     const units = (v) => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(v).toFixed(2) + 'u';
@@ -1247,7 +1247,7 @@
     }).join('') + '</div><p class="note">The projected total leans on the book\'s total (the market is hard to beat), so a big lean is rare and worth a look, not a bet by itself.</p>';
   }
   function renderTopFb(sp) {
-    const TT = topOf(sp), all = (TT && (TT.nights || [TT])) || [], tdy = dayKey(new Date().toISOString()), fb = FBS(sp), nba = sp === 'nba';
+    const TT = topOf(sp), tdy = dayKey(new Date().toISOString()), all = three((TT && (TT.nights || [TT])) || [], tdy), fb = FBS(sp), nba = sp === 'nba';
     if (S.xgv.dn == null || !all.some((n) => n.day === S.xgv.dn)) S.xgv.dn = (all.find((n) => n.day >= tdy) || all[all.length - 1] || {}).day;
     const T = all.find((n) => n.day === S.xgv.dn), pc = (v) => Math.round(100 * v) + '%', chip = '<span class="count-pill" title="Our chance beats the best FanDuel or DraftKings price">\ud83d\udcb2 value</span>';
     const units = (v) => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(v).toFixed(2) + 'u';
@@ -1523,6 +1523,8 @@
   }
   // Dec 26 (Keith): hockey is cleaned up to four tabs; the other sports keep theirs until they get the same treatment
   // Dec 27: NFL too (Keith: "the same format for the nfl")
+  // Dec 29 (Keith): every sport shows 3 day buttons: the last game day before today (how the picks did), then today / the next 2 game days
+  function three(all, tdy) { const past = all.filter((n) => n.day < tdy), up = all.filter((n) => n.day >= tdy), L = past.slice(-1).concat(up.slice(0, 2)); return L.length >= 3 || !past.length ? L : past.slice(-(3 - up.slice(0, 2).length)).concat(up.slice(0, 2)); }
   const NHL_TABS = [['xg', 'Tonight'], ['players', 'Players'], ['teams', 'Teams'], ['acc', 'Accuracy']], TONIGHT = (sp) => sp === 'nhl' || sp === 'nfl' || sp === 'nba' || sp === 'ncaaf';   // Dec 28: every sport
   function fixTab() { if (TONIGHT(S.sp)) { if (!NHL_TABS.some(([k]) => k === S.tab)) S.tab = 'xg'; } else if (S.tab === 'xg') S.tab = 'slate'; }
   function renderTabs() {

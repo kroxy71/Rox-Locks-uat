@@ -7,8 +7,9 @@ Reads the Sharp Sheet lists (sheet/data/<sport>_top10.json), our anytime goals (
 and the Value finder (sheet/data/value.json). Writes into --out:
   card.html   the "Our picks" email section (inline styles, works in Gmail)
   card.txt    the same as plain text
-  card_kc.png       KingCap's picks (with --kc picks.json), the same look
-  card_<sport>.png  a 1080x1350 image per sport for X / Instagram (only when Pillow is installed; 8 picks an image)
+  card_kc.png   KingCap's picks (with --kc picks.json): by sport, his quote under each pick, leans on one card
+  card_rl.png   our picks in the same layout, by sport (card_rl_2.png ... when one image would be too tall)
+                Images need Pillow; without it there are none and the email still goes out.
   card.json   the picks used, with counts
 NFL and college picks are ON TRIAL (Dec 29: 3-15 and 1-5; projection test pending) and are left out until they pass.
 Prints 'picks N' (0 = nothing of ours today). Standard library + optional Pillow.
@@ -221,16 +222,25 @@ def font(size, bold=False):
 
 CONV_COL = {'High': GOOD, 'Medium': '#ffd166', 'Low': MUTED}
 CONV_WORD = {'High': 'HIGH', 'Medium': 'MEDIUM', 'Low': 'LOW'}
+GOLD = '#ffc21a'
+# one colour per sport, used for its section bar and every label in it
+SP_COL = {'NFL': '#5b8cff', 'NCAAF': '#d9a066', 'NHL': '#53d8f0', 'NBA': '#ff8a3d', 'MLB': '#b07cff', 'NCAAB': '#f06292'}
+SP_NAME = {'NFL': 'NFL', 'NCAAF': 'COLLEGE FOOTBALL', 'NHL': 'NHL', 'NBA': 'NBA', 'MLB': 'MLB', 'NCAAB': 'COLLEGE BASKETBALL'}
+SP_ORDER = ['NFL', 'NCAAF', 'NBA', 'NHL', 'NCAAB', 'MLB']
+BOOKS = ('FanDuel', 'DraftKings', 'BetMGM', 'Caesars', 'ESPN BET', 'Fanatics', 'BetRivers')
 
 
-def our_rows(picks):
-    """one image row per pick of ours: label, name, sub line, big right text, small right text"""
-    out = []
-    for p in picks:
-        out.append({'label': '%s \u00b7 %s' % (p['sp'].upper(), TIER.get(p.get('tier'), '')), 'name': p.get('name', ''),
-                    'sub': '%s \u00b7 %s' % (bet_text(p), p.get('team', '')), 'right': odds_s(p.get('odds')), 'rcol': GOOD,
-                    'rsub': ('%d%% chance' % round(100 * p['p'])) if p.get('p') else ''})
-    return out
+def brand_font(size):
+    """the eye-catching wordmark font: a heavy condensed face (Impact, then Segoe UI Black, then bold)"""
+    from PIL import ImageFont
+    for n in ('impact.ttf', 'Impact.ttf', 'seguibl.ttf', 'Anton-Regular.ttf', 'DejaVuSansCondensed-Bold.ttf'):
+        for d in ('', 'C:/Windows/Fonts/', '/usr/share/fonts/truetype/msttcorefonts/', '/usr/share/fonts/truetype/dejavu/',
+                  os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts') + '/'):
+            try:
+                return ImageFont.truetype(d + n, size)
+            except Exception:
+                pass
+    return font(size, True)
 
 
 def short_game(g):
@@ -244,7 +254,7 @@ def best_price(line):
     """'FanDuel +330, DraftKings +295 at 6:11 PM ET' -> ('+330', 'FanDuel'); the price that pays most"""
     import re
     best = None
-    for book, o in re.findall(r'(FanDuel|DraftKings|BetMGM|Caesars|ESPN BET|Fanatics|BetRivers)\s+([+-]\d{3,4})', line or ''):
+    for book, o in re.findall(r'(%s)\s+([+-]\d{3,4})' % '|'.join(BOOKS), line or ''):
         n = int(o)
         dec = 1 + (n / 100.0 if n > 0 else 100.0 / -n)
         if best is None or dec > best[0]:
@@ -252,20 +262,65 @@ def best_price(line):
     return (best[1], best[2]) if best else ('', '')
 
 
-def kc_rows(picks):
-    """KingCap's firm picks (render_picks.py picks.json 'picks', leans left out), High first"""
+def clean_quote(q):
+    import re
+    q = re.sub(r'\s*\[[\d:\-\u2013 ]+\]', '', q or '').strip()
+    return ('KingCap: ' + q) if q else ''
+
+
+def clean_ts(x):
+    import re
+    return re.sub(r'\s*\[[\d:\-\u2013 ]+\]', '', x or '').strip()
+
+
+def kc_sections(picks):
+    """KingCap's firm picks grouped by sport, High first inside each sport; a line or two of what he said under each"""
     order = {'High': 0, 'Medium': 1, 'Low': 2}
-    firm = sorted([p for p in picks if not p.get('lean')], key=lambda p: order.get(p.get('conv'), 1))
-    out = []
-    for p in firm:
+    groups = {}
+    for p in picks:
+        if p.get('lean'):
+            continue
         conv = p.get('conf') or p.get('conv') or 'Medium'
         o, book = best_price(p.get('line', '') or p.get('live_odds', ''))
-        cat = p.get('cat') or ''
-        sub = ' \u00b7 '.join(x for x in [short_game(p.get('game', '')), p.get('time', '')] if x)
-        out.append({'label': '%s \u00b7 %s' % ((p.get('sp') or '').upper(), cat.upper()), 'name': p.get('bet', ''), 'sub': sub,
-                    'right': o or CONV_WORD.get(conv, 'MEDIUM'), 'rcol': GOOD if o else CONV_COL.get(conv, MUTED),
-                    'rsub': (CONV_WORD.get(conv, '') + (' \u00b7 ' + book if book else '')) if o else '', 'rsubcol': CONV_COL.get(conv, MUTED)})
-    return out
+        sp = (p.get('sp') or '').upper()
+        notes = [x for x in [clean_quote(p.get('quote'))] if x]
+        if p.get('shown'):
+            notes.append('Shown on his bet slip.')
+        groups.setdefault(sp, []).append((order.get(conv, 1), {
+            'label': (p.get('cat') or '').upper(), 'name': p.get('bet', ''),
+            'sub': ' \u00b7 '.join(x for x in [short_game(p.get('game', '')), p.get('time', '')] if x),
+            'notes': notes, 'right': o or 'No price', 'rcol': GOOD if o else MUTED, 'tag': CONV_WORD.get(conv, 'MEDIUM'),
+            'tagcol': CONV_COL.get(conv, MUTED), 'rsub': book or 'no line given', 'rsubcol': MUTED}))
+    return [{'sp': sp, 'rows': [r for _, r in sorted(groups[sp], key=lambda x: x[0])]}
+            for sp in sorted(groups, key=lambda k: SP_ORDER.index(k) if k in SP_ORDER else 99)]
+
+
+def our_sections(picks):
+    out = {}
+    for p in picks:
+        sp = p['sp'].upper()
+        n1 = p.get('why') or reason(p)
+        if p.get('kind') == 'goal' and n1:
+            n1 = 'Last 5 games: ' + n1
+        elif n1:
+            n1 = 'Hit ' + n1
+        n2 = ''
+        if p.get('p') and not p.get('price') and p.get('odds'):
+            try:
+                o = int(str(p['odds']).replace('+', ''))
+                p = dict(p, price=(100.0 / (o + 100) if o > 0 else -o / (100.0 - o)))
+            except ValueError:
+                pass
+        if p.get('p') and p.get('price'):
+            n2 = 'Our chance %d%% vs %d%% in the price' % (round(100 * p['p']), round(100 * p['price']))
+        elif p.get('p'):
+            n2 = 'Our chance %d%%' % round(100 * p['p'])
+        opp = ((' @ ' if p.get('home') is False else ' vs ') + p['opp']) if p.get('opp') else ''
+        out.setdefault(sp, []).append({'label': TIER.get(p.get('tier'), ''), 'name': p.get('name', ''),
+                                       'sub': '%s \u00b7 %s%s' % (bet_text(p), p.get('team', ''), opp), 'notes': [x for x in (n1, n2) if x],
+                                       'right': odds_s(p.get('odds')), 'rcol': GOOD, 'rsub': BOOK.get(p.get('book'), p.get('book') or ''), 'rsubcol': MUTED,
+                                       'tag': ('%d%% CHANCE' % round(100 * p['p'])) if p.get('p') else '', 'tagcol': ICE})
+    return [{'sp': sp, 'rows': out[sp]} for sp in sorted(out, key=lambda k: SP_ORDER.index(k) if k in SP_ORDER else 99)]
 
 
 def fit(dr, text, f, w):
@@ -277,52 +332,170 @@ def fit(dr, text, f, w):
     return text.rstrip() + '\u2026'
 
 
-def draw(path, title, day, rows, recs, empty='No picks tonight: nothing passed our rules.'):
-    """the X / Instagram post image, 1080 wide (Arctic); the height fits the rows (up to 10)"""
+def wrap(dr, text, f, w, most=2):
+    words, lines, cur = (text or '').split(), [], ''
+    for wd in words:
+        t = (cur + ' ' + wd).strip()
+        if dr.textlength(t, font=f) <= w or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = wd
+    if cur:
+        lines.append(cur)
+    if len(lines) > most:
+        lines = lines[:most]
+        lines[-1] = fit(dr, lines[-1] + ' \u2026', f, w)
+    return lines
+
+
+# --- one layout for every card: 1080 wide, 50 px margins, the same header, section bars, rows and footer ---
+W, M, PAD, RIGHT_W = 1080, 50, 30, 250
+ROW_BASE, NOTE_H, BAR_H, GAP = 122, 30, 56, 12
+
+
+def _row_h(dr, r):
+    n = sum(len(wrap(dr, x, font(23), W - 2 * M - 2 * PAD - 10)) for x in r.get('notes', [])[:2])
+    return ROW_BASE + (NOTE_H * min(n, 2) + 10 if n else 0)
+
+
+def _header(dr, im, brand, sub, day):
+    """KINGCAP (gold) or ROX LOCKS (ice) in the heavy wordmark, the card name beside it, the date under it, an accent line"""
+    bf = brand_font(96)
+    col = GOLD if brand == 'KINGCAP' else ICE
+    dr.text((M, 34), brand, fill=col, font=bf)
+    x = M + dr.textlength(brand, font=bf) + 22
+    dr.text((x, 74), sub, fill=TEXT, font=font(44, True))
+    dt = datetime.date.fromisoformat(day)
+    dr.text((M, 152), dt.strftime('%A, %B ') + str(dt.day), fill=MUTED, font=font(32))
+    dr.rectangle((M, 204, M + 140, 210), fill=col)
+    dr.rectangle((M + 140, 207, W - M, 208), fill=LINE)
+    return 236
+
+
+def _section_bar(dr, y, sp):
+    c = SP_COL.get(sp, ICE)
+    dr.rounded_rectangle((M, y, W - M, y + BAR_H - 10), radius=12, fill=PANEL)
+    dr.rounded_rectangle((M, y, M + 12, y + BAR_H - 10), radius=6, fill=c)
+    dr.text((M + 30, y + 7), SP_NAME.get(sp, sp), fill=c, font=font(30, True))
+    return y + BAR_H
+
+
+def _row(dr, y, r, sp):
+    h = _row_h(dr, r)
+    c = SP_COL.get(sp, ICE)
+    dr.rounded_rectangle((M, y, W - M, y + h), radius=18, fill=PANEL, outline=LINE, width=2)
+    dr.rectangle((M + 2, y + 18, M + 6, y + h - 18), fill=c)
+    L = M + PAD
+    room = W - M - PAD - RIGHT_W - L
+    dr.text((L, y + 14), fit(dr, r.get('label', ''), font(21, True), room), fill=c, font=font(21, True))
+    dr.text((L, y + 38), fit(dr, r.get('name', ''), font(36, True), room), fill=TEXT, font=font(36, True))
+    dr.text((L, y + 84), fit(dr, r.get('sub', ''), font(24), room), fill=MUTED, font=font(24))
+    # right column, the same on every row: a small tag (his confidence / our chance), the price, the book
+    R = W - M - PAD
+    tg = r.get('tag', '')
+    if tg:
+        ft = font(19, True)
+        tw = dr.textlength(tg, font=ft)
+        dr.rounded_rectangle((R - tw - 20, y + 12, R, y + 38), radius=13, outline=r.get('tagcol', MUTED), width=2)
+        dr.text((R - tw - 10, y + 13), tg, fill=r.get('tagcol', MUTED), font=ft)
+    o, rs = r.get('right', ''), r.get('rsub', '')
+    fr = font(44, True) if o.startswith(('+', '-')) else font(30, True)
+    dr.text((R - dr.textlength(o, font=fr), y + (40 if o.startswith(('+', '-')) else 48)), o, fill=r.get('rcol', GOOD), font=fr)
+    fs = font(22)
+    dr.text((R - dr.textlength(rs, font=fs), y + 88), rs, fill=r.get('rsubcol', MUTED), font=fs)
+    ny, nl = y + 124, 0
+    if r.get('notes'):
+        dr.line((L, ny - 4, W - M - PAD, ny - 4), fill=LINE, width=1)
+    for note in r.get('notes', []):
+        for ln in wrap(dr, note, font(23), W - 2 * M - 2 * PAD - 10):
+            if nl >= 2:
+                break
+            dr.text((L, ny + 2 + NOTE_H * nl), ln, fill='#b9cbe0', font=font(23))
+            nl += 1
+    return y + h + GAP
+
+
+def _list_card(dr, y, title, items, col):
+    """leans / mentions: one card, one bullet a line (wrapped)"""
+    f = font(24)
+    lines = []
+    for it in items:
+        for i, ln in enumerate(wrap(dr, it, f, W - 2 * M - 2 * PAD - 30, 3)):
+            lines.append((i == 0, ln))
+    h = 64 + 32 * len(lines) + 16
+    dr.rounded_rectangle((M, y, W - M, y + h), radius=18, fill=PANEL, outline=LINE, width=2)
+    dr.text((M + PAD, y + 16), title, fill=col, font=font(26, True))
+    yy = y + 64
+    for first, ln in lines:
+        if first:
+            dr.ellipse((M + PAD + 2, yy + 12, M + PAD + 12, yy + 22), fill=col)
+        dr.text((M + PAD + 28, yy), ln, fill='#cfdcec', font=f)
+        yy += 32
+    return y + h + GAP
+
+
+def dr0():
+    from PIL import Image, ImageDraw
+    return ImageDraw.Draw(Image.new('RGB', (10, 10)))
+
+
+def _measure(sections, lists):
+    from PIL import Image, ImageDraw
+    dr = ImageDraw.Draw(Image.new('RGB', (10, 10)))
+    h = 236
+    for s in sections:
+        h += BAR_H + sum(_row_h(dr, r) + GAP for r in s['rows'])
+    for title, items in lists:
+        n = sum(len(wrap(dr, it, font(24), W - 2 * M - 2 * PAD - 30, 3)) for it in items)
+        h += 64 + 32 * n + 16 + GAP
+    return h + 150
+
+
+def draw_card(path, brand, sub, day, sections, lists, recs, empty='No picks today.'):
+    lists = [(t, [clean_ts(x) for x in items]) for t, items in lists]
+    """one card image: header, sport sections, optional list cards (leans), footer. Height fits the content."""
     try:
         from PIL import Image, ImageDraw
     except Exception:
         return False
-    show = rows[:10]
-    W, H = 1080, max(760, 200 + 138 * len(show) + 160)
+    H = max(600, _measure(sections, lists) - 40 + (40 * len(recs and wrap(dr0(), 'Record: ' + '  \u00b7  '.join(recs), font(26), W - 2 * M) or [])))
     im = Image.new('RGB', (W, H), BG)
     dr = ImageDraw.Draw(im)
-    dt = datetime.date.fromisoformat(day)
-    dr.text((60, 50), title, fill=ICE, font=font(34, True))
-    dr.text((60, 95), dt.strftime('%A, %b ') + str(dt.day), fill=TEXT, font=font(62, True))
-    y, gap, ch = 200, 10, 128
-    fr, fs = font(46, True), font(24)
-    for r in show:
-        dr.rounded_rectangle((50, y, W - 50, y + ch), radius=22, fill=PANEL, outline=LINE, width=2)
-        rw = max(dr.textlength(r.get('right', ''), font=fr), dr.textlength(r.get('rsub', ''), font=fs))
-        room = W - 80 - rw - 30 - 80
-        dr.text((80, y + 10), fit(dr, r.get('label', ''), font(21, True), room), fill=ICE, font=font(21, True))
-        dr.text((80, y + 34), fit(dr, r.get('name', ''), font(35, True), room), fill=TEXT, font=font(35, True))
-        dr.text((80, y + 76), fit(dr, r.get('sub', ''), fs, room), fill=MUTED, font=fs)
-        o = r.get('right', '')
-        dr.text((W - 80 - dr.textlength(o, font=fr), y + 18), o, fill=r.get('rcol', GOOD), font=fr)
-        c = r.get('rsub', '')
-        dr.text((W - 80 - dr.textlength(c, font=fs), y + 76), c, fill=r.get('rsubcol', MUTED), font=fs)
-        y += ch + gap
-    if not show:
-        dr.text((60, 260), empty, fill=MUTED, font=font(36))
-    fy = H - 130
-    dr.line((60, fy, W - 60, fy), fill=LINE, width=2)
-    if recs:
-        dr.text((60, fy + 18), fit(dr, 'Record: ' + '  \u00b7  '.join(recs[:3]), font(26), W - 120), fill=TEXT, font=font(26))
-    dr.text((60, fy + 62), DISCLAIMER, fill=MUTED, font=font(24))
+    y = _header(dr, im, brand, sub, day)
+    for s in sections:
+        y = _section_bar(dr, y, s['sp'])
+        for r in s['rows']:
+            y = _row(dr, y, r, s['sp'])
+    for title, items in lists:
+        y = _list_card(dr, y, title, items, GOLD if brand == 'KINGCAP' else ICE)
+    if not sections and not lists:
+        dr.text((M, y + 20), empty, fill=MUTED, font=font(34))
+    rl = wrap(dr, 'Record: ' + '  \u00b7  '.join(recs), font(26), W - 2 * M) if recs else []
+    fy = H - 80 - 40 * len(rl)
+    dr.line((M, fy, W - M, fy), fill=LINE, width=2)
+    for i, ln in enumerate(rl):
+        dr.text((M, fy + 16 + 38 * i), ln, fill=TEXT, font=font(26))
+    dr.text((M, fy + 22 + 40 * len(rl)), DISCLAIMER, fill=MUTED, font=font(23))
     im.save(path)
     return True
 
 
-def draw_all(out, name, title, day, rows, recs):
-    """up to 10 rows an image, split evenly: name.png, name_2.png, ... ; returns the file names"""
-    made, k = [], max(1, (len(rows) + 9) // 10)
-    per = max(1, -(-len(rows) // k))
-    for j in range(k):
-        fn = name + ('' if j == 0 else '_%d' % (j + 1)) + '.png'
-        t = title + ('' if k == 1 else ' (%d/%d)' % (j + 1, k))
-        if draw(os.path.join(out, fn), t, day, rows[j * per:(j + 1) * per], recs):
+def draw_paged(out, name, brand, sub, day, sections, lists, recs, most=2300):
+    """splits by sport section when one image would pass `most` px tall: name.png, name_2.png ..."""
+    pages, cur = [], []
+    for s in sections:
+        if cur and _measure(cur + [s], []) > most:
+            pages.append(cur)
+            cur = []
+        cur.append(s)
+    pages.append(cur)
+    made = []
+    for i, pg in enumerate(pages):
+        last = i == len(pages) - 1
+        fn = name + ('' if i == 0 else '_%d' % (i + 1)) + '.png'
+        if draw_card(os.path.join(out, fn), brand, sub + ('' if len(pages) == 1 else ' %d/%d' % (i + 1, len(pages))), day, pg,
+                     lists if last else [], recs if last else []):
             made.append(fn)
     return made
 
@@ -341,16 +514,15 @@ def main():
     open(os.path.join(a.out, 'card.html'), 'w', encoding='utf-8').write(html_section(day, picks, values, recs))
     open(os.path.join(a.out, 'card.txt'), 'w', encoding='utf-8').write(text_section(day, picks, values, recs))
     made = []
-    if a.kc:   # KingCap's picks first, drawn the same way (Dec 29, Keith: one look for the whole email)
+    if a.kc:   # KingCap's picks first, the same layout (Dec 29, Keith: one organised look for the whole email)
         kd = load(a.kc, {}) or {}
-        kp = kd.get('picks') or []
-        if kp:
-            made += draw_all(a.out, 'card_kc', "KINGCAP'S PICKS", kd.get('date') or day, kc_rows(kp), [])
-    for sp in SPORTS:   # then one image per sport of ours, so each fits a post
-        mine = [p for p in picks if p['sp'] == sp]
-        if mine:
-            made += draw_all(a.out, 'card_%s' % sp, 'ROX LOCKS \u00b7 OUR %s PICKS' % sp.upper(), day, our_rows(mine),
-                             [r for r in recs if r.upper().startswith(sp.upper()) or (sp == 'nhl' and r.startswith('Anytime'))])
+        secs = kc_sections(kd.get('picks') or [])
+        lists = [("LEANS & MENTIONS (no firm pick)", kd['leans'])] if kd.get('leans') else []
+        if secs or lists:
+            made += draw_paged(a.out, 'card_kc', 'KINGCAP', 'PICKS', kd.get('date') or day, secs, lists, [])
+    secs = our_sections(picks)
+    if secs:
+        made += draw_paged(a.out, 'card_rl', 'ROX LOCKS', 'OUR PICKS', day, secs, [], recs)
     json.dump({'day': day, 'picks': picks, 'values': values, 'records': recs, 'png': made},
               open(os.path.join(a.out, 'card.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('picks', len(picks), 'png', made)
