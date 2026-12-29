@@ -413,7 +413,7 @@ def our_result_sections(repo, day):
         u += un
         lg = (b.get('legs') or [{}])[0].get('spec') or {}
         row = {'label': 'ANYTIME GOAL', 'name': b.get('title', '').replace(' anytime goal', ''),
-               'sub': 'Anytime goal \u00b7 %s %s' % (odds_s(b.get('odds')), lg.get('team', '')),
+               'sub': 'Anytime goal \u00b7 %s \u00b7 %s DraftKings' % (lg.get('team', ''), odds_s(b.get('odds'))),
                'notes': ['Our chance was %d%%' % round(100 * b['p'])] if b.get('p') else [],
                'tag': '%+.2fu' % un, 'tagcol': HIT_C if st == 'hit' else MISS_C, 'rsub': '', 'rsubcol': MUTED}
         out.setdefault('NHL', []).append(_res_right(row, st))
