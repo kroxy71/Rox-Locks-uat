@@ -614,29 +614,38 @@ SITE = 'https://tinyurl.com/RoxLocks'
 
 
 def draw_site_card(path):
-    """Dec 29 (Keith): an eye-catching banner for the website, linked to it in the email (1080 x 330)"""
+    """Dec 29 (Keith): an eye-catching banner for the website, linked to it in the email. Drawn on the cards' own canvas
+    (1080 wide, same background, the same M margins as the card rows) so it lines up exactly with the cards under it."""
     from PIL import Image, ImageDraw
-    w, h = 1080, 330
+    w, h, top = W, 360, 28
     im = Image.new('RGB', (w, h), BG)
+    x0, y0, x1, y1 = M, top, W - M, h - top
+    pnl = Image.new('RGB', (x1 - x0, y1 - y0))
+    pd = ImageDraw.Draw(pnl)
+    for y in range(y1 - y0):   # deep navy to ice-blue glow
+        t = y / (y1 - y0)
+        pd.line([(0, y), (x1 - x0, y)], fill=(int(14 + 14 * t), int(30 + 38 * t), int(48 + 62 * t)))
+    for x in range(-200, x1 - x0, 90):   # faint diagonal stripes
+        pd.line([(x, y1 - y0), (x + 260, 0)], fill=(32, 62, 96), width=3)
+    mask = Image.new('L', pnl.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, pnl.size[0] - 1, pnl.size[1] - 1], radius=26, fill=255)
+    im.paste(pnl, (x0, y0), mask)
     dr = ImageDraw.Draw(im)
-    for y in range(h):   # deep navy to ice-blue glow
-        t = y / h
-        dr.line([(0, y), (w, y)], fill=(int(11 + 14 * t), int(22 + 40 * t), int(34 + 66 * t)))
-    for i, x in enumerate(range(-200, w, 90)):   # faint diagonal stripes
-        dr.line([(x, h), (x + 260, 0)], fill=(30, 60, 92), width=3)
-    dr.rounded_rectangle([6, 6, w - 7, h - 7], radius=34, outline=GOLD, width=5)
-    fb = brand_font(96)
-    dr.text((60, 40), 'ROX LOCKS', font=fb, fill=GOLD)
+    dr.rounded_rectangle([x0, y0, x1, y1], radius=26, outline=GOLD, width=4)
+    L = M + PAD + 10
+    fb = brand_font(92)
+    dr.text((L, y0 + 22), 'ROX LOCKS', font=fb, fill=GOLD)
     tw = dr.textlength('ROX LOCKS', font=fb)
-    dr.text((60 + tw + 22, 78), 'LIVE', font=brand_font(44), fill=ICE)
-    dr.text((62, 160), 'Live scores  \u00b7  Picks tracker  \u00b7  Stats & projections', font=font(34, True), fill=TEXT)
-    bx0, by0, bx1, by1 = 60, 222, 520, 296
-    dr.rounded_rectangle([bx0, by0, bx1, by1], radius=37, fill=GOLD)
-    fbt = brand_font(40)
+    dr.text((L + tw + 22, y0 + 58), 'LIVE', font=brand_font(42), fill=ICE)
+    dr.text((L + 2, y0 + 136), 'Live scores  \u00b7  Picks tracker  \u00b7  Stats & projections', font=font(32, True), fill=TEXT)
+    bx0, by0, bx1, by1 = L, y0 + 194, L + 440, y0 + 266
+    dr.rounded_rectangle([bx0, by0, bx1, by1], radius=36, fill=GOLD)
+    fbt = brand_font(38)
     lbl = 'OPEN THE WEBSITE  \u203a'
     lw = dr.textlength(lbl, font=fbt)
-    dr.text(((bx0 + bx1 - lw) / 2, by0 + 14), lbl, font=fbt, fill='#13202B')
-    dr.text((560, 240), 'tinyurl.com/RoxLocks', font=font(32, True), fill=ICE)
+    dr.text(((bx0 + bx1 - lw) / 2, by0 + 13), lbl, font=fbt, fill='#13202B')
+    fu = font(30, True)
+    dr.text((x1 - PAD - 10 - dr.textlength('tinyurl.com/RoxLocks', font=fu), by0 + 18), 'tinyurl.com/RoxLocks', font=fu, fill=ICE)
     im.save(path, optimize=True)
     return path
 
