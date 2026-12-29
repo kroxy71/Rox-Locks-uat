@@ -661,23 +661,28 @@ def card_email(outdir, files, note=''):
     allf = ([site] if site else []) + list(files)
     att = [{'path': os.path.abspath(os.path.join(outdir, f)), 'filename': f, 'cid': 'att%d' % i} for i, f in enumerate(allf)]
     json.dump(att, open(os.path.join(outdir, 'attachments.json'), 'w', encoding='utf-8'), indent=1)
-    h = ["<div style='font-family:Arial,sans-serif;font-size:14px;color:#222;max-width:440px'>"]
+    # Dec 29 (Keith): the images were staggered in some mail apps (the linked banner sat differently from the plain images,
+    # and the line breaks between them showed as spaces). Every image now sits in its own row of a one-column table, with no
+    # whitespace between tags, so they stack in one straight column everywhere.
+    IMG = ("<img src='cid:%s' width='400' alt='%s' style='width:400px;max-width:100%%;height:auto;display:block;border:0;"
+           "outline:none;text-decoration:none;border-radius:12px'>")
+    row = "<tr><td align='left' style='padding:0 0 12px 0;line-height:0;font-size:0'>%s</td></tr>"
+    h = ["<table role='presentation' cellpadding='0' cellspacing='0' border='0' width='400' style='width:400px;max-width:100%;"
+         "border-collapse:collapse;font-family:Arial,sans-serif'>"]
     if site:
-        h.append("<a href='%s' class='rl-site-link' style='text-decoration:none'><img src='cid:att0' width='400' alt='Rox Locks website: live scores, "
-                 "picks tracker, stats. Tap to open.' style='width:400px;max-width:100%%;height:auto;display:block;border-radius:12px;"
-                 "margin-bottom:12px;border:0'></a>" % SITE)
+        h.append(row % ("<a href='%s' class='rl-site-link' style='display:block;text-decoration:none;border:0'>%s</a>"
+                        % (SITE, IMG % ('att0', 'Rox Locks website: live scores, picks tracker, stats. Tap to open.'))))
         att = att[1:]
     else:
-        h.append("<p style='margin:0 0 12px' class='rl-site-link'><a href='%s' style='display:inline-block;background:#FFC21A;color:#13202B;"
-                 "text-decoration:none;font-weight:bold;font-size:14px;padding:9px 18px;border-radius:8px;border:1px solid #E0A800'>"
-                 "Try out the website &#8250;</a></p>" % SITE)
+        h.append("<tr><td align='left' style='padding:0 0 12px 0'><a href='%s' class='rl-site-link' style='display:inline-block;"
+                 "background:#FFC21A;color:#13202B;text-decoration:none;font-weight:bold;font-size:14px;padding:9px 18px;"
+                 "border-radius:8px;border:1px solid #E0A800'>Try out the website &#8250;</a></td></tr>" % SITE)
     if note:
-        h.append("<p style='font-size:13px;color:#444;margin:0 0 12px'>%s</p>" % E(note))
+        h.append("<tr><td align='left' style='padding:0 0 12px 0;font-size:13px;line-height:18px;color:#444'>%s</td></tr>" % E(note))
     for x in att:
-        h.append("<img src='cid:%s' width='400' alt='%s' style='width:400px;max-width:100%%;height:auto;display:block;"
-                 "border-radius:12px;margin-bottom:12px'>" % (x['cid'], E(x['filename'].replace('.png', '').replace('_', ' '))))
-    h.append("<p style='font-size:11px;color:#777;margin-top:14px'>Tap an image to see it full size. %s</p></div>" % E(DISCLAIMER))
-    return '\n'.join(h)
+        h.append(row % (IMG % (x['cid'], E(x['filename'].replace('.png', '').replace('_', ' ')))))
+    h.append("<tr><td align='left' style='padding:2px 0 0 0;font-size:11px;line-height:15px;color:#777'>Tap an image to see it full size. %s</td></tr></table>" % E(DISCLAIMER))
+    return ''.join(h)
 
 
 def main():
