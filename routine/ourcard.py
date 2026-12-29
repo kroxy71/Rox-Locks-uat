@@ -353,6 +353,9 @@ def kc_result_sections(graded, kcpicks=None):
         if not st:
             continue
         name = g.get('title') or g.get('player') or g.get('team') or '/'.join(g.get('teams') or [])
+        for t in g.get('teams') or []:   # 'New York Giants/Detroit Lions over 50.5' -> 'Giants/Lions over 50.5'
+            if len(t.split()) > 1:
+                name = name.replace(t, t.split()[-1])
         key = (g.get('player') or g.get('team') or '').lower() or (g.get('k', '').split('|')[4] if g.get('k', '').count('|') >= 4 else '').lower()
         m = next((p for p in kp if key and key.split('/')[0].split()[-1] in p.get('bet', '').lower()), None) if key else None
         if not m and g.get('k'):
@@ -360,10 +363,11 @@ def kc_result_sections(graded, kcpicks=None):
             m = next((p for p in kp if any(b.split('/')[0].split()[-1].lower() in p.get('bet', '').lower() for b in bits)), None)
         conv = g.get('conv') or (m or {}).get('conv') or 'Medium'
         o, book = best_price((m or {}).get('line', ''))
-        notes = [x for x in [g.get('detail') and ('Result: ' + g['detail']), clean_quote((m or {}).get('quote'))] if x][:2]
+        notes = [x for x in [clean_quote((m or {}).get('quote'))] if x]
         sp = (g.get('sp') or (m or {}).get('sp') or '').upper()
         row = {'label': ((m or {}).get('cat') or g.get('cat') or '').upper(), 'name': (m or {}).get('bet') or name,
-               'sub': ' \u00b7 '.join(x for x in [short_game((m or {}).get('game', '')), (o + ' ' + book) if o else ''] if x),
+               'sub': ' \u00b7 '.join(x for x in [('Result: ' + g['detail']) if g.get('detail') else short_game((m or {}).get('game', '')),
+                                                  (o + ' ' + book) if o else ''] if x),
                'notes': notes, 'tag': CONV_WORD.get(conv, 'MEDIUM'), 'tagcol': CONV_COL.get(conv, MUTED),
                'rsub': '', 'rsubcol': MUTED}
         groups.setdefault(sp, []).append((order[st], _res_right(row, st)))
@@ -604,6 +608,27 @@ def draw_paged(out, name, brand, sub, day, sections, lists, recs, most=2300):
                      lists if last else [], recs if last else []):
             made.append(fn)
     return made
+
+
+SITE = 'https://tinyurl.com/RoxLocks'
+
+
+def card_email(outdir, files, note=''):
+    """the email body (Dec 29, Keith): the website button, then every card image in order (KingCap first, Rox Locks under it),
+    shown 400 px wide. Writes outdir/attachments.json: [{"path", "filename", "cid"}] in the same order (cid:att0, att1 ...)."""
+    att = [{'path': os.path.abspath(os.path.join(outdir, f)), 'filename': f, 'cid': 'att%d' % i} for i, f in enumerate(files)]
+    json.dump(att, open(os.path.join(outdir, 'attachments.json'), 'w', encoding='utf-8'), indent=1)
+    h = ["<div style='font-family:Arial,sans-serif;font-size:14px;color:#222;max-width:440px'>",
+         "<p style='margin:0 0 12px' class='rl-site-link'><a href='%s' style='display:inline-block;background:#FFC21A;color:#13202B;"
+         "text-decoration:none;font-weight:bold;font-size:14px;padding:9px 18px;border-radius:8px;border:1px solid #E0A800'>"
+         "Try out the website &#8250;</a></p>" % SITE]
+    if note:
+        h.append("<p style='font-size:13px;color:#444;margin:0 0 12px'>%s</p>" % E(note))
+    for x in att:
+        h.append("<img src='cid:%s' width='400' alt='%s' style='width:400px;max-width:100%%;height:auto;display:block;"
+                 "border-radius:12px;margin-bottom:12px'>" % (x['cid'], E(x['filename'].replace('.png', '').replace('_', ' '))))
+    h.append("<p style='font-size:11px;color:#777;margin-top:14px'>Tap an image to see it full size. %s</p></div>" % E(DISCLAIMER))
+    return '\n'.join(h)
 
 
 def main():

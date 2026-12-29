@@ -882,7 +882,7 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-29b";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-29c";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -2975,7 +2975,7 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
     row.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target === row) { e.preventDefault(); flip(e); } });
   }
   function cleanSubject(s){
-    return s.replace(/^\[TEST\][^-]*-\s*/i, "Test · ").replace(/^KingCap's Picks for\s*/i, "Picks · ").replace(/^KingCap (Results Update|Morning Results)\s*-\s*/i, "Results · ").replace(/^(?:Rox the Line\s*\|\s*)?Daily ML Parlay(?:\s*&\s*Best Bets)?\s*[-|]\s*/i, "KingCap Parlays · ") || "Rox Locks";
+    return s.replace(/^\[TEST\][^-]*-\s*/i, "Test · ").replace(/^(?:KingCap's|Rox Locks) Picks for\s*/i, "Picks · ").replace(/^KingCap (Results Update|Morning Results)\s*-\s*/i, "Results · ").replace(/^(?:Rox the Line\s*\|\s*)?Daily ML Parlay(?:\s*&\s*Best Bets)?\s*[-|]\s*/i, "KingCap Parlays · ") || "Rox Locks";
   }
 
   // ---------- safe re-set of the email HTML (only known tags, no scripts, no images) ----------
