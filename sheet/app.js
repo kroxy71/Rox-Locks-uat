@@ -1551,7 +1551,7 @@
   function go(sp, tab) { S.sp = sp || S.sp; S.tab = tab || S.tab; fixTab(); store.set('kc-sp', S.sp); setHash(); render(); window.scrollTo(0, 0); }
 
   // Rox Locks (the page around this one) opens a sport on its board, with the Bets filters back to everything
-  window.ssOpen = (sp) => { if (S.M && S.M[sp]) { S.props = {}; go(sp, TONIGHT(sp) ? 'xg' : 'slate'); } };
+  window.ssOpen = (sp) => { if (S.M && S.M[sp]) { S.props = {}; S.xgv.fv = 'top'; S.xgv.v = 'top'; go(sp, TONIGHT(sp) ? 'xg' : 'slate'); } };
 
   function bind() {
     document.addEventListener('click', (e) => {
