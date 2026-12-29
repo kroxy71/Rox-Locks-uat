@@ -223,6 +223,8 @@ def font(size, bold=False):
 CONV_COL = {'High': GOOD, 'Medium': '#ffd166', 'Low': MUTED}
 CONV_WORD = {'High': 'HIGH', 'Medium': 'MEDIUM', 'Low': 'LOW'}
 GOLD = '#ffc21a'
+HIT_C, MISS_C = '#4ade80', '#ff6b6b'
+RES = {'hit': (HIT_C, '#123a2a'), 'miss': (MISS_C, '#3d1a22'), 'push': (MUTED, PANEL)}
 # one colour per sport, used for its section bar and every label in it
 SP_COL = {'NFL': '#5b8cff', 'NCAAF': '#d9a066', 'NHL': '#53d8f0', 'NBA': '#ff8a3d', 'MLB': '#b07cff', 'NCAAB': '#f06292'}
 SP_NAME = {'NFL': 'NFL', 'NCAAF': 'COLLEGE FOOTBALL', 'NHL': 'NHL', 'NBA': 'NBA', 'MLB': 'MLB', 'NCAAB': 'COLLEGE BASKETBALL'}
@@ -231,11 +233,11 @@ BOOKS = ('FanDuel', 'DraftKings', 'BetMGM', 'Caesars', 'ESPN BET', 'Fanatics', '
 
 
 def brand_font(size):
-    """the eye-catching wordmark font: a heavy condensed face (Impact, then Segoe UI Black, then bold)"""
+    """the eye-catching wordmark font: Anton (bundled), then Impact, Segoe UI Black, DejaVu bold"""
     from PIL import ImageFont
-    for n in ('impact.ttf', 'Impact.ttf', 'seguibl.ttf', 'Anton-Regular.ttf', 'DejaVuSansCondensed-Bold.ttf'):
-        for d in ('', 'C:/Windows/Fonts/', '/usr/share/fonts/truetype/msttcorefonts/', '/usr/share/fonts/truetype/dejavu/',
-                  os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts') + '/'):
+    # Anton (SIL Open Font License, routine/fonts/OFL.txt) ships with the repo, so the PC and the cloud routine draw the same
+    for n in ('Anton-Regular.ttf', 'impact.ttf', 'seguibl.ttf', 'DejaVuSansCondensed-Bold.ttf'):
+        for d in (os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts') + '/', '', 'C:/Windows/Fonts/', '/usr/share/fonts/truetype/dejavu/'):
             try:
                 return ImageFont.truetype(d + n, size)
             except Exception:
@@ -323,6 +325,99 @@ def our_sections(picks):
     return [{'sp': sp, 'rows': out[sp]} for sp in sorted(out, key=lambda k: SP_ORDER.index(k) if k in SP_ORDER else 99)]
 
 
+def units(odds, won):
+    try:
+        o = int(str(odds).replace('+', ''))
+    except (TypeError, ValueError):
+        return None
+    return (o / 100.0 if o > 0 else 100.0 / -o) if won else -1.0
+
+
+def _res_right(row, st):
+    row['state'] = st
+    row['right'] = {'hit': 'HIT', 'miss': 'MISS'}.get(st, 'PUSH')
+    row['rcol'] = {'hit': HIT_C, 'miss': MISS_C}.get(st, MUTED)
+    return row
+
+
+def kc_result_sections(graded, kcpicks=None):
+    """KingCap's graded picks for one day (render_results / kctrack fields: sp, t, conv, result or r, title, detail, cat),
+    matched to that day's picks.json (bet, quote, line) when given"""
+    import re
+    order = {'hit': 0, 'miss': 1, 'push': 2}
+    kp = kcpicks or []
+    groups = {}
+    for g in graded:
+        res = (g.get('result') or g.get('r') or '').upper()
+        st = {'WIN': 'hit', 'LOSS': 'miss', 'PUSH': 'push', 'VOID': 'push'}.get(res)
+        if not st:
+            continue
+        name = g.get('title') or g.get('player') or g.get('team') or '/'.join(g.get('teams') or [])
+        key = (g.get('player') or g.get('team') or '').lower() or (g.get('k', '').split('|')[4] if g.get('k', '').count('|') >= 4 else '').lower()
+        m = next((p for p in kp if key and key.split('/')[0].split()[-1] in p.get('bet', '').lower()), None) if key else None
+        if not m and g.get('k'):
+            bits = [b for b in g['k'].split('|')[3:6] if b]
+            m = next((p for p in kp if any(b.split('/')[0].split()[-1].lower() in p.get('bet', '').lower() for b in bits)), None)
+        conv = g.get('conv') or (m or {}).get('conv') or 'Medium'
+        o, book = best_price((m or {}).get('line', ''))
+        notes = [x for x in [g.get('detail') and ('Result: ' + g['detail']), clean_quote((m or {}).get('quote'))] if x][:2]
+        sp = (g.get('sp') or (m or {}).get('sp') or '').upper()
+        row = {'label': ((m or {}).get('cat') or g.get('cat') or '').upper(), 'name': (m or {}).get('bet') or name,
+               'sub': ' \u00b7 '.join(x for x in [short_game((m or {}).get('game', '')), (o + ' ' + book) if o else ''] if x),
+               'notes': notes, 'tag': CONV_WORD.get(conv, 'MEDIUM'), 'tagcol': CONV_COL.get(conv, MUTED),
+               'rsub': '', 'rsubcol': MUTED}
+        groups.setdefault(sp, []).append((order[st], _res_right(row, st)))
+    secs = [{'sp': sp, 'rows': [x for _, x in sorted(groups[sp], key=lambda t: t[0])]}
+            for sp in sorted(groups, key=lambda k: SP_ORDER.index(k) if k in SP_ORDER else 99)]
+    rows = [x for sct in secs for x in sct['rows']]
+    return secs, sum(x['state'] == 'hit' for x in rows), sum(x['state'] == 'miss' for x in rows)
+
+
+def our_result_sections(repo, day):
+    """our graded picks for one day: Sharp Sheet lists (hit / got) and our anytime goals (res)"""
+    out, hits, miss, u = {}, 0, 0, 0.0
+    for sp in SPORTS:
+        d = load(os.path.join(repo, 'sheet', 'data', '%s_top10.json' % sp), {}) or {}
+        nights = (d.get('nights') or []) + ([d] if d.get('day') == day and not d.get('nights') else [])
+        for n in nights:
+            if n.get('day') != day:
+                continue
+            for p in n.get('picks') or []:
+                if p.get('kind') == 'goal' or p.get('hit') is None:
+                    continue
+                st = 'hit' if p['hit'] else 'miss'
+                un = units(p.get('odds'), p['hit'])
+                hits += st == 'hit'
+                miss += st == 'miss'
+                u += un or 0
+                need = p.get('need')
+                got = p.get('got')
+                n1 = ('Got %s %s (needed %s)' % (got, STAT.get(p.get('kind'), p.get('kind')), need)) if got is not None and need else ''
+                n2 = 'Our chance was %d%%' % round(100 * p['p']) if p.get('p') else ''
+                row = {'label': TIER.get(p.get('tier'), ''), 'name': p.get('name', ''),
+                       'sub': '%s \u00b7 %s %s' % (bet_text(p), odds_s(p.get('odds')), BOOK.get(p.get('book'), '')), 'notes': [x for x in (n1, n2) if x],
+                       'tag': ('%+.2fu' % un) if un is not None else '', 'tagcol': HIT_C if st == 'hit' else MISS_C, 'rsub': '', 'rsubcol': MUTED}
+                out.setdefault(sp.upper(), []).append(_res_right(row, st))
+    g = load(os.path.join(repo, 'data', 'nhl_picks.json'), {}) or {}
+    for b in g.get('bets') or []:
+        if b.get('date') != day or b.get('res') not in ('win', 'loss'):
+            continue
+        st = 'hit' if b['res'] == 'win' else 'miss'
+        un = (b.get('profit') or 0) / float(b.get('stake') or 10)
+        hits += st == 'hit'
+        miss += st == 'miss'
+        u += un
+        lg = (b.get('legs') or [{}])[0].get('spec') or {}
+        row = {'label': 'ANYTIME GOAL', 'name': b.get('title', '').replace(' anytime goal', ''),
+               'sub': 'Anytime goal \u00b7 %s %s' % (odds_s(b.get('odds')), lg.get('team', '')),
+               'notes': ['Our chance was %d%%' % round(100 * b['p'])] if b.get('p') else [],
+               'tag': '%+.2fu' % un, 'tagcol': HIT_C if st == 'hit' else MISS_C, 'rsub': '', 'rsubcol': MUTED}
+        out.setdefault('NHL', []).append(_res_right(row, st))
+    secs = [{'sp': sp, 'rows': sorted(out[sp], key=lambda x: x['state'] != 'hit')}
+            for sp in sorted(out, key=lambda k: SP_ORDER.index(k) if k in SP_ORDER else 99)]
+    return secs, hits, miss, u
+
+
 def fit(dr, text, f, w):
     """cut text to width w with an ellipsis"""
     if dr.textlength(text, font=f) <= w:
@@ -384,8 +479,9 @@ def _section_bar(dr, y, sp):
 def _row(dr, y, r, sp):
     h = _row_h(dr, r)
     c = SP_COL.get(sp, ICE)
-    dr.rounded_rectangle((M, y, W - M, y + h), radius=18, fill=PANEL, outline=LINE, width=2)
-    dr.rectangle((M + 2, y + 18, M + 6, y + h - 18), fill=c)
+    stt = RES.get(r.get('state'))   # results cards: the whole row green (hit) or red (miss), like the site
+    dr.rounded_rectangle((M, y, W - M, y + h), radius=18, fill=stt[1] if stt else PANEL, outline=stt[0] if stt else LINE, width=3 if stt else 2)
+    dr.rectangle((M + 2, y + 18, M + 6, y + h - 18), fill=stt[0] if stt else c)
     L = M + PAD
     room = W - M - PAD - RIGHT_W - L
     dr.text((L, y + 14), fit(dr, r.get('label', ''), font(21, True), room), fill=c, font=font(21, True))
@@ -400,8 +496,18 @@ def _row(dr, y, r, sp):
         dr.rounded_rectangle((R - tw - 20, y + 12, R, y + 38), radius=13, outline=r.get('tagcol', MUTED), width=2)
         dr.text((R - tw - 10, y + 13), tg, fill=r.get('tagcol', MUTED), font=ft)
     o, rs = r.get('right', ''), r.get('rsub', '')
-    fr = font(44, True) if o.startswith(('+', '-')) else font(30, True)
-    dr.text((R - dr.textlength(o, font=fr), y + (40 if o.startswith(('+', '-')) else 48)), o, fill=r.get('rcol', GOOD), font=fr)
+    big = o.startswith(('+', '-')) or r.get('state')
+    fr = font(44, True) if big else font(30, True)
+    ox = R - dr.textlength(o, font=fr)
+    dr.text((ox, y + (40 if big else 48)), o, fill=r.get('rcol', GOOD), font=fr)
+    if r.get('state') in ('hit', 'miss'):   # a drawn check / cross (fonts often lack the symbols)
+        cx, cy, rr, col = ox - 30, y + 68, 19, r['rcol']
+        dr.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=col, width=4)
+        if r['state'] == 'hit':
+            dr.line((cx - 9, cy + 1, cx - 2, cy + 8, cx + 10, cy - 7), fill=col, width=5, joint='curve')
+        else:
+            dr.line((cx - 7, cy - 7, cx + 7, cy + 7), fill=col, width=5)
+            dr.line((cx - 7, cy + 7, cx + 7, cy - 7), fill=col, width=5)
     fs = font(22)
     dr.text((R - dr.textlength(rs, font=fs), y + 88), rs, fill=r.get('rsubcol', MUTED), font=fs)
     ny, nl = y + 124, 0
@@ -494,7 +600,7 @@ def draw_paged(out, name, brand, sub, day, sections, lists, recs, most=2300):
     for i, pg in enumerate(pages):
         last = i == len(pages) - 1
         fn = name + ('' if i == 0 else '_%d' % (i + 1)) + '.png'
-        if draw_card(os.path.join(out, fn), brand, sub + ('' if len(pages) == 1 else ' %d/%d' % (i + 1, len(pages))), day, pg,
+        if draw_card(os.path.join(out, fn), brand, sub + ('' if len(pages) == 1 else ' \u00b7 %d/%d' % (i + 1, len(pages))), day, pg,
                      lists if last else [], recs if last else []):
             made.append(fn)
     return made
@@ -506,10 +612,27 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--day')
     ap.add_argument('--kc', help="KingCap's picks.json (render_picks.py format): drawn first as card_kc.png")
+    ap.add_argument('--results', metavar='DAY', help='draw the results cards for DAY instead (card_kc_res.png, card_rl_res.png)')
+    ap.add_argument('--kc-graded', help="KingCap's graded picks (kctrack graded.json list, or the site's data/graded.json)")
     ap.add_argument('--nhl-day', help='tests only: take the NHL picks and goals from this day')
     a = ap.parse_args()
     day = a.day or today_et()
     os.makedirs(a.out, exist_ok=True)
+    if a.results:   # Dec 29 (Keith): the results email uses the same cards, each row green (hit) or red (miss)
+        made, rd = [], a.results
+        G = load(a.kc_graded, []) if a.kc_graded else []
+        G = G.get('picks', []) if isinstance(G, dict) else G
+        G = [g for g in G if g.get('d') == rd and not g.get('res')]
+        kd = load(a.kc, {}) if a.kc else {}
+        secs, w, l = kc_result_sections(G, (kd or {}).get('picks'))
+        if secs:
+            made += draw_paged(a.out, 'card_kc_res', 'KINGCAP', 'RESULTS %d-%d' % (w, l), rd, secs, [], [])
+        secs, w2, l2, u = our_result_sections(a.repo, rd)
+        if secs:
+            made += draw_paged(a.out, 'card_rl_res', 'ROX LOCKS', 'RESULTS %d-%d' % (w2, l2), rd, secs, [], build(a.repo, day)[2])
+        json.dump({'day': rd, 'kc': [w, l], 'ours': [w2, l2, round(u, 2)], 'png': made}, open(os.path.join(a.out, 'results.json'), 'w', encoding='utf-8'))
+        print('results kc %d-%d ours %d-%d %+.2fu png %s' % (w, l, w2, l2, u, made))
+        return
     picks, values, recs = build(a.repo, day, a.nhl_day)
     open(os.path.join(a.out, 'card.html'), 'w', encoding='utf-8').write(html_section(day, picks, values, recs))
     open(os.path.join(a.out, 'card.txt'), 'w', encoding='utf-8').write(text_section(day, picks, values, recs))
