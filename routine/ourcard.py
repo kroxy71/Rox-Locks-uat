@@ -613,15 +613,55 @@ def draw_paged(out, name, brand, sub, day, sections, lists, recs, most=2300):
 SITE = 'https://tinyurl.com/RoxLocks'
 
 
+def draw_site_card(path):
+    """Dec 29 (Keith): an eye-catching banner for the website, linked to it in the email (1080 x 330)"""
+    from PIL import Image, ImageDraw
+    w, h = 1080, 330
+    im = Image.new('RGB', (w, h), BG)
+    dr = ImageDraw.Draw(im)
+    for y in range(h):   # deep navy to ice-blue glow
+        t = y / h
+        dr.line([(0, y), (w, y)], fill=(int(11 + 14 * t), int(22 + 40 * t), int(34 + 66 * t)))
+    for i, x in enumerate(range(-200, w, 90)):   # faint diagonal stripes
+        dr.line([(x, h), (x + 260, 0)], fill=(30, 60, 92), width=3)
+    dr.rounded_rectangle([6, 6, w - 7, h - 7], radius=34, outline=GOLD, width=5)
+    fb = brand_font(96)
+    dr.text((60, 40), 'ROX LOCKS', font=fb, fill=GOLD)
+    tw = dr.textlength('ROX LOCKS', font=fb)
+    dr.text((60 + tw + 22, 78), 'LIVE', font=brand_font(44), fill=ICE)
+    dr.text((62, 160), 'Live scores  \u00b7  Picks tracker  \u00b7  Stats & projections', font=font(34, True), fill=TEXT)
+    bx0, by0, bx1, by1 = 60, 222, 520, 296
+    dr.rounded_rectangle([bx0, by0, bx1, by1], radius=37, fill=GOLD)
+    fbt = brand_font(40)
+    lbl = 'OPEN THE WEBSITE  \u203a'
+    lw = dr.textlength(lbl, font=fbt)
+    dr.text(((bx0 + bx1 - lw) / 2, by0 + 14), lbl, font=fbt, fill='#13202B')
+    dr.text((560, 240), 'tinyurl.com/RoxLocks', font=font(32, True), fill=ICE)
+    im.save(path, optimize=True)
+    return path
+
+
 def card_email(outdir, files, note=''):
     """the email body (Dec 29, Keith): the website button, then every card image in order (KingCap first, Rox Locks under it),
     shown 400 px wide. Writes outdir/attachments.json: [{"path", "filename", "cid"}] in the same order (cid:att0, att1 ...)."""
-    att = [{'path': os.path.abspath(os.path.join(outdir, f)), 'filename': f, 'cid': 'att%d' % i} for i, f in enumerate(files)]
+    site = None
+    try:   # the website banner goes first, linked to the site; the plain button stays as the fallback
+        site = os.path.basename(draw_site_card(os.path.join(outdir, 'card_site.png')))
+    except Exception:
+        site = None
+    allf = ([site] if site else []) + list(files)
+    att = [{'path': os.path.abspath(os.path.join(outdir, f)), 'filename': f, 'cid': 'att%d' % i} for i, f in enumerate(allf)]
     json.dump(att, open(os.path.join(outdir, 'attachments.json'), 'w', encoding='utf-8'), indent=1)
-    h = ["<div style='font-family:Arial,sans-serif;font-size:14px;color:#222;max-width:440px'>",
-         "<p style='margin:0 0 12px' class='rl-site-link'><a href='%s' style='display:inline-block;background:#FFC21A;color:#13202B;"
-         "text-decoration:none;font-weight:bold;font-size:14px;padding:9px 18px;border-radius:8px;border:1px solid #E0A800'>"
-         "Try out the website &#8250;</a></p>" % SITE]
+    h = ["<div style='font-family:Arial,sans-serif;font-size:14px;color:#222;max-width:440px'>"]
+    if site:
+        h.append("<a href='%s' class='rl-site-link' style='text-decoration:none'><img src='cid:att0' width='400' alt='Rox Locks website: live scores, "
+                 "picks tracker, stats. Tap to open.' style='width:400px;max-width:100%%;height:auto;display:block;border-radius:12px;"
+                 "margin-bottom:12px;border:0'></a>" % SITE)
+        att = att[1:]
+    else:
+        h.append("<p style='margin:0 0 12px' class='rl-site-link'><a href='%s' style='display:inline-block;background:#FFC21A;color:#13202B;"
+                 "text-decoration:none;font-weight:bold;font-size:14px;padding:9px 18px;border-radius:8px;border:1px solid #E0A800'>"
+                 "Try out the website &#8250;</a></p>" % SITE)
     if note:
         h.append("<p style='font-size:13px;color:#444;margin:0 0 12px'>%s</p>" % E(note))
     for x in att:
