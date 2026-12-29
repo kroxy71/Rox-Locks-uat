@@ -587,7 +587,7 @@ def draw_card(path, brand, sub, day, sections, lists, recs, empty='No picks toda
     for i, ln in enumerate(rl):
         dr.text((M, fy + 16 + 38 * i), ln, fill=TEXT, font=font(26))
     dr.text((M, fy + 22 + 40 * len(rl)), DISCLAIMER, fill=MUTED, font=font(23))
-    im.save(path)
+    save_small(im, path)
     return True
 
 
@@ -611,6 +611,16 @@ def draw_paged(out, name, brand, sub, day, sections, lists, recs, most=2300):
 
 
 SITE = 'https://tinyurl.com/RoxLocks'
+
+
+def save_small(im, path):
+    """Dec 29 (Keith): phones asked to download the big cards. Save them 810 wide (still sharp at the 400 px they are shown,
+    2x for phone screens) as 256-colour PNGs (FASTOCTREE keeps the sport colours exact): about 40% of the old size."""
+    from PIL import Image
+    im = im.convert('RGB')
+    if im.width > 810:
+        im = im.resize((810, round(im.height * 810 / im.width)), Image.LANCZOS)
+    im.quantize(colors=256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(path, optimize=True)
 
 
 def draw_site_card(path):
@@ -646,7 +656,7 @@ def draw_site_card(path):
     dr.text(((bx0 + bx1 - lw) / 2, by0 + 13), lbl, font=fbt, fill='#13202B')
     fu = font(30, True)
     dr.text((x1 - PAD - 10 - dr.textlength('tinyurl.com/RoxLocks', font=fu), by0 + 18), 'tinyurl.com/RoxLocks', font=fu, fill=ICE)
-    im.save(path, optimize=True)
+    save_small(im, path)
     return path
 
 
@@ -679,9 +689,10 @@ def card_email(outdir, files, note=''):
                  "border-radius:8px;border:1px solid #E0A800'>Try out the website &#8250;</a></td></tr>" % SITE)
     if note:
         h.append("<tr><td align='left' style='padding:0 0 12px 0;font-size:13px;line-height:18px;color:#444'>%s</td></tr>" % E(note))
-    for x in att:
-        h.append(row % (IMG % (x['cid'], E(x['filename'].replace('.png', '').replace('_', ' ')))))
-    h.append("<tr><td align='left' style='padding:2px 0 0 0;font-size:11px;line-height:15px;color:#777'>Tap an image to see it full size. %s</td></tr></table>" % E(DISCLAIMER))
+    for x in att:   # every card opens the website when tapped (a plain image opened the phone's viewer, which offered a download)
+        h.append(row % ("<a href='%s' style='display:block;text-decoration:none;border:0'>%s</a>"
+                        % (SITE, IMG % (x['cid'], E(x['filename'].replace('.png', '').replace('_', ' '))))))
+    h.append("<tr><td align='left' style='padding:2px 0 0 0;font-size:11px;line-height:15px;color:#777'>Tap any card to open the website. %s</td></tr></table>" % E(DISCLAIMER))
     return ''.join(h)
 
 
