@@ -42,6 +42,7 @@
     jobs.push(fetch('data/nfl_top10.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((x) => ['topnfl', 'top', x]));
     // Dec 28 (Keith): college football and NBA Tonight, the same format
     jobs.push(fetch('data/ncaaf_top10.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((x) => ['topncaaf', 'top', x]));
+    jobs.push(fetch('../data/nhl_picks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((x) => ['gpicks', 'gpicks', x]));   // Dec 29 (Keith): our anytime goals, the one goal list (main page file)
     jobs.push(fetch('data/value.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((x) => ['value', 'value', x]));   // Dec 28: value scanner (Pinnacle fair price vs other books)
     jobs.push(fetch('data/nba_top10.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((x) => ['topnba', 'top', x]));   // Dec 27: NFL Tonight (TD, yards)
     jobs.push(optCsv('dimers.csv').then((rows) => ['dimers', 'dimers', rows]));
@@ -62,6 +63,7 @@
       else if (sp === 'topncaaf') S.topNcaaf = rows;
       else if (sp === 'topnba') S.topNba = rows;
       else if (sp === 'value') S.value = rows;
+      else if (sp === 'gpicks') S.gpicks = rows;
       else if (sp === 'slog') S.slog = Array.isArray(rows) ? rows : [];
       else if (sp === 'bpi') { S.bpi = {}; rows.forEach((r) => { S.bpi[String(r.game_id)] = { h: +r.home_pct, a: +r.away_pct }; }); }
       else if (sp === 'dimers') {
@@ -1047,7 +1049,7 @@
   // Dec 28 (Keith): hockey picks as cards of 3-4 players: most likely SOG and anytime goal every night, SOG value on nights with 8+ games
   const NHL_CARDS = [
     ['likely', '\ud83c\udfaf Most likely SOG', 'Our safest shots-on-goal bets: the players likeliest to reach their number tonight. Short prices (about -250 to +100), where our chance still beats the book\'s and his real games back it up.'],
-    ['goal', '\ud83d\udea8 Anytime goal', 'Players we give a 25%+ chance to score, where our chance beats the price. Even the best goal bets miss more often than they hit, so this card is about the payout.'],
+    ['goal', '\ud83d\udea8 Our anytime goals', 'The same list as the main page: up to 5 players a night where our goal model beats the price by 3%+, at +400 or shorter. Goal bets miss more often than they hit, so this card is about the payout.'],
     ['value', '\ud83d\udcb2 SOG value', 'Longer shots bets (about +100 to +400) where our chance beats the price by 6% or more. They hit less often than the most likely card but pay more when they do. Only on nights with 8+ games.']];
   // Dec 28: the same cards for football and the NBA
   const FB_CARDS = [
@@ -1060,6 +1062,12 @@
     ['value', '\ud83d\udcb2 Value', 'Longer bets (about +100 to +400) where our chance beats the price by 6% or more. Only on nights with 6+ games.']];
   const CARDS_OF = (sp) => (sp === 'nba' ? NBA_CARDS : FBS(sp) ? FB_CARDS : NHL_CARDS);
   function cardRec(tier, sp) {
+    if (tier === 'goal' && (sp || 'nhl') === 'nhl' && S.gpicks && Array.isArray(S.gpicks.bets)) {   // Dec 29: our anytime goals' record (since its Dec 18 restart), as on the main page
+      const B = S.gpicks.bets.filter((b) => b.date >= (S.gpicks.from || '') && (b.res === 'win' || b.res === 'loss'));
+      if (!B.length) return '';
+      const w = B.filter((b) => b.res === 'win').length, u = B.reduce((x, b) => x + (b.profit || 0) / (b.stake || 10), 0);
+      return '<p class="pc-r">Our anytime goals since ' + esc(['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+String(S.gpicks.from).slice(5, 7) - 1] + ' ' + +String(S.gpicks.from).slice(8, 10)) + ': ' + w + '-' + (B.length - w) + ', <b class="' + (u >= 0 ? 'pos' : 'neg') + '">' + (u >= 0 ? '+' : '\u2212') + Math.abs(u).toFixed(2) + 'u</b></p>';
+    }
     const P = ((topOf(sp || 'nhl') || {}).record || {}).picks || [], L = P.filter((k) => k.tier === tier && k.hit != null);
     if (!L.length) return '';
     const w = L.filter((k) => k.hit).length, d = (a) => { a = parseInt(a, 10); return a > 0 ? 1 + a / 100 : 1 + 100 / -a; }, u = L.reduce((x, k) => x + (k.hit ? d(k.odds) - 1 : -1), 0);
@@ -1068,7 +1076,8 @@
   function nhlCards(L, T, sp) {
     sp = sp || 'nhl';
     const n = (T.games || []).length, big = sp === 'nhl' ? n >= 8 : sp === 'nba' ? n >= 6 : true;
-    return '<div class="pcards">' + CARDS_OF(sp).filter(([t]) => t !== 'value' || big || L.some((k) => k.tier === t)).map(([t, l, d]) => {
+    const trial = FBS(sp) ? '<p class="note"><b>On trial.</b> Football picks started 3-15 (NFL) and 1-5 (college), so we\'re testing them on this season\'s past games before they count. Not in the Rox Locks Picks email until they pass.</p>' : '';   // Dec 29 (Keith)
+    return trial + '<div class="pcards">' + CARDS_OF(sp).filter(([t]) => t !== 'value' || big || L.some((k) => k.tier === t)).map(([t, l, d]) => {
       const G = L.filter((k) => k.tier === t);
       return '<div class="pc1 pc-' + t + '"><h4>' + l + '</h4><p class="pc-d">' + esc(d) + '</p>' + (G.length ? '<ul class="pks">' + G.map((k) => pickLine(k, sp)).join('') + '</ul>' : '<p class="note">' + (t === 'goal' && !(T.goals || []).length ? 'No goal prices yet tonight, so no goal bets.' : 'Nothing passes the rules tonight: the prices are close to our numbers.') + '</p>') + cardRec(t, sp) + '</div>';
     }).join('') + '</div>';

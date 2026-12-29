@@ -882,7 +882,7 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2026-12-28c";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2026-12-29a";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -1857,7 +1857,7 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
     const d = st.gt; if (!d || !st.cap || !Array.isArray(st.cap.bets)) return;
     if (st.cap.gtAt === d.updated && st.cap.bets.some(b => b.capper === GT)) return;   // same file: keep what the page has graded since
     st.cap.gtAt = d.updated;
-    st.cap.cappers = Object.assign({}, st.cap.cappers, { [GT]: Object.assign({}, d.capper, { name: "Anytime goal bets" }) });   // Dec 19: shown under the Computer by this name
+    st.cap.cappers = Object.assign({}, st.cap.cappers, { [GT]: Object.assign({}, d.capper, { name: "Our anytime goals" }) });   // Dec 19: shown under the Computer by this name
     st.cap.bets = st.cap.bets.filter(b => b.capper !== GT).concat(d.bets.map(b => Object.assign({}, b, { capper: GT })));
     st.legs = null;
   }
@@ -1871,8 +1871,8 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
   }
   // Dec 19 (Keith): the Goal Test sits under the Computer as "Anytime goal bets": record since the Dec 18 restart, today's picks, recent days
   function goalPanel(){
-    const box = el("section", "bot gt-panel"), h = el("div", "bot-h"); box.setAttribute("aria-label", "Anytime goal bets");
-    h.append(el("b", null, "Anytime goal bets"), el("small", null, "our hockey model · $10 paper bets")); box.append(h);
+    const box = el("section", "bot gt-panel"), h = el("div", "bot-h"); box.setAttribute("aria-label", "Our anytime goals");
+    h.append(el("b", null, "Our anytime goals"), el("small", null, "our hockey model · one list, also on Our Picks & Stats · $10 paper bets")); box.append(h);
     const d = st.gt;
     if (!d || !st.cap || !Array.isArray(st.cap.bets)) { box.append(el("p", "bot-empty", "Loading the goal picks…")); return box; }
     const from = d.from || "", s = capperStats(GT, x => x >= from), done = s.w + s.l, today = todayET();
@@ -1900,14 +1900,14 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
   function goalJump(){
     const b = el("button", "gt-jump"); b.type = "button";
     const d = st.gt, ok = d && st.cap && Array.isArray(st.cap.bets);
-    b.append("🥅 Anytime Goal Bets");
+    b.append("🥅 Our Anytime Goals");
     if (ok) {
       const s = capperStats(GT, x => x >= (d.from || "")), today = todayET(), L = st.cap.bets.filter(x => x.capper === GT && x.date === today);
       if (s.w + s.l) b.append(el("span", "gt-j-r", " " + s.w + "-" + s.l + " " + capMoney(s.profit)));
       const lv = L.filter(x => x.res === "live").length, up = L.filter(x => x.res === "pending").length;
       if (lv) b.append(el("span", "gt-j-l", " · " + lv + " live")); else if (up) b.append(el("span", "gt-j-u", " · " + up + " today"));
     }
-    b.title = "Our anytime goal bets: see the picks and record";
+    b.title = "Our anytime goals: see the picks and record";
     b.addEventListener("click", e => { e.preventDefault(); const t = document.querySelector("#view .gt-panel") || document.querySelector(".gt-panel"); if (!t) return;
       t.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); t.classList.add("pp-flash"); setTimeout(() => t.classList.remove("pp-flash"), 2200); });
     return b;
