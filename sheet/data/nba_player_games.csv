@@ -245,7 +245,7 @@ nba,401909840,2026-10-22T00:30Z,Houston Rockets,Dallas Mavericks,2990992,Marcus 
 nba,401909840,2026-10-22T00:30Z,Houston Rockets,Dallas Mavericks,3037789,Bogdan Bogdanovic,G,13.0,5.0,1.0,2.0,1.0,0.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,7.0,0
 nba,401909840,2026-10-22T00:30Z,Houston Rockets,Dallas Mavericks,4711272,Reed Sheppard,G,16.0,3.0,2.0,4.0,1.0,2.0,0.0,3.0,1.0,6.0,6.0,0.0,0.0,-5.0,0
 nba,401909840,2026-10-22T00:30Z,Houston Rockets,Dallas Mavericks,5105837,Bruce Thornton,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-1.0,0
-nba,401909092,2026-10-22T02:00Z,Golden State Warriors,Los Angeles Lakers,6589,Draymond Green,F,21.0,2.0,4.0,8.0,0.0,1.0,1.0,4.0,1.0,4.0,1.0,0.0,0.0,-22.0,1
+nba,401909092,2026-10-22T02:00Z,Golden State Warriors,Los Angeles Lakers,6589,Draymond Green,PF,21.0,2.0,4.0,8.0,0.0,1.0,1.0,4.0,1.0,4.0,1.0,0.0,0.0,-22.0,1
 nba,401909092,2026-10-22T02:00Z,Golden State Warriors,Los Angeles Lakers,4997536,Gui Santos,F,25.0,12.0,5.0,0.0,1.0,1.0,0.0,0.0,5.0,10.0,3.0,1.0,2.0,-14.0,1
 nba,401909092,2026-10-22T02:00Z,Golden State Warriors,Los Angeles Lakers,5175737,Yaxel Lendeborg,F,29.0,12.0,3.0,2.0,1.0,1.0,0.0,0.0,5.0,11.0,4.0,1.0,3.0,-21.0,1
 nba,401909092,2026-10-22T02:00Z,Golden State Warriors,Los Angeles Lakers,3975,Stephen Curry,G,21.0,23.0,2.0,1.0,2.0,2.0,0.0,2.0,7.0,15.0,7.0,7.0,7.0,-22.0,1
@@ -591,7 +591,7 @@ nba,401909850,2026-10-24T02:00Z,Memphis Grizzlies,Golden State Warriors,4432810,
 nba,401909850,2026-10-24T02:00Z,Memphis Grizzlies,Golden State Warriors,4593016,Quinten Post,C,20.0,2.0,1.0,1.0,0.0,0.0,2.0,2.0,1.0,3.0,1.0,0.0,0.0,-15.0,0
 nba,401909850,2026-10-24T02:00Z,Memphis Grizzlies,Golden State Warriors,4431785,Scotty Pippen Jr.,G,17.0,8.0,6.0,3.0,0.0,0.0,1.0,5.0,4.0,6.0,1.0,0.0,0.0,-6.0,0
 nba,401909850,2026-10-24T02:00Z,Memphis Grizzlies,Golden State Warriors,4433083,Cam Spencer,G,17.0,11.0,2.0,1.0,3.0,0.0,0.0,2.0,4.0,7.0,5.0,0.0,0.0,-7.0,0
-nba,401909850,2026-10-24T02:00Z,Golden State Warriors,Memphis Grizzlies,6589,Draymond Green,F,31.0,5.0,5.0,6.0,1.0,0.0,1.0,5.0,2.0,4.0,2.0,0.0,0.0,-5.0,1
+nba,401909850,2026-10-24T02:00Z,Golden State Warriors,Memphis Grizzlies,6589,Draymond Green,PF,31.0,5.0,5.0,6.0,1.0,0.0,1.0,5.0,2.0,4.0,2.0,0.0,0.0,-5.0,1
 nba,401909850,2026-10-24T02:00Z,Golden State Warriors,Memphis Grizzlies,4703396,Graham Ike,F,12.0,10.0,2.0,1.0,2.0,1.0,0.0,0.0,4.0,7.0,2.0,0.0,0.0,-16.0,1
 nba,401909850,2026-10-24T02:00Z,Golden State Warriors,Memphis Grizzlies,5175737,Yaxel Lendeborg,F,37.0,18.0,13.0,6.0,1.0,3.0,0.0,6.0,4.0,11.0,3.0,9.0,12.0,-9.0,1
 nba,401909850,2026-10-24T02:00Z,Golden State Warriors,Memphis Grizzlies,3975,Stephen Curry,G,30.0,24.0,2.0,4.0,3.0,0.0,0.0,0.0,5.0,15.0,10.0,11.0,11.0,-4.0,1
@@ -1148,7 +1148,7 @@ nba,401909875,2026-10-27T01:00Z,Utah Jazz,Memphis Grizzlies,3133602,Svi Mykhaili
 nba,401909875,2026-10-27T01:00Z,Utah Jazz,Memphis Grizzlies,4065663,Josh Okogie,G,21.0,0.0,2.0,0.0,0.0,0.0,1.0,1.0,0.0,4.0,3.0,0.0,0.0,-8.0,0
 nba,401909875,2026-10-27T01:00Z,Utah Jazz,Memphis Grizzlies,4432811,Josh Green,G,25.0,6.0,4.0,1.0,1.0,1.0,0.0,2.0,2.0,4.0,3.0,1.0,1.0,14.0,0
 nba,401909875,2026-10-27T01:00Z,Utah Jazz,Memphis Grizzlies,4683766,Isaiah Collier,G,21.0,7.0,8.0,8.0,0.0,0.0,0.0,0.0,2.0,9.0,3.0,3.0,7.0,-12.0,0
-nba,401909876,2026-10-27T02:00Z,Golden State Warriors,Denver Nuggets,6589,Draymond Green,F,27.0,3.0,4.0,7.0,1.0,0.0,0.0,5.0,1.0,2.0,2.0,0.0,0.0,7.0,1
+nba,401909876,2026-10-27T02:00Z,Golden State Warriors,Denver Nuggets,6589,Draymond Green,PF,27.0,3.0,4.0,7.0,1.0,0.0,0.0,5.0,1.0,2.0,2.0,0.0,0.0,7.0,1
 nba,401909876,2026-10-27T02:00Z,Golden State Warriors,Denver Nuggets,4997536,Gui Santos,F,28.0,13.0,3.0,1.0,1.0,1.0,0.0,0.0,5.0,6.0,2.0,2.0,2.0,18.0,1
 nba,401909876,2026-10-27T02:00Z,Golden State Warriors,Denver Nuggets,5175737,Yaxel Lendeborg,F,31.0,31.0,12.0,6.0,1.0,0.0,1.0,3.0,9.0,19.0,8.0,12.0,13.0,27.0,1
 nba,401909876,2026-10-27T02:00Z,Golden State Warriors,Denver Nuggets,3975,Stephen Curry,G,27.0,24.0,3.0,3.0,3.0,2.0,0.0,3.0,8.0,8.0,3.0,5.0,5.0,7.0,1
@@ -1419,7 +1419,7 @@ nba,401909887,2026-10-29T00:00Z,Milwaukee Bucks,Houston Rockets,4277843,Gary Tre
 nba,401909887,2026-10-29T00:00Z,Milwaukee Bucks,Houston Rockets,4397475,AJ Green,G,24.0,9.0,1.0,2.0,3.0,0.0,0.0,1.0,3.0,6.0,5.0,0.0,0.0,-18.0,0
 nba,401909887,2026-10-29T00:00Z,Milwaukee Bucks,Houston Rockets,5082206,Brayden Burries,G,17.0,10.0,6.0,1.0,0.0,1.0,0.0,2.0,3.0,6.0,2.0,4.0,5.0,-18.0,0
 nba,401909887,2026-10-29T00:00Z,Milwaukee Bucks,Houston Rockets,5214640,Kasparas Jakucionis,G,19.0,4.0,2.0,6.0,0.0,0.0,0.0,3.0,1.0,3.0,2.0,2.0,4.0,-18.0,0
-nba,401909888,2026-10-29T00:00Z,Golden State Warriors,Minnesota Timberwolves,6589,Draymond Green,F,32.0,3.0,9.0,6.0,0.0,0.0,2.0,3.0,1.0,3.0,0.0,1.0,2.0,3.0,1
+nba,401909888,2026-10-29T00:00Z,Golden State Warriors,Minnesota Timberwolves,6589,Draymond Green,PF,32.0,3.0,9.0,6.0,0.0,0.0,2.0,3.0,1.0,3.0,0.0,1.0,2.0,3.0,1
 nba,401909888,2026-10-29T00:00Z,Golden State Warriors,Minnesota Timberwolves,2990969,Georges Niang,F,23.0,7.0,3.0,2.0,1.0,2.0,0.0,1.0,3.0,6.0,3.0,0.0,0.0,5.0,1
 nba,401909888,2026-10-29T00:00Z,Golden State Warriors,Minnesota Timberwolves,5175737,Yaxel Lendeborg,F,35.0,26.0,9.0,1.0,2.0,1.0,1.0,7.0,11.0,20.0,5.0,2.0,4.0,2.0,1
 nba,401909888,2026-10-29T00:00Z,Golden State Warriors,Minnesota Timberwolves,3975,Stephen Curry,G,32.0,44.0,8.0,6.0,6.0,2.0,0.0,2.0,11.0,27.0,16.0,16.0,16.0,10.0,1
@@ -1790,7 +1790,7 @@ nba,401909285,2026-10-31T02:00Z,Los Angeles Lakers,Golden State Warriors,4397014
 nba,401909285,2026-10-31T02:00Z,Los Angeles Lakers,Golden State Warriors,4683774,Bronny James,G,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-3.0,0
 nba,401909285,2026-10-31T02:00Z,Los Angeles Lakers,Golden State Warriors,4702972,Chris Manon,G,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0
 nba,401909285,2026-10-31T02:00Z,Los Angeles Lakers,Golden State Warriors,4868423,Jaden Hardy,G,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0
-nba,401909285,2026-10-31T02:00Z,Golden State Warriors,Los Angeles Lakers,6589,Draymond Green,F,32.0,2.0,4.0,9.0,0.0,3.0,1.0,1.0,1.0,3.0,2.0,0.0,0.0,17.0,1
+nba,401909285,2026-10-31T02:00Z,Golden State Warriors,Los Angeles Lakers,6589,Draymond Green,PF,32.0,2.0,4.0,9.0,0.0,3.0,1.0,1.0,1.0,3.0,2.0,0.0,0.0,17.0,1
 nba,401909285,2026-10-31T02:00Z,Golden State Warriors,Los Angeles Lakers,4997536,Gui Santos,F,16.0,2.0,5.0,1.0,0.0,0.0,0.0,2.0,1.0,4.0,1.0,0.0,0.0,9.0,1
 nba,401909285,2026-10-31T02:00Z,Golden State Warriors,Los Angeles Lakers,5175737,Yaxel Lendeborg,F,24.0,6.0,1.0,0.0,1.0,0.0,0.0,5.0,2.0,3.0,2.0,1.0,2.0,-20.0,1
 nba,401909285,2026-10-31T02:00Z,Golden State Warriors,Los Angeles Lakers,3975,Stephen Curry,G,31.0,31.0,4.0,6.0,8.0,1.0,1.0,2.0,11.0,23.0,14.0,1.0,1.0,19.0,1
@@ -2345,7 +2345,7 @@ nba,401909919,2026-11-03T03:00Z,Phoenix Suns,Golden State Warriors,4888725,Ryan 
 nba,401909919,2026-11-03T03:00Z,Phoenix Suns,Golden State Warriors,3913174,Luke Kennard,G,18.0,6.0,2.0,1.0,2.0,0.0,0.0,0.0,2.0,6.0,6.0,0.0,0.0,15.0,0
 nba,401909919,2026-11-03T03:00Z,Phoenix Suns,Golden State Warriors,4278402,Jordan Goodwin,G,10.0,4.0,2.0,2.0,0.0,1.0,0.0,1.0,2.0,3.0,1.0,0.0,0.0,-2.0,0
 nba,401909919,2026-11-03T03:00Z,Phoenix Suns,Golden State Warriors,4278585,Collin Gillespie,G,24.0,3.0,1.0,2.0,1.0,2.0,0.0,0.0,1.0,8.0,6.0,0.0,0.0,4.0,0
-nba,401909919,2026-11-03T03:00Z,Golden State Warriors,Phoenix Suns,6589,Draymond Green,F,17.0,4.0,4.0,2.0,0.0,1.0,0.0,1.0,1.0,2.0,0.0,2.0,2.0,-6.0,1
+nba,401909919,2026-11-03T03:00Z,Golden State Warriors,Phoenix Suns,6589,Draymond Green,PF,17.0,4.0,4.0,2.0,0.0,1.0,0.0,1.0,1.0,2.0,0.0,2.0,2.0,-6.0,1
 nba,401909919,2026-11-03T03:00Z,Golden State Warriors,Phoenix Suns,5175737,Yaxel Lendeborg,F,29.0,16.0,5.0,5.0,2.0,1.0,1.0,2.0,3.0,10.0,6.0,8.0,9.0,-11.0,1
 nba,401909919,2026-11-03T03:00Z,Golden State Warriors,Phoenix Suns,3975,Stephen Curry,G,33.0,34.0,6.0,7.0,5.0,1.0,0.0,3.0,9.0,21.0,13.0,11.0,12.0,21.0,1
 nba,401909919,2026-11-03T03:00Z,Golden State Warriors,Phoenix Suns,4709138,Brandin Podziemski,G,33.0,20.0,3.0,2.0,3.0,1.0,0.0,3.0,7.0,15.0,8.0,3.0,4.0,-4.0,1
@@ -2755,7 +2755,7 @@ nba,401909937,2026-11-06T03:00Z,Miami Heat,Golden State Warriors,2528210,Tim Har
 nba,401909937,2026-11-06T03:00Z,Miami Heat,Golden State Warriors,4066993,Dru Smith,G,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-2.0,0
 nba,401909937,2026-11-06T03:00Z,Miami Heat,Golden State Warriors,4601025,Pelle Larsson,G,29.0,13.0,1.0,4.0,3.0,3.0,0.0,5.0,4.0,9.0,5.0,2.0,2.0,-15.0,0
 nba,401909937,2026-11-06T03:00Z,Miami Heat,Golden State Warriors,5107157,Ryan Conwell,G,30.0,13.0,1.0,2.0,3.0,3.0,0.0,0.0,4.0,9.0,6.0,2.0,2.0,-10.0,0
-nba,401909937,2026-11-06T03:00Z,Golden State Warriors,Miami Heat,6589,Draymond Green,F,27.0,2.0,5.0,11.0,0.0,1.0,1.0,3.0,1.0,3.0,2.0,0.0,0.0,13.0,1
+nba,401909937,2026-11-06T03:00Z,Golden State Warriors,Miami Heat,6589,Draymond Green,PF,27.0,2.0,5.0,11.0,0.0,1.0,1.0,3.0,1.0,3.0,2.0,0.0,0.0,13.0,1
 nba,401909937,2026-11-06T03:00Z,Golden State Warriors,Miami Heat,5175737,Yaxel Lendeborg,F,30.0,17.0,8.0,6.0,1.0,3.0,1.0,2.0,6.0,14.0,3.0,4.0,6.0,-1.0,1
 nba,401909937,2026-11-06T03:00Z,Golden State Warriors,Miami Heat,3975,Stephen Curry,G,28.0,29.0,1.0,4.0,6.0,1.0,0.0,0.0,9.0,19.0,12.0,5.0,5.0,17.0,1
 nba,401909937,2026-11-06T03:00Z,Golden State Warriors,Miami Heat,4709138,Brandin Podziemski,G,32.0,9.0,6.0,3.0,2.0,1.0,1.0,1.0,3.0,8.0,6.0,1.0,2.0,5.0,1
@@ -3066,7 +3066,7 @@ nba,401909942,2026-11-08T01:30Z,Orlando Magic,Golden State Warriors,6478,Nikola 
 nba,401909942,2026-11-08T01:30Z,Orlando Magic,Golden State Warriors,4348700,Goga Bitadze,C,7.0,4.0,5.0,2.0,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,7.0,0
 nba,401909942,2026-11-08T01:30Z,Orlando Magic,Golden State Warriors,3133635,Jevon Carter,G,15.0,9.0,1.0,0.0,3.0,1.0,0.0,0.0,3.0,7.0,7.0,0.0,0.0,-8.0,0
 nba,401909942,2026-11-08T01:30Z,Orlando Magic,Golden State Warriors,4593034,Alex Morales,G,15.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,0
-nba,401909942,2026-11-08T01:30Z,Golden State Warriors,Orlando Magic,6589,Draymond Green,F,34.0,2.0,6.0,13.0,0.0,2.0,2.0,4.0,1.0,5.0,1.0,0.0,2.0,11.0,1
+nba,401909942,2026-11-08T01:30Z,Golden State Warriors,Orlando Magic,6589,Draymond Green,PF,34.0,2.0,6.0,13.0,0.0,2.0,2.0,4.0,1.0,5.0,1.0,0.0,2.0,11.0,1
 nba,401909942,2026-11-08T01:30Z,Golden State Warriors,Orlando Magic,4997536,Gui Santos,F,12.0,3.0,1.0,0.0,0.0,1.0,0.0,2.0,1.0,2.0,1.0,1.0,2.0,-4.0,1
 nba,401909942,2026-11-08T01:30Z,Golden State Warriors,Orlando Magic,5175737,Yaxel Lendeborg,F,37.0,23.0,8.0,3.0,2.0,0.0,3.0,6.0,9.0,15.0,4.0,3.0,4.0,6.0,1
 nba,401909942,2026-11-08T01:30Z,Golden State Warriors,Orlando Magic,3975,Stephen Curry,G,36.0,41.0,6.0,6.0,5.0,0.0,0.0,3.0,13.0,19.0,10.0,10.0,10.0,11.0,1
@@ -3454,7 +3454,7 @@ nba,401909959,2026-11-10T03:00Z,New Orleans Pelicans,Golden State Warriors,42779
 nba,401909959,2026-11-10T03:00Z,New Orleans Pelicans,Golden State Warriors,4576086,Bryce McGowens,G,28.0,8.0,2.0,0.0,1.0,1.0,1.0,0.0,3.0,8.0,4.0,1.0,2.0,-27.0,0
 nba,401909959,2026-11-10T03:00Z,New Orleans Pelicans,Golden State Warriors,4683634,Bennedict Mathurin,G,24.0,6.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,9.0,2.0,4.0,4.0,-32.0,0
 nba,401909959,2026-11-10T03:00Z,New Orleans Pelicans,Golden State Warriors,5170947,AJ Johnson,G,12.0,2.0,2.0,3.0,0.0,1.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,-4.0,0
-nba,401909959,2026-11-10T03:00Z,Golden State Warriors,New Orleans Pelicans,6589,Draymond Green,F,21.0,2.0,3.0,6.0,0.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,0.0,32.0,1
+nba,401909959,2026-11-10T03:00Z,Golden State Warriors,New Orleans Pelicans,6589,Draymond Green,PF,21.0,2.0,3.0,6.0,0.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,0.0,32.0,1
 nba,401909959,2026-11-10T03:00Z,Golden State Warriors,New Orleans Pelicans,4997536,Gui Santos,F,21.0,3.0,7.0,4.0,0.0,0.0,1.0,0.0,0.0,3.0,1.0,3.0,4.0,21.0,1
 nba,401909959,2026-11-10T03:00Z,Golden State Warriors,New Orleans Pelicans,5175737,Yaxel Lendeborg,F,27.0,23.0,7.0,4.0,4.0,1.0,0.0,2.0,8.0,10.0,4.0,3.0,4.0,34.0,1
 nba,401909959,2026-11-10T03:00Z,Golden State Warriors,New Orleans Pelicans,3975,Stephen Curry,G,21.0,25.0,5.0,2.0,4.0,0.0,0.0,1.0,6.0,10.0,7.0,9.0,9.0,32.0,1
@@ -3787,7 +3787,7 @@ nba,401909973,2026-11-12T02:00Z,Utah Jazz,Orlando Magic,4277919,Mo Bamba,C,18.0,
 nba,401909973,2026-11-12T02:00Z,Utah Jazz,Orlando Magic,3133602,Svi Mykhailiuk,G,20.0,3.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,3.0,3.0,0.0,0.0,-1.0,0
 nba,401909973,2026-11-12T02:00Z,Utah Jazz,Orlando Magic,4065663,Josh Okogie,G,15.0,7.0,3.0,0.0,1.0,0.0,0.0,1.0,1.0,2.0,2.0,4.0,4.0,4.0,0
 nba,401909973,2026-11-12T02:00Z,Utah Jazz,Orlando Magic,4683766,Isaiah Collier,G,12.0,7.0,3.0,2.0,1.0,0.0,0.0,1.0,2.0,3.0,2.0,2.0,4.0,-3.0,0
-nba,401909974,2026-11-12T02:30Z,Golden State Warriors,Houston Rockets,6589,Draymond Green,F,27.0,7.0,5.0,7.0,1.0,0.0,1.0,1.0,3.0,5.0,1.0,0.0,0.0,-20.0,1
+nba,401909974,2026-11-12T02:30Z,Golden State Warriors,Houston Rockets,6589,Draymond Green,PF,27.0,7.0,5.0,7.0,1.0,0.0,1.0,1.0,3.0,5.0,1.0,0.0,0.0,-20.0,1
 nba,401909974,2026-11-12T02:30Z,Golden State Warriors,Houston Rockets,5175737,Yaxel Lendeborg,F,36.0,25.0,10.0,0.0,2.0,2.0,0.0,2.0,9.0,19.0,7.0,5.0,8.0,-15.0,1
 nba,401909974,2026-11-12T02:30Z,Golden State Warriors,Houston Rockets,3213,Al Horford,C,21.0,2.0,1.0,4.0,0.0,0.0,0.0,0.0,1.0,7.0,5.0,0.0,0.0,-7.0,1
 nba,401909974,2026-11-12T02:30Z,Golden State Warriors,Houston Rockets,3975,Stephen Curry,G,6.0,3.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,3.0,2.0,0.0,0.0,-9.0,1
@@ -4049,7 +4049,7 @@ nba,401909301,2026-11-14T01:30Z,Houston Rockets,Utah Jazz,4433192,Tari Eason,F,3
 nba,401909301,2026-11-14T01:30Z,Houston Rockets,Utah Jazz,4432827,Oscar Tshiebwe,C,6.0,0.0,5.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0
 nba,401909301,2026-11-14T01:30Z,Houston Rockets,Utah Jazz,3037789,Bogdan Bogdanovic,G,12.0,11.0,1.0,3.0,3.0,0.0,1.0,1.0,3.0,4.0,4.0,2.0,2.0,3.0,0
 nba,401909301,2026-11-14T01:30Z,Houston Rockets,Utah Jazz,4711272,Reed Sheppard,G,19.0,0.0,0.0,3.0,0.0,1.0,2.0,0.0,0.0,7.0,6.0,0.0,0.0,6.0,0
-nba,401909302,2026-11-14T02:30Z,Golden State Warriors,San Antonio Spurs,6589,Draymond Green,F,16.0,4.0,3.0,3.0,0.0,1.0,0.0,2.0,2.0,5.0,2.0,0.0,0.0,-23.0,1
+nba,401909302,2026-11-14T02:30Z,Golden State Warriors,San Antonio Spurs,6589,Draymond Green,PF,16.0,4.0,3.0,3.0,0.0,1.0,0.0,2.0,2.0,5.0,2.0,0.0,0.0,-23.0,1
 nba,401909302,2026-11-14T02:30Z,Golden State Warriors,San Antonio Spurs,5175737,Yaxel Lendeborg,F,24.0,3.0,7.0,1.0,0.0,0.0,1.0,3.0,1.0,13.0,2.0,1.0,2.0,-40.0,1
 nba,401909302,2026-11-14T02:30Z,Golden State Warriors,San Antonio Spurs,4066436,De'Anthony Melton,G,18.0,8.0,4.0,3.0,2.0,1.0,1.0,0.0,3.0,11.0,6.0,0.0,0.0,-29.0,1
 nba,401909302,2026-11-14T02:30Z,Golden State Warriors,San Antonio Spurs,4709138,Brandin Podziemski,G,22.0,8.0,3.0,0.0,2.0,0.0,1.0,0.0,2.0,10.0,5.0,2.0,2.0,-24.0,1
@@ -4556,7 +4556,7 @@ nba,401909999,2026-11-17T01:00Z,Minnesota Timberwolves,Portland Trail Blazers,52
 nba,401909999,2026-11-17T01:00Z,Minnesota Timberwolves,Portland Trail Blazers,4432847,Terrence Shannon Jr.,G,35.0,34.0,3.0,6.0,3.0,1.0,0.0,4.0,8.0,11.0,4.0,15.0,16.0,7.0,0
 nba,401909999,2026-11-17T01:00Z,Minnesota Timberwolves,Portland Trail Blazers,4592492,Bones Hyland,G,13.0,5.0,1.0,5.0,0.0,1.0,0.0,1.0,2.0,9.0,5.0,1.0,1.0,12.0,0
 nba,401909999,2026-11-17T01:00Z,Minnesota Timberwolves,Portland Trail Blazers,4592979,Zyon Pullin,G,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,-10.0,0
-nba,401910000,2026-11-17T01:00Z,Golden State Warriors,New Orleans Pelicans,6589,Draymond Green,F,25.0,2.0,8.0,5.0,0.0,1.0,1.0,0.0,1.0,3.0,1.0,0.0,0.0,-13.0,1
+nba,401910000,2026-11-17T01:00Z,Golden State Warriors,New Orleans Pelicans,6589,Draymond Green,PF,25.0,2.0,8.0,5.0,0.0,1.0,1.0,0.0,1.0,3.0,1.0,0.0,0.0,-13.0,1
 nba,401910000,2026-11-17T01:00Z,Golden State Warriors,New Orleans Pelicans,5175737,Yaxel Lendeborg,F,33.0,28.0,8.0,3.0,2.0,1.0,2.0,4.0,9.0,23.0,9.0,8.0,8.0,-30.0,1
 nba,401910000,2026-11-17T01:00Z,Golden State Warriors,New Orleans Pelicans,3213,Al Horford,C,14.0,0.0,5.0,0.0,0.0,0.0,3.0,0.0,0.0,4.0,2.0,0.0,0.0,-17.0,1
 nba,401910000,2026-11-17T01:00Z,Golden State Warriors,New Orleans Pelicans,4433149,LJ Cryer,G,24.0,7.0,1.0,3.0,1.0,0.0,0.0,1.0,2.0,10.0,8.0,2.0,2.0,-10.0,1
@@ -4885,7 +4885,7 @@ nba,401910014,2026-11-19T01:00Z,Oklahoma City Thunder,Atlanta Hawks,3133626,Kenr
 nba,401910014,2026-11-19T01:00Z,Oklahoma City Thunder,Atlanta Hawks,4702384,Nique Clifford,G,13.0,7.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0,6.0,2.0,0.0,0.0,-20.0,0
 nba,401910014,2026-11-19T01:00Z,Oklahoma City Thunder,Atlanta Hawks,5159925,Nikola Topic,G,5.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,-8.0,0
 nba,401910014,2026-11-19T01:00Z,Oklahoma City Thunder,Atlanta Hawks,5241364,Bennett Stirtz,G,17.0,6.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,12.0,0
-nba,401910016,2026-11-19T01:00Z,Golden State Warriors,Dallas Mavericks,6589,Draymond Green,F,23.0,3.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,1.0,1.0,0.0,0.0,-28.0,1
+nba,401910016,2026-11-19T01:00Z,Golden State Warriors,Dallas Mavericks,6589,Draymond Green,PF,23.0,3.0,1.0,2.0,1.0,1.0,2.0,1.0,1.0,1.0,1.0,0.0,0.0,-28.0,1
 nba,401910016,2026-11-19T01:00Z,Golden State Warriors,Dallas Mavericks,5175737,Yaxel Lendeborg,F,30.0,13.0,5.0,4.0,0.0,2.0,0.0,0.0,6.0,18.0,3.0,1.0,2.0,-25.0,1
 nba,401910016,2026-11-19T01:00Z,Golden State Warriors,Dallas Mavericks,4397886,Charles Bassey,C,22.0,10.0,8.0,0.0,0.0,1.0,1.0,4.0,5.0,8.0,0.0,0.0,2.0,-27.0,1
 nba,401910016,2026-11-19T01:00Z,Golden State Warriors,Dallas Mavericks,4433149,LJ Cryer,G,19.0,9.0,0.0,2.0,3.0,0.0,0.0,0.0,3.0,8.0,7.0,0.0,0.0,-21.0,1
@@ -5517,7 +5517,7 @@ nba,401910035,2026-11-23T01:30Z,Boston Celtics,Golden State Warriors,4066354,Pay
 nba,401910035,2026-11-23T01:30Z,Boston Celtics,Golden State Warriors,4397251,Ron Harper Jr.,G,6.0,5.0,1.0,0.0,1.0,1.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,0.0,0
 nba,401910035,2026-11-23T01:30Z,Boston Celtics,Golden State Warriors,4593841,Baylor Scheierman,G,15.0,3.0,4.0,1.0,1.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,-6.0,0
 nba,401910035,2026-11-23T01:30Z,Boston Celtics,Golden State Warriors,4683689,Jordan Walsh,G,9.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,-9.0,0
-nba,401910035,2026-11-23T01:30Z,Golden State Warriors,Boston Celtics,6589,Draymond Green,F,27.0,9.0,6.0,3.0,3.0,0.0,0.0,3.0,3.0,7.0,6.0,0.0,0.0,-8.0,1
+nba,401910035,2026-11-23T01:30Z,Golden State Warriors,Boston Celtics,6589,Draymond Green,PF,27.0,9.0,6.0,3.0,3.0,0.0,0.0,3.0,3.0,7.0,6.0,0.0,0.0,-8.0,1
 nba,401910035,2026-11-23T01:30Z,Golden State Warriors,Boston Celtics,5175737,Yaxel Lendeborg,F,34.0,12.0,8.0,3.0,1.0,0.0,0.0,3.0,5.0,13.0,4.0,1.0,2.0,7.0,1
 nba,401910035,2026-11-23T01:30Z,Golden State Warriors,Boston Celtics,4397886,Charles Bassey,C,26.0,13.0,9.0,3.0,0.0,3.0,0.0,1.0,6.0,7.0,0.0,1.0,2.0,0.0,1
 nba,401910035,2026-11-23T01:30Z,Golden State Warriors,Boston Celtics,4066436,De'Anthony Melton,G,27.0,2.0,3.0,7.0,0.0,2.0,0.0,2.0,0.0,7.0,5.0,2.0,2.0,-6.0,1
@@ -5983,7 +5983,7 @@ nba,401909324,2026-11-26T03:00Z,Sacramento Kings,Golden State Warriors,4431679,P
 nba,401909324,2026-11-26T03:00Z,Sacramento Kings,Golden State Warriors,4917149,Alex Karaban,F,2.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,-10.0,0
 nba,401909324,2026-11-26T03:00Z,Sacramento Kings,Golden State Warriors,4433174,Dylan Cardwell,C,9.0,0.0,3.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,0.0,0.0,8.0,0
 nba,401909324,2026-11-26T03:00Z,Sacramento Kings,Golden State Warriors,4066262,Malik Monk,G,13.0,5.0,0.0,4.0,0.0,1.0,0.0,1.0,2.0,5.0,2.0,1.0,1.0,-6.0,0
-nba,401909324,2026-11-26T03:00Z,Golden State Warriors,Sacramento Kings,6589,Draymond Green,F,26.0,6.0,4.0,11.0,2.0,0.0,0.0,2.0,2.0,5.0,5.0,0.0,0.0,8.0,1
+nba,401909324,2026-11-26T03:00Z,Golden State Warriors,Sacramento Kings,6589,Draymond Green,PF,26.0,6.0,4.0,11.0,2.0,0.0,0.0,2.0,2.0,5.0,5.0,0.0,0.0,8.0,1
 nba,401909324,2026-11-26T03:00Z,Golden State Warriors,Sacramento Kings,5175737,Yaxel Lendeborg,F,31.0,15.0,8.0,2.0,0.0,3.0,1.0,4.0,6.0,11.0,3.0,3.0,4.0,8.0,1
 nba,401909324,2026-11-26T03:00Z,Golden State Warriors,Sacramento Kings,4397886,Charles Bassey,C,22.0,10.0,7.0,1.0,0.0,0.0,2.0,2.0,4.0,9.0,1.0,2.0,2.0,-8.0,1
 nba,401909324,2026-11-26T03:00Z,Golden State Warriors,Sacramento Kings,4066436,De'Anthony Melton,G,27.0,24.0,4.0,7.0,8.0,1.0,1.0,4.0,8.0,14.0,12.0,0.0,0.0,4.0,1
@@ -6222,7 +6222,7 @@ nba,401909335,2026-11-28T02:30Z,LA Clippers,New Orleans Pelicans,2991139,Kris Du
 nba,401909335,2026-11-28T02:30Z,LA Clippers,New Orleans Pelicans,4065778,Max Strus,G,23.0,9.0,6.0,3.0,3.0,0.0,0.0,0.0,3.0,9.0,8.0,0.0,0.0,0.0,0
 nba,401909335,2026-11-28T02:30Z,LA Clippers,New Orleans Pelicans,4702352,Kobe Sanders,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,-8.0,0
 nba,401909335,2026-11-28T02:30Z,LA Clippers,New Orleans Pelicans,5254165,Keaton Wagler,G,14.0,5.0,4.0,0.0,0.0,0.0,0.0,1.0,1.0,10.0,6.0,3.0,4.0,-13.0,0
-nba,401909336,2026-11-28T02:30Z,Golden State Warriors,Portland Trail Blazers,6589,Draymond Green,F,27.0,3.0,5.0,2.0,0.0,1.0,1.0,2.0,1.0,7.0,3.0,1.0,2.0,-12.0,1
+nba,401909336,2026-11-28T02:30Z,Golden State Warriors,Portland Trail Blazers,6589,Draymond Green,PF,27.0,3.0,5.0,2.0,0.0,1.0,1.0,2.0,1.0,7.0,3.0,1.0,2.0,-12.0,1
 nba,401909336,2026-11-28T02:30Z,Golden State Warriors,Portland Trail Blazers,5175737,Yaxel Lendeborg,F,30.0,18.0,7.0,2.0,1.0,1.0,2.0,1.0,5.0,14.0,4.0,7.0,9.0,-18.0,1
 nba,401909336,2026-11-28T02:30Z,Golden State Warriors,Portland Trail Blazers,4397886,Charles Bassey,C,23.0,12.0,5.0,2.0,0.0,0.0,0.0,3.0,6.0,9.0,0.0,0.0,0.0,-7.0,1
 nba,401909336,2026-11-28T02:30Z,Golden State Warriors,Portland Trail Blazers,4066436,De'Anthony Melton,G,27.0,17.0,7.0,3.0,5.0,2.0,0.0,5.0,6.0,14.0,10.0,0.0,0.0,2.0,1
@@ -6529,7 +6529,7 @@ nba,401910059,2026-11-30T01:30Z,LA Clippers,Golden State Warriors,2991139,Kris D
 nba,401910059,2026-11-30T01:30Z,LA Clippers,Golden State Warriors,4065778,Max Strus,G,25.0,12.0,3.0,4.0,4.0,1.0,0.0,1.0,4.0,7.0,6.0,0.0,0.0,1.0,0
 nba,401910059,2026-11-30T01:30Z,LA Clippers,Golden State Warriors,4702352,Kobe Sanders,G,6.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,-2.0,0
 nba,401910059,2026-11-30T01:30Z,LA Clippers,Golden State Warriors,5254165,Keaton Wagler,G,19.0,4.0,2.0,4.0,0.0,0.0,0.0,3.0,1.0,4.0,3.0,2.0,2.0,-5.0,0
-nba,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,6589,Draymond Green,F,26.0,6.0,5.0,2.0,2.0,0.0,0.0,4.0,2.0,6.0,4.0,0.0,0.0,-1.0,1
+nba,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,6589,Draymond Green,PF,26.0,6.0,5.0,2.0,2.0,0.0,0.0,4.0,2.0,6.0,4.0,0.0,0.0,-1.0,1
 nba,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,5175737,Yaxel Lendeborg,F,38.0,26.0,8.0,6.0,3.0,0.0,0.0,4.0,10.0,18.0,7.0,3.0,4.0,6.0,1
 nba,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,4397886,Charles Bassey,C,23.0,17.0,12.0,0.0,0.0,1.0,1.0,3.0,8.0,12.0,0.0,1.0,2.0,8.0,1
 nba,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,4066436,De'Anthony Melton,G,30.0,3.0,6.0,9.0,1.0,2.0,1.0,0.0,1.0,9.0,5.0,0.0,0.0,17.0,1
@@ -6834,7 +6834,7 @@ nba,401910075,2026-12-02T03:00Z,Utah Jazz,Golden State Warriors,5105839,Brice Se
 nba,401910075,2026-12-02T03:00Z,Utah Jazz,Golden State Warriors,4397077,Jaxson Hayes,C,28.0,6.0,10.0,3.0,0.0,1.0,1.0,1.0,2.0,4.0,0.0,2.0,2.0,-5.0,0
 nba,401910075,2026-12-02T03:00Z,Utah Jazz,Golden State Warriors,4065663,Josh Okogie,G,16.0,3.0,2.0,1.0,1.0,0.0,0.0,2.0,1.0,3.0,2.0,0.0,0.0,-9.0,0
 nba,401910075,2026-12-02T03:00Z,Utah Jazz,Golden State Warriors,4432174,Cam Thomas,G,16.0,5.0,1.0,2.0,1.0,1.0,0.0,1.0,2.0,7.0,3.0,0.0,0.0,11.0,0
-nba,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,6589,Draymond Green,F,24.0,7.0,0.0,1.0,1.0,3.0,1.0,1.0,1.0,4.0,4.0,4.0,4.0,-12.0,1
+nba,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,6589,Draymond Green,PF,24.0,7.0,0.0,1.0,1.0,3.0,1.0,1.0,1.0,4.0,4.0,4.0,4.0,-12.0,1
 nba,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,5175737,Yaxel Lendeborg,F,34.0,22.0,8.0,3.0,4.0,2.0,0.0,6.0,7.0,15.0,9.0,4.0,7.0,1.0,1
 nba,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,4397886,Charles Bassey,C,22.0,7.0,6.0,3.0,0.0,2.0,0.0,1.0,3.0,5.0,0.0,1.0,2.0,-9.0,1
 nba,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,4066436,De'Anthony Melton,G,24.0,13.0,1.0,3.0,1.0,2.0,1.0,2.0,4.0,9.0,5.0,4.0,5.0,2.0,1
@@ -7469,7 +7469,7 @@ nba,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,4278067,Nic Claxton,
 nba,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,4683750,Jordan Hawkins,G,12.0,3.0,1.0,3.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,1.0,1.0,-7.0,0
 nba,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,4848625,Dailyn Swain,G,24.0,12.0,2.0,3.0,2.0,1.0,0.0,3.0,5.0,6.0,2.0,0.0,0.0,-16.0,0
 nba,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,4898010,Jaylin Sellers,G,26.0,13.0,0.0,3.0,3.0,3.0,0.0,0.0,4.0,11.0,7.0,2.0,2.0,-7.0,0
-nba,401937106,2026-12-08T01:00Z,Golden State Warriors,New Orleans Pelicans,6589,Draymond Green,F,26.0,5.0,10.0,9.0,0.0,0.0,0.0,4.0,2.0,4.0,0.0,1.0,4.0,-1.0,1
+nba,401937106,2026-12-08T01:00Z,Golden State Warriors,New Orleans Pelicans,6589,Draymond Green,PF,26.0,5.0,10.0,9.0,0.0,0.0,0.0,4.0,2.0,4.0,0.0,1.0,4.0,-1.0,1
 nba,401937106,2026-12-08T01:00Z,Golden State Warriors,New Orleans Pelicans,4997536,Gui Santos,F,22.0,13.0,8.0,1.0,2.0,0.0,0.0,2.0,3.0,9.0,4.0,5.0,6.0,-4.0,1
 nba,401937106,2026-12-08T01:00Z,Golden State Warriors,New Orleans Pelicans,5175737,Yaxel Lendeborg,F,26.0,8.0,9.0,4.0,0.0,0.0,0.0,2.0,3.0,13.0,1.0,2.0,4.0,1.0,1
 nba,401937106,2026-12-08T01:00Z,Golden State Warriors,New Orleans Pelicans,3975,Stephen Curry,G,31.0,47.0,2.0,3.0,9.0,0.0,0.0,2.0,14.0,21.0,12.0,10.0,11.0,12.0,1
@@ -8277,7 +8277,7 @@ nba,401910109,2026-12-15T01:00Z,Dallas Mavericks,Milwaukee Bucks,4701208,Moussa 
 nba,401910109,2026-12-15T01:00Z,Dallas Mavericks,Milwaukee Bucks,4432107,Marcus Sasser,G,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,-3.0,0
 nba,401910109,2026-12-15T01:00Z,Dallas Mavericks,Milwaukee Bucks,4432582,Max Christie,G,12.0,6.0,1.0,0.0,2.0,0.0,1.0,0.0,2.0,5.0,4.0,0.0,0.0,2.0,0
 nba,401910109,2026-12-15T01:00Z,Dallas Mavericks,Milwaukee Bucks,4896372,Walter Clayton Jr.,G,21.0,16.0,2.0,1.0,2.0,1.0,0.0,1.0,4.0,7.0,5.0,6.0,6.0,14.0,0
-nba,401910110,2026-12-15T01:00Z,Golden State Warriors,Memphis Grizzlies,6589,Draymond Green,F,32.0,10.0,4.0,7.0,1.0,2.0,0.0,6.0,4.0,5.0,2.0,1.0,2.0,1.0,1
+nba,401910110,2026-12-15T01:00Z,Golden State Warriors,Memphis Grizzlies,6589,Draymond Green,PF,32.0,10.0,4.0,7.0,1.0,2.0,0.0,6.0,4.0,5.0,2.0,1.0,2.0,1.0,1
 nba,401910110,2026-12-15T01:00Z,Golden State Warriors,Memphis Grizzlies,4997536,Gui Santos,F,22.0,6.0,2.0,3.0,0.0,0.0,1.0,2.0,1.0,3.0,2.0,4.0,5.0,0.0,1
 nba,401910110,2026-12-15T01:00Z,Golden State Warriors,Memphis Grizzlies,5175737,Yaxel Lendeborg,F,33.0,12.0,8.0,3.0,2.0,0.0,0.0,0.0,4.0,11.0,7.0,2.0,2.0,-15.0,1
 nba,401910110,2026-12-15T01:00Z,Golden State Warriors,Memphis Grizzlies,3975,Stephen Curry,G,33.0,40.0,4.0,3.0,8.0,0.0,1.0,0.0,13.0,23.0,14.0,6.0,6.0,4.0,1
@@ -8493,7 +8493,7 @@ nba,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,4066372,Kevin Huert
 nba,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,4397449,Elijah Harkless,G,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0
 nba,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,4700852,Chaz Lanier,G,23.0,14.0,1.0,3.0,4.0,1.0,0.0,0.0,5.0,7.0,6.0,0.0,0.0,-1.0,0
 nba,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,5258459,Ebuka Okorie,G,19.0,4.0,0.0,2.0,0.0,1.0,0.0,2.0,2.0,7.0,1.0,0.0,0.0,-14.0,0
-nba,401910120,2026-12-17T00:00Z,Golden State Warriors,Indiana Pacers,6589,Draymond Green,F,25.0,0.0,2.0,5.0,0.0,1.0,0.0,2.0,0.0,4.0,4.0,0.0,0.0,-13.0,1
+nba,401910120,2026-12-17T00:00Z,Golden State Warriors,Indiana Pacers,6589,Draymond Green,PF,25.0,0.0,2.0,5.0,0.0,1.0,0.0,2.0,0.0,4.0,4.0,0.0,0.0,-13.0,1
 nba,401910120,2026-12-17T00:00Z,Golden State Warriors,Indiana Pacers,4997536,Gui Santos,F,25.0,16.0,2.0,2.0,2.0,0.0,0.0,0.0,6.0,12.0,7.0,2.0,2.0,-13.0,1
 nba,401910120,2026-12-17T00:00Z,Golden State Warriors,Indiana Pacers,5175737,Yaxel Lendeborg,F,29.0,15.0,5.0,4.0,1.0,0.0,0.0,5.0,6.0,16.0,4.0,2.0,4.0,-13.0,1
 nba,401910120,2026-12-17T00:00Z,Golden State Warriors,Indiana Pacers,4397886,Charles Bassey,C,19.0,4.0,6.0,2.0,0.0,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,-4.0,1
@@ -9664,7 +9664,7 @@ nba,401910174,2026-12-24T00:00Z,Washington Wizards,Cleveland Cavaliers,4278129,D
 nba,401910174,2026-12-24T00:00Z,Washington Wizards,Cleveland Cavaliers,4845374,Bub Carrington,G,6.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
 nba,401910174,2026-12-24T00:00Z,Washington Wizards,Cleveland Cavaliers,5144126,Will Riley,G,26.0,6.0,1.0,3.0,1.0,4.0,0.0,0.0,2.0,4.0,2.0,1.0,4.0,-14.0,0
 nba,401910174,2026-12-24T00:00Z,Washington Wizards,Cleveland Cavaliers,5238230,Tre Johnson,G,24.0,15.0,3.0,3.0,3.0,0.0,0.0,1.0,6.0,10.0,6.0,0.0,0.0,-2.0,0
-nba,401910175,2026-12-24T00:30Z,Portland Trail Blazers,Boston Celtics,4431736,Toumani Camara,F,41.0,25.0,7.0,2.0,6.0,2.0,0.0,2.0,9.0,18.0,11.0,1.0,2.0,8.0,1
+nba,401910175,2026-12-24T00:30Z,Portland Trail Blazers,Boston Celtics,4431736,Toumani Camara,F,41.0,25.0,7.0,2.0,6.0,2.0,1.0,2.0,9.0,18.0,11.0,1.0,2.0,8.0,1
 nba,401910175,2026-12-24T00:30Z,Portland Trail Blazers,Boston Celtics,4683021,Deni Avdija,F,44.0,27.0,12.0,9.0,1.0,2.0,1.0,6.0,9.0,21.0,7.0,8.0,8.0,10.0,1
 nba,401910175,2026-12-24T00:30Z,Portland Trail Blazers,Boston Celtics,5105565,Donovan Clingan,C,31.0,9.0,6.0,1.0,1.0,2.0,3.0,2.0,4.0,7.0,4.0,0.0,0.0,0.0,1
 nba,401910175,2026-12-24T00:30Z,Portland Trail Blazers,Boston Celtics,4683678,Scoot Henderson,G,37.0,7.0,4.0,4.0,1.0,1.0,0.0,2.0,2.0,12.0,9.0,2.0,2.0,-15.0,1
@@ -9683,7 +9683,7 @@ nba,401910175,2026-12-24T00:30Z,Boston Celtics,Portland Trail Blazers,4351852,Mi
 nba,401910175,2026-12-24T00:30Z,Boston Celtics,Portland Trail Blazers,4066354,Payton Pritchard,G,30.0,11.0,4.0,2.0,1.0,1.0,0.0,1.0,4.0,15.0,8.0,2.0,2.0,-10.0,0
 nba,401910175,2026-12-24T00:30Z,Boston Celtics,Portland Trail Blazers,4593841,Baylor Scheierman,G,28.0,6.0,4.0,1.0,2.0,1.0,0.0,1.0,2.0,4.0,4.0,0.0,0.0,13.0,0
 nba,401910175,2026-12-24T00:30Z,Boston Celtics,Portland Trail Blazers,5175647,Hugo Gonzalez,G,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-2.0,0
-nba,401910176,2026-12-24T00:30Z,San Antonio Spurs,Brooklyn Nets,4592479,Julian Champagnie,F,32.0,11.0,7.0,2.0,2.0,2.0,0.0,1.0,4.0,7.0,5.0,1.0,2.0,4.0,1
+nba,401910176,2026-12-24T00:30Z,San Antonio Spurs,Brooklyn Nets,4592479,Julian Champagnie,F,32.0,11.0,6.0,2.0,2.0,2.0,0.0,1.0,4.0,7.0,5.0,1.0,2.0,4.0,1
 nba,401910176,2026-12-24T00:30Z,San Antonio Spurs,Brooklyn Nets,5104157,Victor Wembanyama,F,34.0,25.0,16.0,0.0,1.0,2.0,2.0,4.0,7.0,19.0,5.0,10.0,13.0,8.0,1
 nba,401910176,2026-12-24T00:30Z,San Antonio Spurs,Brooklyn Nets,4395630,Devin Vassell,G,32.0,5.0,2.0,3.0,1.0,0.0,0.0,1.0,2.0,5.0,2.0,0.0,0.0,-3.0,1
 nba,401910176,2026-12-24T00:30Z,San Antonio Spurs,Brooklyn Nets,4845367,Stephon Castle,G,33.0,14.0,1.0,7.0,3.0,2.0,0.0,3.0,4.0,10.0,6.0,3.0,6.0,11.0,1
@@ -9785,8 +9785,8 @@ nba,401910179,2026-12-24T00:30Z,Philadelphia 76ers,Houston Rockets,5099752,Rayan
 nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4395625,RJ Barrett,F,29.0,19.0,3.0,3.0,2.0,0.0,0.0,3.0,8.0,17.0,7.0,1.0,1.0,-7.0,1
 nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,5093267,Collin Murray-Boyles,F,25.0,14.0,6.0,4.0,1.0,3.0,0.0,3.0,6.0,9.0,1.0,1.0,3.0,-31.0,1
 nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,5149115,Allen Graves,F,29.0,3.0,8.0,1.0,0.0,0.0,0.0,3.0,0.0,5.0,3.0,3.0,4.0,-33.0,1
-nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4395724,Immanuel Quickley,G,21.0,12.0,4.0,4.0,2.0,0.0,0.0,1.0,3.0,6.0,5.0,4.0,4.0,-19.0,1
-nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4432241,Jamal Shead,G,23.0,14.0,2.0,4.0,1.0,1.0,0.0,1.0,4.0,11.0,5.0,5.0,6.0,-24.0,1
+nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4395724,Immanuel Quickley,G,21.0,12.0,4.0,4.0,2.0,0.0,0.0,1.0,3.0,5.0,4.0,4.0,4.0,-19.0,1
+nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4432241,Jamal Shead,G,23.0,14.0,2.0,4.0,1.0,1.0,0.0,1.0,4.0,12.0,6.0,5.0,6.0,-24.0,1
 nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,2993874,Kyle Anderson,F,12.0,0.0,1.0,2.0,0.0,0.0,0.0,2.0,0.0,3.0,0.0,0.0,0.0,-5.0,0
 nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4432586,Nate Bittle,C,25.0,20.0,2.0,1.0,6.0,0.0,1.0,1.0,7.0,9.0,7.0,0.0,0.0,1.0,0
 nba,401910180,2026-12-24T01:00Z,Toronto Raptors,Memphis Grizzlies,4279143,Tyreke Key,G,18.0,3.0,2.0,1.0,0.0,2.0,0.0,1.0,0.0,3.0,2.0,3.0,4.0,-17.0,0
@@ -9809,10 +9809,10 @@ nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4431671,J
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4433247,Jonathan Kuminga,F,37.0,23.0,8.0,2.0,2.0,2.0,0.0,3.0,9.0,14.0,4.0,3.0,5.0,-2.0,1
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,3032976,Rudy Gobert,C,40.0,23.0,18.0,3.0,0.0,1.0,2.0,0.0,9.0,10.0,0.0,5.0,18.0,19.0,1
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4397002,Ayo Dosunmu,G,36.0,14.0,2.0,6.0,0.0,2.0,0.0,1.0,7.0,15.0,4.0,0.0,0.0,3.0,1
-nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4432816,LaMelo Ball,G,31.0,11.0,5.0,8.0,1.0,0.0,0.0,6.0,5.0,11.0,5.0,0.0,0.0,6.0,1
+nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4432816,LaMelo Ball,G,27.0,11.0,5.0,8.0,1.0,0.0,0.0,6.0,5.0,11.0,5.0,0.0,0.0,11.0,1
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,3136196,Trey Lyles,F,20.0,8.0,3.0,0.0,2.0,0.0,0.0,0.0,3.0,7.0,5.0,0.0,0.0,5.0,0
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,5157587,Rocco Zikarsky,C,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-5.0,0
-nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4432247,Jaylen Clark,G,14.0,0.0,5.0,1.0,0.0,0.0,0.0,1.0,0.0,3.0,2.0,0.0,0.0,5.0,0
+nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4432247,Jaylen Clark,G,18.0,0.0,5.0,1.0,0.0,0.0,0.0,1.0,0.0,3.0,2.0,0.0,0.0,0.0,0
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4592492,Bones Hyland,G,19.0,16.0,3.0,1.0,4.0,2.0,0.0,1.0,5.0,14.0,11.0,2.0,3.0,4.0,0
 nba,401910181,2026-12-24T01:00Z,Minnesota Timberwolves,Milwaukee Bucks,4592979,Zyon Pullin,G,5.0,0.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 nba,401910181,2026-12-24T01:00Z,Milwaukee Bucks,Minnesota Timberwolves,3134907,Kyle Kuzma,F,31.0,23.0,6.0,4.0,1.0,2.0,0.0,4.0,10.0,19.0,5.0,2.0,3.0,0.0,1
@@ -9920,7 +9920,7 @@ nba,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,3137259,Gabe V
 nba,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,4066262,Malik Monk,G,18.0,9.0,0.0,3.0,1.0,1.0,0.0,0.0,2.0,5.0,3.0,4.0,4.0,5.0,0
 nba,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,4279318,Daeqwon Plowden,G,13.0,3.0,2.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,9.0,0
 nba,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,5106058,Emanuel Sharp,G,14.0,5.0,1.0,0.0,0.0,3.0,0.0,0.0,2.0,2.0,0.0,1.0,1.0,-11.0,0
-nba,401910186,2026-12-24T03:30Z,Golden State Warriors,LA Clippers,6589,Draymond Green,F,31.0,4.0,5.0,8.0,0.0,0.0,0.0,3.0,2.0,6.0,2.0,0.0,0.0,4.0,1
+nba,401910186,2026-12-24T03:30Z,Golden State Warriors,LA Clippers,6589,Draymond Green,PF,31.0,4.0,5.0,8.0,0.0,0.0,0.0,3.0,2.0,6.0,2.0,0.0,0.0,4.0,1
 nba,401910186,2026-12-24T03:30Z,Golden State Warriors,LA Clippers,4997536,Gui Santos,F,23.0,2.0,1.0,2.0,0.0,1.0,2.0,0.0,1.0,3.0,2.0,0.0,0.0,8.0,1
 nba,401910186,2026-12-24T03:30Z,Golden State Warriors,LA Clippers,5175737,Yaxel Lendeborg,F,34.0,9.0,10.0,8.0,1.0,0.0,0.0,1.0,3.0,13.0,6.0,2.0,2.0,9.0,1
 nba,401910186,2026-12-24T03:30Z,Golden State Warriors,LA Clippers,3975,Stephen Curry,G,31.0,32.0,10.0,3.0,5.0,2.0,1.0,1.0,8.0,22.0,17.0,11.0,11.0,2.0,1
@@ -10044,7 +10044,7 @@ nba,401909101,2026-12-26T03:30Z,Denver Nuggets,Golden State Warriors,4277848,Mar
 nba,401909101,2026-12-26T03:30Z,Denver Nuggets,Golden State Warriors,4565698,Bryce Hopkins,F,9.0,4.0,5.0,0.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,0.0,-7.0,0
 nba,401909101,2026-12-26T03:30Z,Denver Nuggets,Golden State Warriors,2991139,Kris Dunn,G,26.0,0.0,1.0,3.0,0.0,4.0,0.0,1.0,0.0,2.0,2.0,0.0,0.0,6.0,0
 nba,401909101,2026-12-26T03:30Z,Denver Nuggets,Golden State Warriors,4432181,Julian Strawther,G,25.0,19.0,3.0,2.0,2.0,1.0,0.0,2.0,7.0,13.0,6.0,3.0,3.0,3.0,0
-nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,6589,Draymond Green,F,20.0,3.0,2.0,2.0,0.0,0.0,1.0,4.0,1.0,6.0,4.0,1.0,1.0,-17.0,1
+nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,6589,Draymond Green,PF,20.0,3.0,2.0,2.0,0.0,0.0,1.0,4.0,1.0,6.0,4.0,1.0,1.0,-17.0,1
 nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,4997536,Gui Santos,F,30.0,17.0,6.0,3.0,1.0,0.0,0.0,0.0,7.0,12.0,3.0,2.0,4.0,12.0,1
 nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,5175737,Yaxel Lendeborg,F,36.0,15.0,7.0,8.0,1.0,1.0,0.0,2.0,6.0,11.0,4.0,2.0,4.0,18.0,1
 nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,3975,Stephen Curry,G,30.0,23.0,3.0,2.0,4.0,0.0,1.0,6.0,6.0,13.0,10.0,7.0,7.0,-23.0,1
@@ -10055,3 +10055,861 @@ nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,4397886,Cha
 nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,3134903,Gary Payton II,G,14.0,4.0,5.0,1.0,0.0,2.0,0.0,2.0,2.0,6.0,1.0,0.0,0.0,-14.0,0
 nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,4397040,Brandon Williams,G,20.0,9.0,4.0,3.0,0.0,1.0,0.0,0.0,3.0,8.0,1.0,3.0,4.0,15.0,0
 nba,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,4897262,Will Richard,G,14.0,0.0,2.0,2.0,0.0,1.0,1.0,0.0,0.0,2.0,0.0,0.0,0.0,-15.0,0
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4431736,Toumani Camara,F,35.0,16.0,7.0,2.0,2.0,2.0,0.0,1.0,7.0,17.0,9.0,0.0,1.0,-1.0,1
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4683021,Deni Avdija,F,34.0,9.0,6.0,4.0,0.0,2.0,1.0,3.0,3.0,11.0,3.0,3.0,5.0,-17.0,1
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,5105565,Donovan Clingan,C,24.0,22.0,14.0,1.0,0.0,1.0,4.0,0.0,11.0,18.0,2.0,0.0,0.0,-2.0,1
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4279888,Ja Morant,G,36.0,35.0,8.0,9.0,3.0,0.0,0.0,6.0,12.0,26.0,8.0,8.0,9.0,-4.0,1
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4703889,Jayson Kent,G,14.0,3.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,3.0,2.0,0.0,0.0,6.0,1
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4066211,Robert Williams III,C,17.0,6.0,10.0,1.0,0.0,0.0,1.0,1.0,3.0,3.0,0.0,0.0,0.0,-4.0,0
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,5217746,Yang Hansen,C,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,3995,Jrue Holiday,G,29.0,13.0,4.0,4.0,2.0,5.0,0.0,3.0,3.0,9.0,5.0,5.0,5.0,2.0,0
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4277843,Gary Trent Jr.,G,11.0,0.0,2.0,0.0,0.0,1.0,0.0,0.0,0.0,7.0,4.0,0.0,0.0,-13.0,0
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,4683678,Scoot Henderson,G,25.0,9.0,3.0,0.0,2.0,1.0,0.0,2.0,2.0,11.0,7.0,3.0,4.0,-12.0,0
+nba,401910187,2026-12-26T18:00Z,Portland Trail Blazers,Washington Wizards,5081727,Sidy Cissoko,G,12.0,0.0,2.0,1.0,0.0,1.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,-6.0,0
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5142718,AJ Dybantsa,F,34.0,25.0,3.0,5.0,0.0,2.0,2.0,4.0,5.0,9.0,3.0,15.0,16.0,-1.0,1
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5160992,Alex Sarr,C,32.0,24.0,10.0,0.0,4.0,4.0,4.0,1.0,10.0,18.0,7.0,0.0,3.0,1.0,1
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,4277905,Trae Young,G,34.0,13.0,5.0,10.0,1.0,4.0,0.0,4.0,3.0,8.0,2.0,6.0,6.0,14.0,1
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5104155,Bilal Coulibaly,G,19.0,0.0,1.0,4.0,0.0,1.0,1.0,2.0,0.0,5.0,3.0,0.0,0.0,-5.0,1
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5144126,Will Riley,G,42.0,24.0,9.0,2.0,4.0,2.0,2.0,4.0,9.0,16.0,5.0,2.0,2.0,16.0,1
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5105841,Felix Okpara,F,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5106708,John Ukomadu,F,17.0,7.0,6.0,1.0,0.0,1.0,2.0,1.0,2.0,4.0,2.0,3.0,4.0,10.0,0
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,4278129,Deandre Ayton,C,15.0,8.0,5.0,2.0,0.0,0.0,1.0,1.0,4.0,4.0,0.0,0.0,0.0,8.0,0
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,4845374,Bub Carrington,G,23.0,9.0,2.0,5.0,3.0,1.0,0.0,0.0,3.0,8.0,7.0,0.0,0.0,-8.0,0
+nba,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,5238230,Tre Johnson,G,23.0,13.0,2.0,2.0,3.0,0.0,0.0,1.0,5.0,11.0,7.0,0.0,0.0,14.0,0
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,4433287,Brandon Miller,F,36.0,19.0,5.0,7.0,2.0,0.0,0.0,3.0,7.0,15.0,4.0,3.0,3.0,6.0,1
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,4396971,Naz Reid,C,34.0,31.0,10.0,3.0,3.0,1.0,0.0,3.0,12.0,18.0,7.0,4.0,7.0,-2.0,1
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,4576060,Ryan Kalkbrenner,C,26.0,3.0,5.0,4.0,1.0,0.0,0.0,2.0,1.0,1.0,1.0,0.0,0.0,-10.0,1
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,3032979,Dennis Schroder,G,33.0,20.0,2.0,5.0,3.0,0.0,0.0,2.0,7.0,12.0,6.0,3.0,3.0,-9.0,1
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,5060701,Christian Anderson,G,26.0,6.0,1.0,1.0,2.0,1.0,0.0,1.0,2.0,7.0,5.0,0.0,0.0,2.0,1
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,2583632,Royce O'Neale,F,14.0,8.0,0.0,1.0,2.0,1.0,0.0,0.0,3.0,5.0,4.0,0.0,0.0,0.0,0
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,4066218,Grant Williams,F,24.0,3.0,3.0,1.0,1.0,0.0,1.0,2.0,1.0,8.0,3.0,0.0,0.0,6.0,0
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,5211176,Tidjane Salaun,F,12.0,0.0,4.0,2.0,0.0,0.0,1.0,0.0,0.0,5.0,3.0,0.0,0.0,15.0,0
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,5281370,Hannes Steinbach,F,16.0,6.0,5.0,0.0,0.0,0.0,1.0,1.0,2.0,3.0,0.0,2.0,2.0,5.0,0
+nba,401910188,2026-12-26T20:30Z,Charlotte Hornets,Atlanta Hawks,4602025,Sion James,G,20.0,15.0,2.0,1.0,3.0,2.0,0.0,1.0,5.0,6.0,4.0,2.0,2.0,7.0,0
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,4431680,Onyeka Okongwu,F,33.0,29.0,8.0,3.0,3.0,0.0,1.0,3.0,11.0,16.0,5.0,4.0,4.0,-1.0,1
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,4278039,Nickeil Alexander-Walker,G,31.0,12.0,4.0,4.0,1.0,2.0,2.0,0.0,4.0,15.0,8.0,3.0,4.0,2.0,1
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,4397020,Luguentz Dort,G,33.0,19.0,2.0,0.0,4.0,1.0,0.0,0.0,7.0,12.0,7.0,1.0,1.0,1.0,1
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,4869342,Dyson Daniels,G,35.0,22.0,14.0,4.0,2.0,3.0,0.0,1.0,10.0,16.0,4.0,0.0,0.0,-5.0,1
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,5149077,Kingston Flemings,G,35.0,12.0,1.0,8.0,0.0,2.0,0.0,2.0,6.0,11.0,1.0,0.0,0.0,6.0,1
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,2578185,Dorian Finney-Smith,F,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,4280151,Corey Kispert,F,18.0,0.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,8.0,5.0,0.0,0.0,-9.0,0
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,5106262,Zuby Ejiofor,F,20.0,6.0,3.0,3.0,0.0,1.0,0.0,0.0,3.0,7.0,3.0,0.0,0.0,-3.0,0
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,3146557,Jock Landale,C,15.0,5.0,3.0,1.0,0.0,0.0,0.0,0.0,2.0,4.0,1.0,1.0,1.0,-1.0,0
+nba,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,4431941,RayJ Dennis,G,13.0,2.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0,4.0,2.0,0.0,0.0,-10.0,0
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,3149673,Pascal Siakam,F,34.0,20.0,5.0,8.0,2.0,0.0,1.0,4.0,6.0,16.0,7.0,6.0,6.0,5.0,1
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,4017837,Ivica Zubac,C,34.0,14.0,14.0,2.0,0.0,1.0,0.0,3.0,6.0,9.0,0.0,2.0,4.0,-1.0,1
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,3133603,Kelly Oubre Jr.,G,30.0,18.0,8.0,0.0,2.0,1.0,0.0,1.0,5.0,8.0,3.0,6.0,6.0,2.0,1
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,4395712,Andrew Nembhard,G,31.0,10.0,4.0,6.0,1.0,2.0,0.0,1.0,4.0,16.0,7.0,1.0,2.0,-2.0,1
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,4396909,Aaron Nesmith,G,34.0,18.0,1.0,3.0,4.0,0.0,0.0,3.0,4.0,6.0,5.0,6.0,7.0,12.0,1
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,2580365,Larry Nance Jr.,F,12.0,5.0,3.0,0.0,1.0,0.0,1.0,1.0,2.0,3.0,2.0,0.0,0.0,2.0,0
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,4278355,Obi Toppin,F,17.0,6.0,2.0,1.0,1.0,0.0,0.0,1.0,1.0,4.0,2.0,3.0,4.0,2.0,0
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,4398207,Jalen Slawson,F,7.0,3.0,3.0,0.0,1.0,0.0,1.0,0.0,1.0,2.0,2.0,0.0,0.0,0.0,0
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,2530530,T.J. McConnell,G,17.0,10.0,3.0,4.0,0.0,1.0,1.0,0.0,5.0,10.0,0.0,0.0,0.0,6.0,0
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,4683935,Blake Wesley,G,14.0,5.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,2.0,1.0,2.0,2.0,-8.0,0
+nba,401910189,2026-12-26T22:00Z,Indiana Pacers,Utah Jazz,5157066,Johnny Furphy,G,12.0,9.0,5.0,0.0,0.0,2.0,0.0,1.0,4.0,6.0,1.0,1.0,3.0,2.0,0
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4066336,Lauri Markkanen,F,37.0,19.0,8.0,2.0,3.0,1.0,0.0,1.0,5.0,10.0,7.0,6.0,6.0,-7.0,1
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4277961,Jaren Jackson Jr.,F,22.0,15.0,4.0,1.0,2.0,0.0,0.0,0.0,5.0,10.0,3.0,3.0,5.0,-1.0,1
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,5105839,Brice Sensabaugh,F,21.0,7.0,1.0,3.0,1.0,1.0,0.0,1.0,3.0,4.0,1.0,0.0,0.0,-15.0,1
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4433627,Keyonte George,G,35.0,17.0,3.0,8.0,2.0,0.0,0.0,4.0,6.0,16.0,7.0,3.0,3.0,-5.0,1
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4873138,Ace Bailey,G,33.0,13.0,9.0,2.0,1.0,1.0,1.0,2.0,6.0,17.0,7.0,0.0,0.0,-6.0,1
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4397077,Jaxson Hayes,C,26.0,12.0,6.0,1.0,0.0,0.0,1.0,0.0,5.0,7.0,0.0,2.0,2.0,-3.0,0
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,3133602,Svi Mykhailiuk,G,21.0,6.0,0.0,0.0,2.0,0.0,1.0,1.0,2.0,7.0,6.0,0.0,0.0,1.0,0
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4065663,Josh Okogie,G,15.0,3.0,5.0,1.0,1.0,0.0,1.0,0.0,1.0,5.0,5.0,0.0,0.0,0.0,0
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4432174,Cam Thomas,G,24.0,18.0,2.0,5.0,2.0,0.0,0.0,1.0,7.0,14.0,5.0,2.0,4.0,15.0,0
+nba,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,4683766,Isaiah Collier,G,6.0,4.0,1.0,1.0,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,1.0,0
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4278104,Michael Porter Jr.,F,32.0,19.0,9.0,3.0,1.0,1.0,0.0,1.0,5.0,17.0,7.0,8.0,8.0,0.0,1
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4395628,Zion Williamson,F,39.0,29.0,4.0,4.0,1.0,3.0,0.0,1.0,12.0,23.0,1.0,4.0,7.0,-4.0,1
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,3442,DeAndre Jordan,C,17.0,2.0,7.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,0.0,0.0,2.0,-5.0,1
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4437244,Jalen Green,G,19.0,11.0,1.0,0.0,1.0,0.0,0.0,1.0,3.0,8.0,2.0,4.0,4.0,-5.0,1
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,5144091,Jeremiah Fears,G,32.0,15.0,5.0,4.0,0.0,0.0,0.0,1.0,4.0,11.0,2.0,7.0,8.0,-4.0,1
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4277813,Herbert Jones,F,19.0,3.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,1.0,1.0,2.0,3.0,0
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4397136,Saddiq Bey,F,25.0,17.0,8.0,2.0,2.0,2.0,0.0,0.0,5.0,10.0,6.0,5.0,5.0,3.0,0
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4431675,Trendon Watford,F,7.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,-3.0,0
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4869780,Derik Queen,C,15.0,8.0,5.0,2.0,0.0,0.0,0.0,2.0,2.0,2.0,0.0,4.0,6.0,2.0,0
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,5061589,Yves Missi,C,17.0,6.0,6.0,0.0,0.0,0.0,2.0,1.0,3.0,4.0,0.0,0.0,0.0,0.0,0
+nba,401910190,2026-12-26T23:00Z,New Orleans Pelicans,Brooklyn Nets,4576086,Bryce McGowens,G,18.0,0.0,2.0,0.0,0.0,1.0,1.0,3.0,0.0,3.0,1.0,0.0,0.0,-2.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,3064514,Julius Randle,F,39.0,33.0,9.0,3.0,3.0,1.0,0.0,2.0,12.0,24.0,8.0,6.0,7.0,9.0,1
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,4397688,Trey Murphy III,F,35.0,27.0,5.0,3.0,4.0,1.0,2.0,3.0,8.0,12.0,7.0,7.0,7.0,14.0,1
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,5107173,Danny Wolf,F,29.0,0.0,4.0,2.0,0.0,1.0,0.0,0.0,0.0,5.0,5.0,0.0,0.0,4.0,1
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,4432194,Day'Ron Sharpe,C,29.0,6.0,8.0,5.0,0.0,0.0,1.0,0.0,2.0,4.0,0.0,2.0,2.0,8.0,1
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,5101761,Mikel Brown Jr.,G,31.0,23.0,6.0,4.0,5.0,1.0,0.0,4.0,7.0,16.0,10.0,4.0,5.0,5.0,1
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,4702670,Grant Nelson,F,15.0,1.0,6.0,2.0,0.0,1.0,0.0,1.0,0.0,2.0,0.0,1.0,2.0,-6.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,4712896,Noah Clowney,F,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,-6.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,4870564,Joshua Jefferson,F,5.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,-1.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,5105626,Tyler Bilodeau,F,23.0,9.0,5.0,1.0,2.0,0.0,0.0,0.0,3.0,9.0,6.0,1.0,2.0,-4.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,3150844,Moritz Wagner,C,4.0,0.0,1.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,4277956,Jordan Poole,G,4.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,2.0,2.0,-5.0,0
+nba,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,5175643,Egor Demin,G,17.0,9.0,0.0,2.0,1.0,0.0,0.0,2.0,1.0,5.0,4.0,6.0,6.0,-4.0,0
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4395625,RJ Barrett,F,38.0,28.0,9.0,5.0,1.0,0.0,0.0,2.0,12.0,21.0,5.0,3.0,6.0,-9.0,1
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,5093267,Collin Murray-Boyles,F,27.0,12.0,9.0,2.0,1.0,4.0,2.0,3.0,5.0,8.0,2.0,1.0,1.0,-25.0,1
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,3134908,Jakob Poeltl,C,24.0,5.0,9.0,0.0,0.0,0.0,1.0,0.0,2.0,8.0,0.0,1.0,2.0,-3.0,1
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4395724,Immanuel Quickley,G,35.0,17.0,5.0,6.0,0.0,4.0,0.0,5.0,7.0,22.0,9.0,3.0,4.0,7.0,1
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4684272,Ja'Kobe Walter,G,37.0,5.0,1.0,3.0,1.0,1.0,0.0,1.0,1.0,10.0,8.0,2.0,4.0,-10.0,1
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,5149115,Allen Graves,F,29.0,9.0,7.0,0.0,1.0,2.0,0.0,2.0,4.0,10.0,4.0,0.0,0.0,0.0,0
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4432586,Nate Bittle,C,7.0,4.0,2.0,0.0,0.0,1.0,2.0,0.0,2.0,3.0,1.0,0.0,0.0,9.0,0
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4397784,Malachi Smith,G,11.0,4.0,0.0,1.0,0.0,1.0,0.0,0.0,2.0,4.0,1.0,0.0,0.0,3.0,0
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4432241,Jamal Shead,G,17.0,0.0,2.0,4.0,0.0,1.0,0.0,3.0,0.0,3.0,1.0,0.0,0.0,-10.0,0
+nba,401910191,2026-12-27T00:00Z,Toronto Raptors,Orlando Magic,4702656,Alijah Martin,G,15.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,-12.0,0
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4702382,Tristan da Silva,F,35.0,17.0,3.0,0.0,3.0,1.0,0.0,4.0,6.0,13.0,8.0,2.0,2.0,-2.0,1
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,6478,Nikola Vucevic,C,28.0,7.0,12.0,4.0,1.0,0.0,1.0,1.0,3.0,8.0,3.0,0.0,0.0,0.0,1
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4277847,Wendell Carter Jr.,C,36.0,7.0,12.0,4.0,1.0,0.0,2.0,2.0,3.0,7.0,3.0,0.0,0.0,17.0,1
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4066320,Desmond Bane,G,38.0,29.0,2.0,6.0,3.0,0.0,1.0,2.0,9.0,16.0,9.0,8.0,8.0,21.0,1
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4432165,Jalen Suggs,G,33.0,8.0,7.0,3.0,1.0,4.0,0.0,5.0,2.0,15.0,7.0,3.0,3.0,8.0,1
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4278572,Jamal Cain,F,11.0,5.0,5.0,1.0,1.0,0.0,2.0,0.0,2.0,3.0,2.0,0.0,0.0,8.0,0
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,3133635,Jevon Carter,G,17.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0,3.0,0.0,0.0,-5.0,0
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4397140,Kevin Porter Jr.,G,5.0,3.0,2.0,0.0,1.0,1.0,0.0,3.0,1.0,1.0,1.0,0.0,0.0,2.0,0
+nba,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,4712849,Anthony Black,G,37.0,18.0,7.0,6.0,1.0,3.0,2.0,7.0,6.0,17.0,7.0,5.0,7.0,1.0,0
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,3157465,Duncan Robinson,F,31.0,16.0,2.0,2.0,4.0,1.0,0.0,1.0,4.0,11.0,8.0,4.0,4.0,9.0,1
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,3908845,John Collins,F,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,4395702,Isaiah Joe,G,32.0,28.0,0.0,3.0,7.0,1.0,0.0,1.0,10.0,17.0,13.0,1.0,1.0,6.0,1
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,4684742,Ausar Thompson,G,24.0,12.0,3.0,5.0,0.0,2.0,1.0,0.0,5.0,10.0,1.0,2.0,2.0,-3.0,1
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,5107199,Daniss Jenkins,G,37.0,9.0,4.0,13.0,0.0,1.0,0.0,1.0,3.0,11.0,3.0,3.0,3.0,20.0,1
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,4278562,Paul Reed,F,21.0,8.0,5.0,3.0,0.0,2.0,1.0,0.0,2.0,7.0,0.0,4.0,4.0,7.0,0
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,4397882,Tolu Smith,F,24.0,8.0,9.0,0.0,0.0,0.0,0.0,1.0,3.0,4.0,0.0,2.0,6.0,4.0,0
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,4683771,Ronald Holland II,F,23.0,16.0,8.0,1.0,1.0,1.0,2.0,1.0,7.0,8.0,1.0,1.0,4.0,6.0,0
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,2596112,Javonte Green,G,7.0,3.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,3.0,2.0,1.0,1.0,-4.0,0
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,4066372,Kevin Huerter,G,29.0,7.0,1.0,3.0,1.0,1.0,0.0,1.0,3.0,10.0,7.0,0.0,0.0,10.0,0
+nba,401910192,2026-12-27T01:00Z,Detroit Pistons,Chicago Bulls,5258459,Ebuka Okorie,G,13.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,5.0,0.0,0.0,0.0,-10.0,0
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,4432822,Isaac Okoro,F,27.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,-4.0,1
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,4711294,Matas Buzelis,F,27.0,15.0,8.0,6.0,1.0,1.0,1.0,5.0,5.0,7.0,3.0,4.0,5.0,-3.0,1
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,4278067,Nic Claxton,C,35.0,18.0,15.0,1.0,0.0,0.0,0.0,1.0,7.0,7.0,0.0,4.0,10.0,-5.0,1
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,2595516,Norman Powell,G,31.0,21.0,1.0,0.0,1.0,1.0,1.0,1.0,9.0,17.0,4.0,2.0,3.0,-2.0,1
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,4871145,Josh Giddey,G,32.0,11.0,7.0,9.0,0.0,0.0,0.0,4.0,5.0,12.0,3.0,1.0,4.0,-3.0,1
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,4066650,Zach Collins,F,12.0,0.0,5.0,3.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,0.0,0.0,-2.0,0
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,5095151,Caleb Wilson,F,22.0,8.0,4.0,2.0,0.0,0.0,2.0,0.0,3.0,8.0,4.0,2.0,6.0,-11.0,0
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,5242496,Noa Essengue,F,12.0,7.0,2.0,0.0,0.0,0.0,0.0,1.0,3.0,5.0,2.0,1.0,1.0,-2.0,0
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,2990984,Buddy Hield,G,17.0,8.0,1.0,1.0,2.0,0.0,0.0,1.0,3.0,10.0,7.0,0.0,0.0,-5.0,0
+nba,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,4395626,Tre Jones,G,24.0,15.0,5.0,4.0,0.0,0.0,0.0,0.0,5.0,10.0,1.0,5.0,5.0,-8.0,0
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,4066383,Miles Bridges,F,38.0,16.0,5.0,4.0,2.0,1.0,0.0,0.0,7.0,13.0,4.0,0.0,0.0,2.0,1
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,4888725,Ryan Dunn,F,23.0,7.0,5.0,2.0,1.0,1.0,1.0,1.0,3.0,5.0,2.0,0.0,0.0,-15.0,1
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,5203685,Khaman Maluach,C,18.0,10.0,6.0,0.0,0.0,0.0,1.0,0.0,3.0,7.0,0.0,4.0,4.0,-9.0,1
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,3136193,Devin Booker,G,38.0,31.0,5.0,4.0,4.0,1.0,1.0,2.0,11.0,19.0,10.0,5.0,8.0,2.0,1
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,3907497,Dejounte Murray,G,22.0,9.0,0.0,1.0,1.0,2.0,0.0,2.0,4.0,11.0,4.0,0.0,0.0,-2.0,1
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,4601023,Oso Ighodaro,F,29.0,4.0,1.0,2.0,0.0,3.0,0.0,3.0,2.0,4.0,0.0,0.0,2.0,3.0,0
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,5105977,Rasheer Fleming,F,4.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,0
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,3913174,Luke Kennard,G,15.0,2.0,2.0,0.0,0.0,0.0,0.0,1.0,1.0,5.0,4.0,0.0,0.0,-13.0,0
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,4278402,Jordan Goodwin,G,26.0,16.0,3.0,2.0,3.0,1.0,0.0,0.0,6.0,10.0,7.0,1.0,2.0,-6.0,0
+nba,401910193,2026-12-27T01:00Z,Phoenix Suns,Dallas Mavericks,4278585,Collin Gillespie,G,27.0,14.0,3.0,5.0,4.0,1.0,1.0,1.0,5.0,12.0,10.0,0.0,0.0,-5.0,0
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,3138160,Caleb Martin,F,34.0,13.0,4.0,3.0,2.0,0.0,1.0,1.0,4.0,7.0,4.0,3.0,3.0,7.0,1
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4278049,Daniel Gafford,F,34.0,11.0,7.0,0.0,0.0,1.0,2.0,3.0,4.0,7.0,1.0,3.0,4.0,11.0,1
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4873153,Morez Johnson Jr.,F,30.0,8.0,10.0,2.0,0.0,0.0,0.0,1.0,4.0,7.0,0.0,0.0,0.0,-1.0,1
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,5041939,Cooper Flagg,F,40.0,41.0,7.0,15.0,0.0,1.0,1.0,6.0,13.0,23.0,4.0,15.0,16.0,8.0,1
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,5211175,Zaccharie Risacher,F,20.0,3.0,2.0,1.0,1.0,0.0,0.0,0.0,1.0,5.0,2.0,0.0,0.0,-8.0,1
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4278594,Naji Marshall,F,15.0,10.0,1.0,1.0,1.0,1.0,0.0,0.0,3.0,6.0,3.0,3.0,5.0,4.0,0
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4593125,Santi Aldama,F,26.0,18.0,3.0,2.0,3.0,0.0,0.0,3.0,6.0,8.0,4.0,3.0,3.0,5.0,0
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,5279129,Sergio de Larrea,F,9.0,2.0,2.0,2.0,0.0,0.0,0.0,1.0,1.0,2.0,1.0,0.0,0.0,-1.0,0
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4701208,Moussa Cisse,C,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4432582,Max Christie,G,22.0,11.0,3.0,0.0,3.0,0.0,0.0,1.0,4.0,5.0,4.0,0.0,0.0,10.0,0
+nba,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,4896372,Walter Clayton Jr.,G,8.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,5.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4594326,Kris Murray,F,24.0,4.0,3.0,3.0,0.0,1.0,0.0,2.0,2.0,5.0,3.0,0.0,0.0,25.0,1
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4903027,Cedric Coward,F,28.0,15.0,6.0,6.0,2.0,0.0,0.0,2.0,5.0,14.0,8.0,3.0,3.0,14.0,1
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,5112087,Jaylen Wells,F,25.0,4.0,5.0,2.0,0.0,0.0,0.0,0.0,2.0,5.0,2.0,0.0,0.0,6.0,1
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4600663,Zach Edey,C,17.0,9.0,4.0,0.0,0.0,0.0,3.0,1.0,3.0,5.0,0.0,3.0,5.0,15.0,1
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4433083,Cam Spencer,G,31.0,20.0,4.0,11.0,3.0,3.0,0.0,0.0,7.0,14.0,7.0,3.0,3.0,16.0,1
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,2991070,Jerami Grant,F,19.0,7.0,4.0,2.0,0.0,2.0,2.0,1.0,1.0,1.0,0.0,5.0,7.0,12.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4595400,Olivier-Maxence Prosper,F,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,2.0,0.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4684806,Taylor Hendricks,F,19.0,23.0,4.0,1.0,0.0,0.0,0.0,0.0,10.0,15.0,2.0,3.0,4.0,11.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,5041935,Cameron Boozer,F,20.0,11.0,6.0,1.0,1.0,0.0,0.0,2.0,3.0,9.0,4.0,4.0,5.0,2.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4432810,Isaiah Stewart,C,12.0,4.0,1.0,0.0,0.0,1.0,0.0,1.0,2.0,3.0,1.0,0.0,0.0,-4.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4431785,Scotty Pippen Jr.,G,23.0,18.0,3.0,1.0,2.0,2.0,0.0,0.0,8.0,14.0,4.0,0.0,0.0,8.0,0
+nba,401910194,2026-12-27T03:30Z,Memphis Grizzlies,LA Clippers,4781746,Javon Small,G,19.0,5.0,2.0,4.0,1.0,1.0,0.0,0.0,2.0,4.0,3.0,0.0,0.0,5.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,3064290,Aaron Gordon,F,22.0,10.0,6.0,3.0,0.0,0.0,0.0,2.0,4.0,10.0,1.0,2.0,2.0,-5.0,1
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,3913176,Brandon Ingram,F,29.0,19.0,1.0,0.0,2.0,0.0,0.0,3.0,5.0,12.0,3.0,7.0,8.0,-17.0,1
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,5075626,Baba Miller,F,30.0,10.0,10.0,0.0,1.0,0.0,1.0,3.0,4.0,8.0,2.0,1.0,2.0,-13.0,1
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,5108024,Yanic Konan Niederhauser,C,14.0,7.0,5.0,2.0,0.0,0.0,0.0,1.0,2.0,3.0,0.0,3.0,6.0,-18.0,1
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,5254165,Keaton Wagler,G,17.0,7.0,4.0,1.0,0.0,0.0,1.0,1.0,1.0,4.0,2.0,5.0,6.0,-8.0,1
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,4431690,Zeke Nnaji,F,7.0,2.0,3.0,0.0,0.0,0.0,1.0,0.0,1.0,3.0,1.0,0.0,0.0,-1.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,5105832,Nick Martinelli,F,7.0,6.0,2.0,0.0,0.0,0.0,1.0,0.0,3.0,5.0,1.0,0.0,1.0,-1.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,3448,Brook Lopez,C,22.0,14.0,2.0,0.0,1.0,2.0,2.0,0.0,3.0,10.0,6.0,7.0,8.0,-2.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,4065778,Max Strus,G,20.0,5.0,3.0,2.0,0.0,1.0,0.0,3.0,1.0,5.0,4.0,3.0,3.0,-16.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,4398390,Jalen Pickett,G,25.0,7.0,3.0,7.0,2.0,2.0,1.0,1.0,2.0,5.0,4.0,1.0,2.0,-6.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,4702352,Kobe Sanders,G,18.0,4.0,2.0,2.0,1.0,0.0,0.0,2.0,1.0,4.0,2.0,1.0,2.0,-13.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,4845363,Cam Christie,G,9.0,2.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,4.0,2.0,0.0,0.0,3.0,0
+nba,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,5106258,Gradey Dick,G,20.0,7.0,6.0,2.0,0.0,0.0,1.0,1.0,3.0,7.0,2.0,1.0,1.0,-13.0,0
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,5174983,Aday Mara,C,29.0,13.0,6.0,2.0,1.0,0.0,3.0,2.0,6.0,13.0,3.0,0.0,2.0,14.0,1
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,4432185,Micah Peavy,G,31.0,8.0,7.0,2.0,0.0,0.0,0.0,2.0,4.0,8.0,1.0,0.0,0.0,10.0,1
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,4683778,Jared McCain,G,31.0,29.0,5.0,5.0,5.0,0.0,0.0,2.0,10.0,16.0,9.0,4.0,7.0,15.0,1
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,4702384,Nique Clifford,G,18.0,2.0,4.0,0.0,0.0,1.0,0.0,0.0,1.0,6.0,1.0,0.0,0.0,-2.0,1
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,5241364,Bennett Stirtz,G,36.0,19.0,5.0,8.0,3.0,0.0,0.0,1.0,6.0,13.0,8.0,4.0,4.0,15.0,1
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,4684208,Brooks Barnhizer,F,23.0,10.0,1.0,1.0,1.0,1.0,0.0,1.0,2.0,7.0,2.0,5.0,6.0,8.0,0
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,3133626,Kenrich Williams,G,24.0,10.0,3.0,2.0,1.0,2.0,0.0,0.0,4.0,8.0,4.0,1.0,1.0,18.0,0
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,5105800,Josh Dix,G,26.0,8.0,6.0,1.0,2.0,1.0,0.0,0.0,3.0,6.0,3.0,0.0,0.0,6.0,0
+nba,401910195,2026-12-27T20:30Z,Oklahoma City Thunder,Houston Rockets,5159925,Nikola Topic,G,22.0,20.0,3.0,1.0,5.0,1.0,0.0,4.0,7.0,11.0,5.0,1.0,2.0,1.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,3202,Kevin Durant,F,36.0,18.0,4.0,3.0,0.0,0.0,1.0,2.0,6.0,14.0,2.0,6.0,6.0,-15.0,1
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4432639,Jabari Smith Jr.,F,29.0,13.0,3.0,1.0,2.0,0.0,1.0,1.0,3.0,7.0,5.0,5.0,5.0,-23.0,1
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4871144,Alperen Sengun,C,40.0,36.0,18.0,4.0,1.0,2.0,2.0,5.0,13.0,27.0,5.0,9.0,10.0,-12.0,1
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,2991230,Fred VanVleet,G,31.0,8.0,0.0,5.0,2.0,1.0,0.0,1.0,3.0,9.0,5.0,0.0,0.0,-12.0,1
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4684740,Amen Thompson,G,32.0,11.0,10.0,2.0,0.0,1.0,0.0,0.0,3.0,6.0,1.0,5.0,6.0,-12.0,1
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,3136777,Jae'Sean Tate,F,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4433192,Tari Eason,F,25.0,11.0,7.0,1.0,0.0,3.0,0.0,2.0,4.0,5.0,0.0,3.0,3.0,-8.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4592857,Isaiah Crawford,F,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,2991235,Steven Adams,C,6.0,1.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,4.0,-8.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4432827,Oscar Tshiebwe,C,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,2990992,Marcus Smart,G,16.0,0.0,1.0,2.0,0.0,1.0,0.0,0.0,0.0,5.0,4.0,0.0,0.0,-9.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,3037789,Bogdan Bogdanovic,G,5.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,0
+nba,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,4711272,Reed Sheppard,G,16.0,4.0,1.0,0.0,0.0,2.0,0.0,1.0,1.0,8.0,4.0,2.0,4.0,6.0,0
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,6583,Anthony Davis,F,34.0,22.0,10.0,1.0,2.0,0.0,1.0,4.0,10.0,17.0,4.0,0.0,0.0,-27.0,1
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,5142718,AJ Dybantsa,F,32.0,12.0,4.0,3.0,0.0,1.0,0.0,4.0,5.0,12.0,2.0,2.0,2.0,-15.0,1
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,5160992,Alex Sarr,C,31.0,6.0,4.0,1.0,2.0,0.0,3.0,0.0,2.0,10.0,7.0,0.0,0.0,-10.0,1
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,4277905,Trae Young,G,34.0,24.0,5.0,13.0,5.0,1.0,0.0,3.0,9.0,21.0,11.0,1.0,1.0,-12.0,1
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,4845374,Bub Carrington,G,26.0,14.0,4.0,2.0,4.0,1.0,0.0,2.0,4.0,6.0,5.0,2.0,3.0,-10.0,1
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,5106708,John Ukomadu,F,14.0,8.0,9.0,1.0,2.0,3.0,0.0,2.0,3.0,6.0,3.0,0.0,0.0,2.0,0
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,4432819,Tre Mann,G,9.0,3.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,3.0,3.0,0.0,0.0,7.0,0
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,5104155,Bilal Coulibaly,G,20.0,2.0,1.0,2.0,0.0,2.0,0.0,0.0,1.0,3.0,2.0,0.0,0.0,-7.0,0
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,5144126,Will Riley,G,22.0,6.0,2.0,3.0,1.0,0.0,0.0,1.0,2.0,4.0,2.0,1.0,1.0,-10.0,0
+nba,401910196,2026-12-27T23:00Z,Washington Wizards,Cleveland Cavaliers,5238230,Tre Johnson,G,18.0,7.0,2.0,1.0,1.0,0.0,0.0,1.0,2.0,8.0,4.0,2.0,2.0,-13.0,0
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,4066328,Jarrett Allen,C,31.0,16.0,10.0,2.0,0.0,2.0,0.0,0.0,6.0,9.0,0.0,4.0,6.0,28.0,1
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,4432158,Evan Mobley,C,33.0,17.0,6.0,4.0,0.0,1.0,2.0,0.0,7.0,14.0,3.0,3.0,6.0,11.0,1
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,3992,James Harden,G,36.0,29.0,5.0,7.0,2.0,2.0,0.0,4.0,9.0,15.0,8.0,9.0,9.0,24.0,1
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,3908809,Donovan Mitchell,G,37.0,34.0,4.0,5.0,5.0,1.0,0.0,2.0,14.0,24.0,12.0,1.0,1.0,10.0,1
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,4066757,Sam Merrill,G,29.0,10.0,8.0,2.0,2.0,1.0,0.0,3.0,4.0,8.0,4.0,0.0,0.0,16.0,1
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,3934723,Thomas Bryant,C,12.0,0.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,-5.0,0
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,4997530,Khalifa Diop,C,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,4576087,Peyton Watson,G,23.0,3.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,3.0,2.0,0.0,0.0,4.0,0
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,4701233,Craig Porter Jr.,G,20.0,5.0,3.0,1.0,1.0,3.0,0.0,1.0,2.0,4.0,1.0,0.0,0.0,6.0,0
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,5023693,Tyrese Proctor,G,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0
+nba,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,5041951,Meleek Thomas,G,17.0,9.0,1.0,5.0,1.0,0.0,0.0,2.0,4.0,9.0,3.0,0.0,0.0,-5.0,0
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,4066218,Grant Williams,F,31.0,19.0,6.0,0.0,4.0,1.0,0.0,1.0,7.0,12.0,7.0,1.0,1.0,6.0,1
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,4433287,Brandon Miller,F,36.0,33.0,5.0,4.0,4.0,0.0,0.0,0.0,10.0,20.0,10.0,9.0,9.0,6.0,1
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,4576060,Ryan Kalkbrenner,C,28.0,6.0,4.0,1.0,0.0,0.0,1.0,0.0,2.0,4.0,0.0,2.0,2.0,-15.0,1
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,3032979,Dennis Schroder,G,34.0,17.0,2.0,7.0,1.0,0.0,0.0,0.0,6.0,10.0,3.0,4.0,4.0,-2.0,1
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,3135045,Grayson Allen,G,34.0,24.0,6.0,2.0,4.0,0.0,0.0,2.0,7.0,14.0,9.0,6.0,8.0,-8.0,1
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,2583632,Royce O'Neale,F,6.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,-13.0,0
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,5211176,Tidjane Salaun,F,16.0,11.0,5.0,0.0,3.0,1.0,1.0,0.0,3.0,4.0,4.0,2.0,4.0,0.0,0
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,5281370,Hannes Steinbach,F,19.0,4.0,7.0,2.0,0.0,0.0,0.0,0.0,1.0,4.0,0.0,2.0,2.0,25.0,0
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,4602025,Sion James,G,15.0,8.0,2.0,1.0,2.0,1.0,0.0,0.0,3.0,6.0,4.0,0.0,0.0,10.0,0
+nba,401910197,2026-12-27T23:00Z,Charlotte Hornets,Miami Heat,5060701,Christian Anderson,G,20.0,7.0,1.0,6.0,1.0,0.0,0.0,1.0,2.0,5.0,3.0,2.0,2.0,21.0,0
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,3032977,Giannis Antetokounmpo,F,35.0,27.0,10.0,5.0,3.0,0.0,1.0,2.0,10.0,17.0,5.0,4.0,10.0,-11.0,1
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,4066261,Bam Adebayo,C,36.0,26.0,10.0,6.0,1.0,0.0,1.0,0.0,9.0,14.0,4.0,7.0,8.0,0.0,1
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,6475,Klay Thompson,G,22.0,16.0,1.0,0.0,3.0,0.0,0.0,0.0,5.0,11.0,6.0,3.0,3.0,-13.0,1
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,4278053,Davion Mitchell,G,37.0,11.0,2.0,6.0,1.0,0.0,0.0,1.0,5.0,9.0,4.0,0.0,0.0,-5.0,1
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,4601025,Pelle Larsson,G,25.0,13.0,4.0,2.0,1.0,0.0,0.0,0.0,4.0,10.0,5.0,4.0,4.0,-3.0,1
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,3059319,Andrew Wiggins,F,24.0,8.0,2.0,0.0,2.0,0.0,0.0,1.0,3.0,7.0,2.0,0.0,0.0,-8.0,0
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,3064482,Bobby Portis,F,12.0,11.0,4.0,1.0,3.0,0.0,0.0,1.0,3.0,5.0,5.0,2.0,2.0,1.0,0
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,4997528,Nikola Jovic,F,12.0,2.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,2.0,2.0,-2.0,0
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,4066993,Dru Smith,G,10.0,0.0,2.0,6.0,0.0,1.0,0.0,0.0,0.0,3.0,2.0,0.0,0.0,-3.0,0
+nba,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,5107157,Ryan Conwell,G,26.0,9.0,1.0,2.0,2.0,1.0,0.0,0.0,3.0,7.0,6.0,1.0,1.0,14.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,3064514,Julius Randle,F,30.0,23.0,7.0,2.0,3.0,0.0,0.0,3.0,9.0,21.0,3.0,2.0,4.0,-15.0,1
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4397688,Trey Murphy III,F,26.0,9.0,3.0,0.0,0.0,1.0,0.0,1.0,4.0,11.0,4.0,1.0,2.0,-14.0,1
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,5107173,Danny Wolf,F,24.0,8.0,7.0,4.0,2.0,1.0,0.0,0.0,3.0,9.0,5.0,0.0,1.0,-8.0,1
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4432194,Day'Ron Sharpe,C,28.0,11.0,8.0,6.0,1.0,0.0,0.0,1.0,5.0,6.0,2.0,0.0,0.0,-12.0,1
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,5101761,Mikel Brown Jr.,G,28.0,10.0,2.0,5.0,1.0,1.0,1.0,4.0,3.0,8.0,5.0,3.0,4.0,-15.0,1
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4687718,Josh Minott,F,5.0,7.0,0.0,0.0,2.0,0.0,0.0,0.0,2.0,2.0,2.0,1.0,2.0,10.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4702670,Grant Nelson,F,12.0,2.0,1.0,3.0,0.0,0.0,1.0,1.0,0.0,2.0,0.0,2.0,2.0,10.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4712896,Noah Clowney,F,22.0,10.0,6.0,0.0,2.0,0.0,1.0,0.0,4.0,11.0,8.0,0.0,0.0,-2.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4870564,Joshua Jefferson,F,5.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,10.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,5105626,Tyler Bilodeau,F,16.0,8.0,2.0,0.0,2.0,0.0,0.0,0.0,2.0,5.0,5.0,2.0,4.0,8.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,3150844,Moritz Wagner,C,8.0,3.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,2.0,2.0,0.0,0.0,-7.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4277956,Jordan Poole,G,5.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,4702177,Keon Ellis,G,14.0,6.0,3.0,1.0,1.0,1.0,1.0,0.0,2.0,3.0,2.0,1.0,2.0,-5.0,0
+nba,401910198,2026-12-27T23:00Z,Brooklyn Nets,New York Knicks,5175643,Egor Demin,G,19.0,9.0,2.0,4.0,3.0,0.0,0.0,1.0,3.0,10.0,9.0,0.0,0.0,-15.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,3934719,OG Anunoby,F,26.0,14.0,2.0,1.0,2.0,1.0,3.0,2.0,6.0,9.0,5.0,0.0,1.0,1.0,1
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,3136195,Karl-Anthony Towns,C,35.0,24.0,13.0,4.0,2.0,0.0,0.0,4.0,7.0,10.0,3.0,8.0,8.0,2.0,1
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,3062679,Josh Hart,G,35.0,3.0,11.0,6.0,1.0,0.0,0.0,0.0,1.0,3.0,2.0,0.0,0.0,13.0,1
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,3147657,Mikal Bridges,G,36.0,27.0,0.0,2.0,3.0,2.0,1.0,1.0,11.0,24.0,13.0,2.0,2.0,0.0,1
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,3934672,Jalen Brunson,G,36.0,27.0,3.0,7.0,1.0,2.0,0.0,2.0,9.0,20.0,5.0,8.0,9.0,20.0,1
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,4897943,Dalton Knecht,F,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,5211983,Pacome Dadiet,F,6.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,1.0,0.0,0.0,-7.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,4432808,James Wiseman,C,13.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,9.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,2528426,Jordan Clarkson,G,14.0,3.0,2.0,2.0,1.0,0.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,8.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,3914044,Landry Shamet,G,23.0,6.0,3.0,2.0,2.0,1.0,0.0,0.0,2.0,7.0,6.0,0.0,0.0,15.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,4277869,Jose Alvarado,G,16.0,7.0,2.0,4.0,1.0,1.0,0.0,0.0,3.0,5.0,3.0,0.0,0.0,-6.0,0
+nba,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,4433225,Tyler Kolek,G,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-7.0,0
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,4397233,Pete Nance,F,16.0,3.0,1.0,0.0,1.0,0.0,0.0,2.0,1.0,2.0,2.0,0.0,0.0,-27.0,1
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,5105623,Kel'el Ware,C,31.0,16.0,11.0,2.0,0.0,0.0,0.0,3.0,6.0,16.0,5.0,4.0,7.0,-24.0,1
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,4395725,Tyler Herro,G,30.0,13.0,7.0,4.0,3.0,0.0,0.0,3.0,5.0,17.0,7.0,0.0,0.0,-15.0,1
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,4397475,AJ Green,G,29.0,6.0,1.0,0.0,2.0,2.0,1.0,1.0,2.0,7.0,7.0,0.0,0.0,-24.0,1
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,4591725,Ryan Rollins,G,25.0,6.0,3.0,5.0,0.0,0.0,0.0,0.0,1.0,7.0,3.0,4.0,5.0,-27.0,1
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,5164559,Nate Ament,F,18.0,9.0,3.0,0.0,1.0,0.0,0.0,0.0,2.0,5.0,3.0,4.0,4.0,-4.0,0
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,5214989,Bogoljub Markovic,F,17.0,2.0,4.0,2.0,0.0,0.0,0.0,0.0,1.0,3.0,1.0,0.0,0.0,13.0,0
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,4277922,Jericho Sims,C,16.0,5.0,1.0,1.0,0.0,0.0,0.0,2.0,2.0,2.0,0.0,1.0,2.0,1.0,0
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,4397114,Cormac Ryan,G,5.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,5.0,0
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,5082206,Brayden Burries,G,24.0,16.0,2.0,1.0,2.0,1.0,0.0,2.0,5.0,9.0,2.0,4.0,5.0,-8.0,0
+nba,401910199,2026-12-27T23:00Z,Milwaukee Bucks,Orlando Magic,5214640,Kasparas Jakucionis,G,26.0,16.0,4.0,6.0,1.0,5.0,0.0,2.0,6.0,11.0,5.0,3.0,3.0,5.0,0
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4702382,Tristan da Silva,F,28.0,16.0,3.0,2.0,2.0,1.0,0.0,2.0,7.0,13.0,7.0,0.0,0.0,11.0,1
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,6478,Nikola Vucevic,C,26.0,2.0,7.0,4.0,0.0,2.0,1.0,2.0,1.0,6.0,3.0,0.0,0.0,12.0,1
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4277847,Wendell Carter Jr.,C,28.0,13.0,8.0,6.0,2.0,0.0,2.0,0.0,5.0,11.0,4.0,1.0,1.0,29.0,1
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4066320,Desmond Bane,G,29.0,19.0,3.0,3.0,3.0,1.0,0.0,1.0,6.0,11.0,8.0,4.0,4.0,34.0,1
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4432165,Jalen Suggs,G,31.0,9.0,2.0,3.0,1.0,3.0,1.0,3.0,4.0,9.0,6.0,0.0,0.0,18.0,1
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4278572,Jamal Cain,F,16.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,2.0,4.0,1.0,0
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4397204,Colin Castleton,C,5.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,-8.0,0
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,3133635,Jevon Carter,G,11.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,-2.0,0
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4397140,Kevin Porter Jr.,G,24.0,27.0,8.0,4.0,4.0,1.0,0.0,1.0,10.0,15.0,5.0,3.0,3.0,14.0,0
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4593034,Alex Morales,G,5.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,-8.0,0
+nba,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,4712849,Anthony Black,G,36.0,20.0,7.0,5.0,1.0,1.0,2.0,4.0,5.0,11.0,6.0,9.0,9.0,4.0,0
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4066336,Lauri Markkanen,F,38.0,25.0,4.0,3.0,6.0,1.0,2.0,1.0,7.0,13.0,11.0,5.0,5.0,7.0,1
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4277961,Jaren Jackson Jr.,F,21.0,7.0,7.0,5.0,1.0,1.0,1.0,0.0,3.0,10.0,3.0,0.0,0.0,-15.0,1
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,3133602,Svi Mykhailiuk,G,28.0,10.0,3.0,1.0,2.0,0.0,1.0,0.0,4.0,4.0,2.0,0.0,0.0,-2.0,1
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4433627,Keyonte George,G,38.0,21.0,1.0,14.0,1.0,1.0,0.0,5.0,9.0,23.0,10.0,2.0,2.0,4.0,1
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4873138,Ace Bailey,G,32.0,19.0,6.0,0.0,3.0,1.0,0.0,0.0,8.0,12.0,4.0,0.0,0.0,24.0,1
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4684793,Kyle Filipowski,F,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,5105839,Brice Sensabaugh,F,10.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,-7.0,0
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4397077,Jaxson Hayes,C,27.0,10.0,4.0,2.0,0.0,1.0,3.0,1.0,5.0,5.0,0.0,0.0,0.0,20.0,0
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4065663,Josh Okogie,G,10.0,5.0,4.0,1.0,1.0,0.0,0.0,0.0,2.0,5.0,2.0,0.0,0.0,-4.0,0
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4432174,Cam Thomas,G,24.0,18.0,2.0,4.0,0.0,0.0,0.0,3.0,6.0,14.0,5.0,6.0,6.0,0.0,0
+nba,401910200,2026-12-27T23:00Z,Utah Jazz,Sacramento Kings,4683766,Isaiah Collier,G,10.0,7.0,2.0,4.0,0.0,1.0,0.0,0.0,2.0,3.0,0.0,3.0,6.0,1.0,0
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,3155942,Domantas Sabonis,F,29.0,25.0,12.0,7.0,2.0,2.0,0.0,2.0,10.0,10.0,2.0,3.0,4.0,7.0,1
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,4065732,De'Andre Hunter,F,36.0,9.0,7.0,4.0,1.0,0.0,0.0,1.0,3.0,9.0,5.0,2.0,2.0,1.0,1
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,4431679,Precious Achiuwa,F,33.0,8.0,5.0,1.0,0.0,1.0,1.0,1.0,2.0,9.0,1.0,4.0,4.0,0.0,1
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,3064440,Zach LaVine,G,36.0,19.0,5.0,4.0,1.0,2.0,0.0,1.0,4.0,13.0,7.0,10.0,11.0,-9.0,1
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,5142620,Darius Acuff Jr.,G,36.0,37.0,0.0,5.0,4.0,1.0,0.0,4.0,13.0,24.0,7.0,7.0,8.0,-8.0,1
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,4433174,Dylan Cardwell,C,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,-6.0,0
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,4898371,Maxime Raynaud,C,18.0,6.0,5.0,3.0,0.0,0.0,0.0,0.0,3.0,5.0,0.0,0.0,0.0,-6.0,0
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,3137259,Gabe Vincent,G,12.0,3.0,2.0,2.0,1.0,1.0,0.0,0.0,1.0,4.0,2.0,0.0,0.0,5.0,0
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,4066262,Malik Monk,G,13.0,7.0,2.0,1.0,1.0,0.0,0.0,1.0,3.0,7.0,2.0,0.0,0.0,-2.0,0
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,4279318,Daeqwon Plowden,G,14.0,3.0,5.0,1.0,1.0,1.0,1.0,0.0,1.0,2.0,2.0,0.0,0.0,2.0,0
+nba,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,5106058,Emanuel Sharp,G,13.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,-9.0,0
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4431736,Toumani Camara,F,37.0,24.0,11.0,3.0,6.0,0.0,0.0,2.0,8.0,20.0,14.0,2.0,2.0,-8.0,1
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4683021,Deni Avdija,F,35.0,13.0,9.0,5.0,0.0,0.0,1.0,7.0,4.0,12.0,4.0,5.0,11.0,3.0,1
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,5105565,Donovan Clingan,C,18.0,10.0,10.0,0.0,1.0,1.0,3.0,3.0,4.0,7.0,2.0,1.0,2.0,-16.0,1
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4279888,Ja Morant,G,39.0,12.0,3.0,6.0,0.0,2.0,1.0,2.0,4.0,8.0,1.0,4.0,4.0,-6.0,1
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4703889,Jayson Kent,G,8.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,-8.0,1
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4066399,Micah Potter,C,10.0,2.0,4.0,1.0,0.0,1.0,0.0,0.0,1.0,3.0,2.0,0.0,0.0,7.0,0
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,5217746,Yang Hansen,C,7.0,2.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,-3.0,0
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,3995,Jrue Holiday,G,29.0,15.0,2.0,4.0,3.0,1.0,1.0,4.0,5.0,9.0,7.0,2.0,2.0,-3.0,0
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4277843,Gary Trent Jr.,G,16.0,3.0,1.0,1.0,1.0,1.0,0.0,2.0,1.0,6.0,6.0,0.0,0.0,-10.0,0
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,4683678,Scoot Henderson,G,18.0,14.0,1.0,1.0,2.0,1.0,1.0,1.0,3.0,7.0,3.0,6.0,8.0,3.0,0
+nba,401910201,2026-12-28T00:00Z,Portland Trail Blazers,Detroit Pistons,5081727,Sidy Cissoko,G,22.0,2.0,2.0,2.0,0.0,0.0,1.0,1.0,1.0,3.0,2.0,0.0,0.0,6.0,0
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,3157465,Duncan Robinson,F,31.0,12.0,4.0,2.0,4.0,1.0,0.0,1.0,4.0,13.0,10.0,0.0,0.0,8.0,1
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,4278562,Paul Reed,F,26.0,15.0,11.0,1.0,1.0,2.0,3.0,2.0,7.0,11.0,2.0,0.0,0.0,-2.0,1
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,4395702,Isaiah Joe,G,32.0,13.0,5.0,3.0,1.0,4.0,0.0,2.0,3.0,11.0,7.0,6.0,6.0,-9.0,1
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,4684742,Ausar Thompson,G,37.0,10.0,15.0,9.0,0.0,1.0,2.0,3.0,3.0,13.0,0.0,4.0,6.0,9.0,1
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,5107199,Daniss Jenkins,G,29.0,9.0,0.0,5.0,1.0,1.0,0.0,2.0,4.0,11.0,3.0,0.0,0.0,8.0,1
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,4683771,Ronald Holland II,F,17.0,15.0,2.0,0.0,0.0,2.0,0.0,1.0,5.0,8.0,1.0,5.0,8.0,-4.0,0
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,5107818,Isaac Jones,C,9.0,4.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,2.0,2.0,5.0,0
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,2596112,Javonte Green,G,5.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,3.0,0
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,4066372,Kevin Huerter,G,32.0,19.0,6.0,4.0,4.0,1.0,2.0,1.0,7.0,11.0,6.0,1.0,2.0,6.0,0
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,4700852,Chaz Lanier,G,5.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,12.0,0
+nba,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,5258459,Ebuka Okorie,G,18.0,5.0,2.0,4.0,1.0,3.0,0.0,1.0,2.0,9.0,5.0,0.0,0.0,-1.0,0
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4431680,Onyeka Okongwu,F,25.0,12.0,9.0,3.0,2.0,0.0,0.0,0.0,5.0,10.0,3.0,0.0,0.0,-30.0,1
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4278039,Nickeil Alexander-Walker,G,26.0,7.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,14.0,9.0,4.0,5.0,-30.0,1
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4397020,Luguentz Dort,G,23.0,2.0,3.0,1.0,0.0,0.0,1.0,1.0,1.0,8.0,5.0,0.0,0.0,-29.0,1
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4869342,Dyson Daniels,G,26.0,13.0,8.0,3.0,1.0,2.0,0.0,1.0,6.0,14.0,4.0,0.0,0.0,-16.0,1
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,5149077,Kingston Flemings,G,30.0,13.0,1.0,5.0,0.0,3.0,0.0,1.0,5.0,14.0,2.0,3.0,4.0,-36.0,1
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,2578185,Dorian Finney-Smith,F,9.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,-8.0,0
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4431714,Jalen Wilson,F,26.0,16.0,6.0,1.0,2.0,0.0,0.0,2.0,2.0,7.0,5.0,10.0,10.0,-8.0,0
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4684443,Rafael Castro,F,4.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,2.0,-2.0,0
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,5106262,Zuby Ejiofor,F,29.0,10.0,10.0,1.0,1.0,0.0,0.0,2.0,3.0,8.0,4.0,3.0,4.0,-11.0,0
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,3146557,Jock Landale,C,19.0,11.0,6.0,2.0,1.0,0.0,0.0,0.0,5.0,7.0,2.0,0.0,0.0,-4.0,0
+nba,401910202,2026-12-28T00:00Z,Atlanta Hawks,San Antonio Spurs,4431941,RayJ Dennis,G,23.0,9.0,5.0,2.0,1.0,0.0,1.0,1.0,3.0,8.0,4.0,2.0,2.0,-6.0,0
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,4592479,Julian Champagnie,F,23.0,11.0,8.0,2.0,3.0,0.0,0.0,0.0,4.0,9.0,7.0,0.0,0.0,18.0,1
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,3064560,Luke Kornet,C,22.0,2.0,6.0,1.0,0.0,1.0,3.0,1.0,1.0,1.0,0.0,0.0,0.0,13.0,1
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,4395630,Devin Vassell,G,27.0,11.0,7.0,5.0,2.0,0.0,1.0,0.0,4.0,9.0,4.0,1.0,1.0,37.0,1
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,4845367,Stephon Castle,G,28.0,24.0,4.0,4.0,3.0,0.0,0.0,2.0,6.0,13.0,9.0,9.0,13.0,16.0,1
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,5037871,Dylan Harper,G,28.0,26.0,4.0,8.0,4.0,3.0,0.0,2.0,11.0,19.0,9.0,0.0,1.0,20.0,1
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,6440,Tobias Harris,F,28.0,11.0,7.0,3.0,2.0,1.0,1.0,2.0,3.0,9.0,6.0,3.0,4.0,18.0,0
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,6578,Harrison Barnes,F,18.0,6.0,2.0,2.0,2.0,0.0,0.0,0.0,2.0,4.0,4.0,0.0,0.0,26.0,0
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,4713010,David Jones Garcia,F,7.0,6.0,1.0,1.0,1.0,0.0,0.0,0.0,2.0,5.0,1.0,1.0,2.0,-1.0,0
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,5061568,Carter Bryant,F,25.0,21.0,2.0,2.0,4.0,1.0,0.0,1.0,8.0,12.0,8.0,1.0,2.0,15.0,0
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,5105809,Tarris Reed Jr.,C,17.0,7.0,9.0,2.0,0.0,0.0,1.0,0.0,3.0,5.0,0.0,1.0,1.0,15.0,0
+nba,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,5107968,Ja'Kobi Gillespie,G,18.0,7.0,5.0,4.0,1.0,2.0,0.0,0.0,3.0,6.0,4.0,0.0,0.0,3.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4278355,Obi Toppin,F,23.0,13.0,4.0,2.0,3.0,1.0,0.0,2.0,4.0,5.0,3.0,2.0,2.0,-15.0,1
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4017837,Ivica Zubac,C,25.0,13.0,11.0,2.0,0.0,0.0,0.0,3.0,6.0,10.0,0.0,1.0,2.0,-23.0,1
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,3133603,Kelly Oubre Jr.,G,29.0,14.0,2.0,0.0,3.0,0.0,1.0,1.0,5.0,13.0,8.0,1.0,2.0,-19.0,1
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4395712,Andrew Nembhard,G,26.0,2.0,2.0,7.0,0.0,0.0,0.0,5.0,0.0,7.0,2.0,2.0,4.0,-4.0,1
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4683935,Blake Wesley,G,19.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,7.0,3.0,0.0,0.0,-23.0,1
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,2580365,Larry Nance Jr.,F,6.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,1.0,0.0,0.0,-4.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4398207,Jalen Slawson,F,21.0,11.0,5.0,3.0,2.0,0.0,1.0,1.0,4.0,5.0,3.0,1.0,2.0,-3.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,5106060,Jarace Walker,F,23.0,13.0,4.0,4.0,2.0,0.0,0.0,3.0,5.0,7.0,4.0,1.0,1.0,-9.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4065731,Jay Huff,C,23.0,21.0,3.0,1.0,3.0,1.0,1.0,1.0,9.0,13.0,7.0,0.0,0.0,0.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,2530530,T.J. McConnell,G,10.0,2.0,3.0,5.0,0.0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,7.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,4431752,Kobe Brown,G,15.0,5.0,5.0,1.0,0.0,0.0,0.0,1.0,2.0,3.0,1.0,1.0,2.0,-5.0,0
+nba,401910203,2026-12-28T01:00Z,Indiana Pacers,Denver Nuggets,5105854,Braden Smith,G,21.0,4.0,2.0,3.0,0.0,1.0,0.0,2.0,1.0,2.0,0.0,2.0,3.0,-17.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,3138196,Cameron Johnson,F,28.0,6.0,3.0,2.0,1.0,1.0,0.0,3.0,1.0,6.0,5.0,3.0,3.0,19.0,1
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,3936099,Derrick Jones Jr.,F,29.0,7.0,4.0,0.0,1.0,2.0,0.0,0.0,3.0,8.0,2.0,0.0,0.0,33.0,1
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,3112335,Nikola Jokic,C,30.0,24.0,7.0,12.0,1.0,1.0,1.0,0.0,9.0,18.0,4.0,5.0,6.0,21.0,1
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,3936299,Jamal Murray,G,37.0,38.0,4.0,3.0,4.0,2.0,0.0,2.0,14.0,25.0,9.0,6.0,7.0,18.0,1
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4431767,Christian Braun,G,20.0,9.0,4.0,2.0,1.0,3.0,1.0,1.0,4.0,6.0,3.0,0.0,0.0,14.0,1
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4065813,Alpha Diallo,F,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-2.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4277848,Marvin Bagley III,F,15.0,6.0,5.0,0.0,0.0,1.0,1.0,0.0,3.0,7.0,1.0,0.0,0.0,4.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4433607,DaRon Holmes II,F,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-2.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4565698,Bryce Hopkins,F,14.0,4.0,7.0,0.0,0.0,0.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,8.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,5105592,Cam Whitmore,F,3.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,-2.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,2991139,Kris Dunn,G,26.0,4.0,8.0,4.0,0.0,1.0,0.0,0.0,2.0,6.0,2.0,0.0,0.0,4.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,3135046,Tyus Jones,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-2.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4432181,Julian Strawther,G,25.0,18.0,3.0,3.0,1.0,1.0,0.0,2.0,5.0,10.0,4.0,7.0,7.0,4.0,0
+nba,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,4433629,Ryan Nembhard,G,4.0,7.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,4.0,4.0,-2.0,0
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4431671,Jaden McDaniels,F,33.0,22.0,5.0,4.0,2.0,0.0,0.0,3.0,10.0,18.0,5.0,0.0,0.0,8.0,1
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4433247,Jonathan Kuminga,F,17.0,11.0,4.0,3.0,0.0,2.0,0.0,1.0,4.0,9.0,4.0,3.0,4.0,3.0,1
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,3032976,Rudy Gobert,C,36.0,17.0,14.0,0.0,0.0,1.0,0.0,1.0,6.0,8.0,0.0,5.0,9.0,1.0,1
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4397002,Ayo Dosunmu,G,34.0,8.0,2.0,6.0,1.0,2.0,2.0,2.0,3.0,13.0,6.0,1.0,2.0,-11.0,1
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4432816,LaMelo Ball,G,32.0,15.0,5.0,6.0,2.0,0.0,0.0,4.0,6.0,16.0,6.0,1.0,1.0,9.0,1
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,3136196,Trey Lyles,F,23.0,5.0,11.0,2.0,1.0,0.0,1.0,2.0,2.0,5.0,4.0,0.0,0.0,-6.0,0
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4433569,Johni Broome,F,12.0,4.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,3.0,0.0,0.0,0.0,-2.0,0
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4895758,Cody Williams,F,16.0,11.0,3.0,0.0,3.0,0.0,0.0,2.0,4.0,6.0,3.0,0.0,0.0,-4.0,0
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,5061585,Isaiah Evans,F,18.0,7.0,5.0,2.0,1.0,0.0,2.0,1.0,2.0,4.0,3.0,2.0,2.0,7.0,0
+nba,401910204,2026-12-28T01:30Z,Minnesota Timberwolves,Golden State Warriors,4592979,Zyon Pullin,G,18.0,4.0,2.0,4.0,0.0,2.0,0.0,3.0,2.0,5.0,1.0,0.0,1.0,-10.0,0
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,6589,Draymond Green,PF,25.0,8.0,3.0,2.0,1.0,2.0,2.0,0.0,3.0,3.0,1.0,1.0,2.0,7.0,1
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,4997536,Gui Santos,F,30.0,14.0,10.0,2.0,4.0,0.0,2.0,1.0,5.0,12.0,7.0,0.0,0.0,-1.0,1
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,5175737,Yaxel Lendeborg,F,34.0,28.0,11.0,4.0,4.0,1.0,1.0,3.0,9.0,16.0,7.0,6.0,6.0,7.0,1
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,3975,Stephen Curry,G,32.0,23.0,8.0,4.0,5.0,2.0,2.0,2.0,7.0,21.0,12.0,4.0,4.0,14.0,1
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,4709138,Brandin Podziemski,G,36.0,12.0,3.0,4.0,2.0,3.0,0.0,0.0,4.0,17.0,11.0,2.0,2.0,-7.0,1
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,2990969,Georges Niang,F,11.0,4.0,1.0,0.0,0.0,1.0,0.0,1.0,1.0,3.0,1.0,2.0,2.0,-7.0,0
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,3213,Al Horford,C,17.0,3.0,2.0,1.0,1.0,3.0,1.0,0.0,1.0,4.0,4.0,0.0,0.0,-2.0,0
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,4397886,Charles Bassey,C,6.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,-4.0,0
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,3134903,Gary Payton II,G,21.0,4.0,5.0,4.0,0.0,1.0,0.0,1.0,2.0,7.0,2.0,0.0,0.0,0.0,0
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,4397040,Brandon Williams,G,16.0,7.0,3.0,3.0,0.0,1.0,1.0,2.0,2.0,10.0,3.0,3.0,4.0,-10.0,0
+nba,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,4897262,Will Richard,G,12.0,0.0,2.0,3.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,0.0,0.0,8.0,0
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,4870562,Dominick Barlow,F,26.0,6.0,4.0,1.0,0.0,0.0,1.0,0.0,3.0,4.0,0.0,0.0,0.0,2.0,1
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,3059318,Joel Embiid,C,31.0,16.0,10.0,4.0,1.0,0.0,0.0,5.0,5.0,14.0,4.0,5.0,6.0,-10.0,1
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,3917376,Jaylen Brown,G,31.0,12.0,8.0,1.0,0.0,2.0,0.0,2.0,4.0,13.0,2.0,4.0,4.0,-8.0,1
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,4431678,Tyrese Maxey,G,39.0,39.0,5.0,8.0,7.0,3.0,1.0,2.0,15.0,24.0,14.0,2.0,2.0,8.0,1
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,5124612,VJ Edgecombe,G,37.0,16.0,5.0,4.0,4.0,1.0,1.0,3.0,6.0,11.0,7.0,0.0,0.0,2.0,1
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,3912848,Dean Wade,F,21.0,5.0,3.0,0.0,1.0,3.0,0.0,0.0,1.0,2.0,2.0,2.0,2.0,4.0,0
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,5105637,Adem Bona,C,14.0,2.0,5.0,0.0,0.0,0.0,3.0,2.0,1.0,1.0,0.0,0.0,0.0,11.0,0
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,2581018,Kentavious Caldwell-Pope,G,21.0,6.0,1.0,1.0,1.0,0.0,0.0,0.0,2.0,4.0,1.0,1.0,1.0,2.0,0
+nba,401910205,2026-12-28T02:00Z,Philadelphia 76ers,LA Clippers,4351851,Anfernee Simons,G,20.0,17.0,4.0,1.0,5.0,0.0,0.0,1.0,6.0,13.0,11.0,0.0,0.0,-1.0,0
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,3064290,Aaron Gordon,F,30.0,13.0,7.0,7.0,1.0,0.0,0.0,3.0,4.0,15.0,7.0,4.0,4.0,-3.0,1
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,3448,Brook Lopez,C,35.0,21.0,9.0,2.0,6.0,1.0,1.0,2.0,6.0,11.0,10.0,3.0,4.0,7.0,1
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,4065778,Max Strus,G,33.0,11.0,9.0,4.0,1.0,4.0,0.0,1.0,4.0,9.0,5.0,2.0,4.0,-2.0,1
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,4702352,Kobe Sanders,G,29.0,15.0,1.0,1.0,5.0,1.0,0.0,1.0,5.0,10.0,7.0,0.0,0.0,9.0,1
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,5254165,Keaton Wagler,G,24.0,19.0,5.0,5.0,4.0,0.0,0.0,1.0,6.0,17.0,8.0,3.0,4.0,16.0,1
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,5105832,Nick Martinelli,F,5.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,-6.0,0
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,5108024,Yanic Konan Niederhauser,C,13.0,9.0,2.0,0.0,0.0,0.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,-7.0,0
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,4398390,Jalen Pickett,G,21.0,6.0,3.0,3.0,0.0,0.0,0.0,0.0,3.0,7.0,3.0,0.0,0.0,-15.0,0
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,4845363,Cam Christie,G,30.0,7.0,2.0,3.0,1.0,0.0,1.0,1.0,3.0,8.0,4.0,0.0,0.0,-4.0,0
+nba,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,5106258,Gradey Dick,G,21.0,14.0,4.0,0.0,2.0,2.0,0.0,1.0,5.0,8.0,2.0,2.0,4.0,-5.0,0
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4903027,Cedric Coward,F,33.0,16.0,5.0,1.0,2.0,1.0,0.0,3.0,5.0,16.0,9.0,4.0,4.0,-1.0,1
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,5041935,Cameron Boozer,F,27.0,14.0,2.0,3.0,1.0,0.0,0.0,3.0,4.0,10.0,5.0,5.0,7.0,-10.0,1
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,5112087,Jaylen Wells,F,22.0,8.0,3.0,3.0,2.0,0.0,0.0,1.0,3.0,6.0,5.0,0.0,2.0,-17.0,1
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4600663,Zach Edey,C,23.0,12.0,11.0,0.0,0.0,0.0,3.0,0.0,6.0,9.0,0.0,0.0,0.0,-6.0,1
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4433083,Cam Spencer,G,35.0,15.0,3.0,4.0,1.0,0.0,0.0,3.0,6.0,12.0,5.0,2.0,2.0,-15.0,1
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,2991070,Jerami Grant,F,23.0,0.0,2.0,0.0,0.0,1.0,1.0,1.0,0.0,5.0,3.0,0.0,0.0,9.0,0
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4684806,Taylor Hendricks,F,15.0,9.0,3.0,0.0,2.0,0.0,0.0,1.0,2.0,2.0,2.0,3.0,4.0,5.0,0
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4432810,Isaiah Stewart,C,23.0,12.0,9.0,1.0,1.0,2.0,1.0,0.0,4.0,11.0,4.0,3.0,3.0,-11.0,0
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4431785,Scotty Pippen Jr.,G,19.0,4.0,1.0,2.0,0.0,2.0,0.0,4.0,1.0,4.0,1.0,2.0,2.0,-18.0,0
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4683934,Jahmai Mashack,G,6.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0
+nba,401910206,2026-12-28T02:00Z,Memphis Grizzlies,Los Angeles Lakers,4781746,Javon Small,G,13.0,8.0,0.0,4.0,0.0,1.0,1.0,0.0,2.0,5.0,1.0,4.0,4.0,3.0,0
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4592691,Jake LaRavia,F,24.0,8.0,4.0,3.0,1.0,1.0,2.0,1.0,3.0,6.0,3.0,1.0,2.0,17.0,1
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4433136,Walker Kessler,C,34.0,5.0,11.0,3.0,0.0,0.0,4.0,2.0,2.0,4.0,0.0,1.0,2.0,12.0,1
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,3907498,Matisse Thybulle,G,29.0,4.0,1.0,2.0,1.0,5.0,0.0,1.0,1.0,5.0,4.0,1.0,1.0,13.0,1
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4066457,Austin Reaves,G,36.0,40.0,3.0,9.0,4.0,1.0,0.0,5.0,14.0,22.0,8.0,8.0,9.0,25.0,1
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4397014,Quentin Grimes,G,36.0,23.0,3.0,5.0,3.0,2.0,0.0,2.0,7.0,18.0,10.0,6.0,8.0,10.0,1
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4278580,Sandro Mamukelashvili,F,16.0,6.0,4.0,3.0,0.0,0.0,0.0,0.0,3.0,5.0,1.0,0.0,0.0,-5.0,0
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4433137,Ziaire Williams,F,18.0,10.0,4.0,2.0,2.0,1.0,0.0,0.0,3.0,7.0,4.0,2.0,2.0,-4.0,0
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,5060631,Adou Thiero,F,12.0,3.0,3.0,0.0,1.0,0.0,0.0,0.0,1.0,3.0,3.0,0.0,0.0,-4.0,0
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,5105817,Carson Cooper,C,14.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+nba,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,4277811,Collin Sexton,G,20.0,11.0,1.0,1.0,1.0,1.0,0.0,2.0,5.0,12.0,3.0,0.0,0.0,-4.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4278104,Michael Porter Jr.,F,25.0,10.0,0.0,2.0,2.0,0.0,0.0,1.0,4.0,6.0,3.0,0.0,0.0,-20.0,1
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4395628,Zion Williamson,F,30.0,12.0,3.0,2.0,0.0,0.0,0.0,4.0,4.0,6.0,0.0,4.0,5.0,-35.0,1
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,3442,DeAndre Jordan,C,15.0,0.0,6.0,0.0,0.0,1.0,0.0,3.0,0.0,1.0,0.0,0.0,0.0,-26.0,1
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4437244,Jalen Green,G,27.0,14.0,1.0,1.0,1.0,1.0,0.0,2.0,4.0,9.0,2.0,5.0,5.0,-14.0,1
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,5144091,Jeremiah Fears,G,29.0,14.0,4.0,6.0,0.0,0.0,1.0,5.0,5.0,12.0,3.0,4.0,5.0,-24.0,1
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4277813,Herbert Jones,F,21.0,4.0,5.0,0.0,0.0,5.0,3.0,1.0,2.0,5.0,2.0,0.0,0.0,7.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4397136,Saddiq Bey,F,23.0,16.0,3.0,2.0,2.0,1.0,0.0,1.0,6.0,11.0,5.0,2.0,2.0,7.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4431675,Trendon Watford,F,16.0,3.0,2.0,1.0,1.0,0.0,1.0,0.0,1.0,2.0,1.0,0.0,0.0,12.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4997538,Karlo Matkovic,F,3.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,10.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4869780,Derik Queen,C,20.0,6.0,9.0,5.0,0.0,0.0,1.0,2.0,3.0,10.0,0.0,0.0,2.0,11.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,5061589,Yves Missi,C,6.0,2.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,3.0,0.0,0.0,0.0,1.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,3907823,Terance Mann,G,8.0,6.0,1.0,1.0,2.0,0.0,0.0,0.0,2.0,2.0,2.0,0.0,0.0,1.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4576086,Bryce McGowens,G,7.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,1.0,0.0,0.0,0.0,2.0,0
+nba,401910207,2026-12-29T00:30Z,New Orleans Pelicans,Toronto Raptors,4683634,Bennedict Mathurin,G,10.0,6.0,1.0,1.0,1.0,0.0,1.0,0.0,2.0,5.0,4.0,1.0,2.0,3.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4395625,RJ Barrett,F,36.0,27.0,4.0,5.0,1.0,0.0,1.0,6.0,10.0,20.0,4.0,6.0,11.0,18.0,1
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,5093267,Collin Murray-Boyles,F,30.0,14.0,13.0,2.0,0.0,2.0,0.0,1.0,6.0,11.0,1.0,2.0,4.0,37.0,1
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,3134908,Jakob Poeltl,C,29.0,20.0,9.0,4.0,0.0,0.0,1.0,2.0,10.0,11.0,0.0,0.0,0.0,33.0,1
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4395724,Immanuel Quickley,G,30.0,23.0,4.0,10.0,3.0,2.0,0.0,3.0,8.0,15.0,8.0,4.0,8.0,29.0,1
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4684272,Ja'Kobe Walter,G,21.0,9.0,1.0,0.0,3.0,1.0,0.0,1.0,3.0,9.0,8.0,0.0,0.0,11.0,1
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,2993874,Kyle Anderson,F,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-10.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4431893,Jamison Battle,F,22.0,5.0,5.0,0.0,1.0,0.0,0.0,0.0,2.0,6.0,3.0,0.0,0.0,-4.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,5149115,Allen Graves,F,18.0,2.0,5.0,0.0,0.0,2.0,1.0,0.0,1.0,4.0,3.0,0.0,0.0,-16.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4432586,Nate Bittle,C,5.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-6.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4397784,Malachi Smith,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-10.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4432241,Jamal Shead,G,25.0,2.0,3.0,5.0,0.0,2.0,0.0,3.0,0.0,6.0,3.0,2.0,2.0,-15.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4432737,Jaden Bradley,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-10.0,0
+nba,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,4702656,Alijah Martin,G,17.0,6.0,2.0,1.0,2.0,2.0,0.0,0.0,2.0,8.0,6.0,0.0,0.0,8.0,0
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,4066328,Jarrett Allen,C,27.0,10.0,6.0,4.0,0.0,1.0,0.0,2.0,4.0,7.0,0.0,2.0,4.0,0.0,1
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,4432158,Evan Mobley,C,34.0,21.0,8.0,5.0,2.0,1.0,0.0,0.0,6.0,12.0,6.0,7.0,10.0,-17.0,1
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,3992,James Harden,G,36.0,24.0,5.0,4.0,3.0,1.0,1.0,4.0,6.0,14.0,8.0,9.0,10.0,1.0,1
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,3908809,Donovan Mitchell,G,36.0,24.0,3.0,5.0,2.0,2.0,0.0,1.0,7.0,19.0,10.0,8.0,9.0,-11.0,1
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,4066757,Sam Merrill,G,32.0,15.0,6.0,3.0,5.0,0.0,0.0,0.0,5.0,11.0,10.0,0.0,0.0,0.0,1
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,3934723,Thomas Bryant,C,11.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,4.0,2.0,0.0,0.0,-15.0,0
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,4576087,Peyton Watson,G,30.0,17.0,5.0,2.0,3.0,0.0,0.0,1.0,7.0,10.0,5.0,0.0,0.0,-1.0,0
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,4701233,Craig Porter Jr.,G,18.0,0.0,2.0,1.0,0.0,1.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,-7.0,0
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,5023693,Tyrese Proctor,G,12.0,5.0,1.0,0.0,1.0,0.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,-18.0,0
+nba,401910208,2026-12-29T01:00Z,Cleveland Cavaliers,Boston Celtics,5041951,Meleek Thomas,G,6.0,2.0,2.0,0.0,0.0,1.0,1.0,2.0,1.0,3.0,1.0,0.0,0.0,-2.0,0
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4251,Paul George,F,35.0,20.0,8.0,6.0,4.0,5.0,1.0,2.0,8.0,16.0,8.0,0.0,0.0,20.0,1
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4065648,Jayson Tatum,F,34.0,22.0,4.0,7.0,2.0,0.0,0.0,5.0,6.0,17.0,8.0,8.0,10.0,4.0,1
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4397424,Neemias Queta,C,23.0,16.0,7.0,1.0,0.0,0.0,1.0,0.0,7.0,9.0,0.0,2.0,2.0,12.0,1
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,3078576,Derrick White,G,33.0,12.0,3.0,7.0,2.0,0.0,0.0,1.0,4.0,10.0,5.0,2.0,2.0,18.0,1
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4683689,Jordan Walsh,G,18.0,8.0,3.0,1.0,2.0,0.0,1.0,0.0,3.0,6.0,5.0,0.0,0.0,17.0,1
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4065804,Sam Hauser,F,17.0,6.0,2.0,1.0,2.0,1.0,0.0,1.0,2.0,6.0,6.0,0.0,0.0,-2.0,0
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4277951,Luka Garza,C,5.0,3.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,4.0,0
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4351852,Mitchell Robinson,C,20.0,10.0,6.0,0.0,0.0,2.0,0.0,0.0,3.0,4.0,0.0,4.0,12.0,-2.0,0
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4066354,Payton Pritchard,G,34.0,28.0,3.0,5.0,7.0,1.0,0.0,3.0,10.0,16.0,12.0,1.0,1.0,10.0,0
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,4593841,Baylor Scheierman,G,16.0,7.0,4.0,4.0,1.0,1.0,0.0,0.0,3.0,7.0,4.0,0.0,0.0,-12.0,0
+nba,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,5175647,Hugo Gonzalez,G,5.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,2.0,1.0,0
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4997536,Gui Santos,F,28.0,5.0,3.0,8.0,0.0,0.0,1.0,2.0,2.0,7.0,2.0,1.0,3.0,-5.0,1
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,5175737,Yaxel Lendeborg,F,32.0,16.0,4.0,4.0,1.0,2.0,0.0,6.0,7.0,20.0,7.0,1.0,2.0,-18.0,1
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4397886,Charles Bassey,C,30.0,6.0,12.0,3.0,0.0,0.0,2.0,1.0,3.0,6.0,0.0,0.0,0.0,-11.0,1
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4709138,Brandin Podziemski,G,31.0,15.0,0.0,1.0,3.0,1.0,0.0,1.0,6.0,12.0,7.0,0.0,0.0,-11.0,1
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4897262,Will Richard,G,15.0,4.0,2.0,1.0,0.0,1.0,1.0,2.0,1.0,3.0,1.0,2.0,2.0,-24.0,1
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,2990969,Georges Niang,F,24.0,17.0,5.0,0.0,3.0,0.0,0.0,1.0,7.0,9.0,4.0,0.0,0.0,15.0,0
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4703396,Graham Ike,F,16.0,4.0,5.0,3.0,0.0,1.0,0.0,0.0,1.0,5.0,1.0,2.0,2.0,-1.0,0
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4897449,Malevy Leons,F,21.0,0.0,4.0,0.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,5.0,0
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,3134903,Gary Payton II,G,16.0,6.0,2.0,1.0,0.0,1.0,0.0,0.0,3.0,3.0,0.0,0.0,0.0,4.0,0
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4397040,Brandon Williams,G,22.0,34.0,5.0,5.0,3.0,0.0,0.0,2.0,9.0,15.0,5.0,13.0,15.0,24.0,0
+nba,401910209,2026-12-29T02:00Z,Golden State Warriors,Phoenix Suns,4433149,LJ Cryer,G,6.0,0.0,1.0,2.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,0.0,0.0,7.0,0
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,4066383,Miles Bridges,F,35.0,21.0,8.0,2.0,1.0,1.0,1.0,2.0,7.0,16.0,6.0,6.0,9.0,22.0,1
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,4888725,Ryan Dunn,F,29.0,14.0,7.0,3.0,1.0,2.0,0.0,1.0,6.0,12.0,6.0,1.0,2.0,19.0,1
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,5203685,Khaman Maluach,C,29.0,2.0,9.0,2.0,0.0,1.0,1.0,2.0,1.0,2.0,0.0,0.0,0.0,25.0,1
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,3136193,Devin Booker,G,39.0,32.0,1.0,4.0,5.0,1.0,0.0,1.0,12.0,19.0,10.0,3.0,4.0,-2.0,1
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,3907497,Dejounte Murray,G,30.0,23.0,2.0,6.0,3.0,3.0,0.0,2.0,10.0,18.0,6.0,0.0,0.0,23.0,1
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,4601023,Oso Ighodaro,F,18.0,4.0,3.0,1.0,0.0,0.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,-21.0,0
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,5105977,Rasheer Fleming,F,5.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,0.0,0.0,-14.0,0
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,3913174,Luke Kennard,G,15.0,2.0,1.0,2.0,0.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,-14.0,0
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,4278402,Jordan Goodwin,G,23.0,1.0,5.0,3.0,0.0,3.0,2.0,0.0,0.0,4.0,4.0,1.0,2.0,-7.0,0
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,4278585,Collin Gillespie,G,17.0,11.0,0.0,2.0,2.0,1.0,0.0,0.0,4.0,10.0,7.0,1.0,1.0,-10.0,0
+nba,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,4280245,Jamaree Bouyea,G,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-6.0,0
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,4431671,Jaden McDaniels,F,34.0,25.0,4.0,4.0,1.0,0.0,0.0,3.0,12.0,21.0,3.0,0.0,0.0,17.0,1
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,4895758,Cody Williams,F,24.0,7.0,5.0,1.0,0.0,1.0,1.0,1.0,2.0,5.0,0.0,3.0,3.0,-4.0,1
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,3032976,Rudy Gobert,C,36.0,17.0,20.0,6.0,0.0,1.0,0.0,2.0,5.0,7.0,0.0,7.0,11.0,11.0,1
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,4397002,Ayo Dosunmu,G,33.0,16.0,9.0,4.0,2.0,1.0,3.0,4.0,6.0,15.0,6.0,2.0,2.0,2.0,1
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,4432816,LaMelo Ball,G,27.0,14.0,3.0,7.0,2.0,2.0,0.0,4.0,5.0,13.0,8.0,2.0,2.0,11.0,1
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,3136196,Trey Lyles,F,24.0,8.0,4.0,4.0,2.0,0.0,0.0,1.0,3.0,5.0,4.0,0.0,0.0,16.0,0
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,4433569,Johni Broome,F,12.0,10.0,3.0,1.0,0.0,1.0,0.0,1.0,5.0,6.0,1.0,0.0,0.0,1.0,0
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,5061585,Isaiah Evans,F,12.0,3.0,1.0,2.0,1.0,0.0,0.0,1.0,1.0,2.0,1.0,0.0,0.0,3.0,0
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,3934673,Donte DiVincenzo,G,21.0,8.0,5.0,3.0,2.0,3.0,1.0,3.0,3.0,10.0,9.0,0.0,0.0,0.0,0
+nba,401910210,2026-12-29T03:30Z,Minnesota Timberwolves,Denver Nuggets,4592979,Zyon Pullin,G,17.0,5.0,2.0,4.0,1.0,0.0,0.0,1.0,2.0,6.0,3.0,0.0,0.0,3.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,3138196,Cameron Johnson,F,25.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,9.0,7.0,0.0,0.0,-7.0,1
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,3936099,Derrick Jones Jr.,F,6.0,3.0,3.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,2.0,-2.0,1
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,3112335,Nikola Jokic,C,36.0,32.0,7.0,2.0,4.0,2.0,0.0,4.0,12.0,26.0,8.0,4.0,5.0,-11.0,1
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,3936299,Jamal Murray,G,37.0,19.0,4.0,9.0,1.0,2.0,2.0,1.0,7.0,21.0,5.0,4.0,4.0,-5.0,1
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4431767,Christian Braun,G,35.0,16.0,4.0,3.0,4.0,1.0,2.0,1.0,6.0,12.0,4.0,0.0,0.0,-8.0,1
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4065813,Alpha Diallo,F,3.0,3.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,5.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4277848,Marvin Bagley III,F,18.0,8.0,6.0,1.0,0.0,0.0,3.0,1.0,3.0,6.0,0.0,2.0,2.0,-10.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4433607,DaRon Holmes II,F,3.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,5.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4565698,Bryce Hopkins,F,15.0,2.0,6.0,0.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,2.0,2.0,-11.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,5105592,Cam Whitmore,F,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,2991139,Kris Dunn,G,30.0,7.0,4.0,3.0,1.0,3.0,0.0,1.0,3.0,8.0,3.0,0.0,0.0,-16.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,3135046,Tyus Jones,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4432181,Julian Strawther,G,26.0,9.0,1.0,3.0,2.0,1.0,1.0,2.0,3.0,8.0,6.0,1.0,3.0,-15.0,0
+nba,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,4433629,Ryan Nembhard,G,3.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,5.0,0
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4432822,Isaac Okoro,F,22.0,6.0,0.0,2.0,0.0,0.0,1.0,3.0,3.0,7.0,3.0,0.0,0.0,1.0,1
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4711294,Matas Buzelis,F,32.0,14.0,10.0,3.0,0.0,1.0,0.0,1.0,7.0,17.0,8.0,0.0,1.0,9.0,1
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4278067,Nic Claxton,C,27.0,12.0,10.0,5.0,0.0,0.0,1.0,3.0,3.0,6.0,0.0,6.0,6.0,-12.0,1
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,2595516,Norman Powell,G,27.0,17.0,3.0,0.0,3.0,0.0,1.0,0.0,6.0,16.0,7.0,2.0,3.0,-3.0,1
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4871145,Josh Giddey,G,30.0,15.0,11.0,12.0,2.0,0.0,1.0,8.0,6.0,10.0,4.0,1.0,1.0,1.0,1
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4066650,Zach Collins,F,18.0,6.0,4.0,2.0,2.0,2.0,1.0,0.0,2.0,3.0,2.0,0.0,0.0,4.0,0
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4431687,Patrick Williams,F,6.0,6.0,1.0,1.0,2.0,0.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,2.0,0
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,5095151,Caleb Wilson,F,19.0,8.0,4.0,2.0,2.0,1.0,1.0,1.0,3.0,11.0,4.0,0.0,0.0,-7.0,0
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,5242496,Noa Essengue,F,16.0,2.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,3.0,2.0,2.0,4.0,3.0,0
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,2990984,Buddy Hield,G,23.0,12.0,1.0,3.0,3.0,0.0,0.0,2.0,3.0,6.0,6.0,3.0,3.0,7.0,0
+nba,401910211,2026-12-30T00:00Z,Chicago Bulls,Atlanta Hawks,4395626,Tre Jones,G,21.0,13.0,1.0,2.0,1.0,2.0,0.0,2.0,6.0,13.0,3.0,0.0,0.0,-10.0,0
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,4431680,Onyeka Okongwu,F,29.0,15.0,8.0,0.0,2.0,1.0,1.0,3.0,5.0,14.0,6.0,3.0,4.0,5.0,1
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,4278039,Nickeil Alexander-Walker,G,32.0,28.0,3.0,3.0,6.0,1.0,2.0,1.0,7.0,22.0,15.0,8.0,10.0,3.0,1
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,4397020,Luguentz Dort,G,29.0,8.0,3.0,1.0,0.0,1.0,0.0,1.0,1.0,8.0,4.0,6.0,6.0,5.0,1
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,4869342,Dyson Daniels,G,36.0,18.0,15.0,7.0,0.0,5.0,1.0,1.0,9.0,14.0,0.0,0.0,0.0,5.0,1
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,5149077,Kingston Flemings,G,30.0,16.0,3.0,5.0,2.0,4.0,0.0,0.0,7.0,13.0,3.0,0.0,0.0,5.0,1
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,4280151,Corey Kispert,F,23.0,11.0,6.0,2.0,3.0,0.0,0.0,2.0,4.0,8.0,5.0,0.0,0.0,-10.0,0
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,5106262,Zuby Ejiofor,F,26.0,9.0,5.0,1.0,1.0,1.0,2.0,1.0,4.0,9.0,4.0,0.0,2.0,4.0,0
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,3146557,Jock Landale,C,18.0,5.0,3.0,5.0,1.0,3.0,1.0,0.0,2.0,4.0,3.0,0.0,0.0,-8.0,0
+nba,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,2490149,CJ McCollum,G,18.0,2.0,3.0,1.0,0.0,1.0,1.0,4.0,1.0,6.0,3.0,0.0,1.0,-4.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4702382,Tristan da Silva,F,35.0,10.0,8.0,1.0,2.0,0.0,1.0,1.0,4.0,17.0,10.0,0.0,0.0,-18.0,1
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,6478,Nikola Vucevic,C,25.0,11.0,7.0,1.0,2.0,1.0,1.0,0.0,4.0,8.0,5.0,1.0,2.0,-7.0,1
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4277847,Wendell Carter Jr.,C,28.0,6.0,6.0,1.0,0.0,0.0,0.0,0.0,2.0,5.0,3.0,2.0,4.0,-24.0,1
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4066320,Desmond Bane,G,27.0,3.0,3.0,1.0,0.0,1.0,0.0,3.0,1.0,10.0,6.0,1.0,1.0,-28.0,1
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4432165,Jalen Suggs,G,32.0,10.0,3.0,3.0,0.0,3.0,0.0,2.0,4.0,11.0,3.0,2.0,4.0,-27.0,1
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4278572,Jamal Cain,F,24.0,9.0,5.0,1.0,0.0,0.0,0.0,2.0,4.0,5.0,1.0,1.0,2.0,1.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4397204,Colin Castleton,C,4.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,-2.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,3133635,Jevon Carter,G,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,-2.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4397140,Kevin Porter Jr.,G,24.0,19.0,3.0,4.0,0.0,0.0,0.0,1.0,7.0,13.0,2.0,5.0,8.0,4.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4593034,Alex Morales,G,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-2.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,4712849,Anthony Black,G,30.0,5.0,5.0,6.0,0.0,0.0,0.0,3.0,1.0,7.0,2.0,3.0,4.0,-8.0,0
+nba,401910212,2026-12-30T00:00Z,Orlando Magic,Charlotte Hornets,5239561,Jase Richardson,G,4.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,-2.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,4433249,Moussa Diabate,F,31.0,12.0,5.0,3.0,0.0,0.0,2.0,0.0,6.0,10.0,0.0,0.0,2.0,25.0,1
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,4433287,Brandon Miller,F,26.0,18.0,7.0,4.0,2.0,0.0,1.0,3.0,6.0,13.0,7.0,4.0,4.0,24.0,1
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,4396971,Naz Reid,C,31.0,20.0,10.0,5.0,4.0,2.0,3.0,2.0,8.0,14.0,7.0,0.0,0.0,18.0,1
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,3032979,Dennis Schroder,G,28.0,13.0,4.0,5.0,1.0,0.0,0.0,2.0,6.0,10.0,3.0,0.0,0.0,24.0,1
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,3135045,Grayson Allen,G,26.0,11.0,4.0,3.0,3.0,2.0,0.0,3.0,4.0,8.0,7.0,0.0,0.0,20.0,1
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,4066218,Grant Williams,F,23.0,2.0,2.0,1.0,0.0,1.0,1.0,1.0,1.0,2.0,1.0,0.0,0.0,0.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,5211176,Tidjane Salaun,F,8.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-4.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,5281370,Hannes Steinbach,F,4.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,4576060,Ryan Kalkbrenner,C,12.0,2.0,3.0,3.0,0.0,0.0,1.0,0.0,1.0,4.0,0.0,0.0,0.0,-4.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,4602025,Sion James,G,24.0,6.0,7.0,0.0,0.0,0.0,0.0,1.0,3.0,5.0,1.0,0.0,1.0,4.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,5060701,Christian Anderson,G,25.0,18.0,0.0,1.0,3.0,2.0,0.0,2.0,4.0,10.0,6.0,7.0,8.0,7.0,0
+nba,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,5239590,Liam McNeeley,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,0
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,3064290,Aaron Gordon,F,29.0,21.0,10.0,1.0,1.0,0.0,0.0,2.0,8.0,16.0,4.0,4.0,4.0,-9.0,1
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,3913176,Brandon Ingram,F,35.0,18.0,4.0,6.0,0.0,0.0,1.0,0.0,7.0,19.0,4.0,4.0,4.0,-7.0,1
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,3448,Brook Lopez,C,23.0,3.0,7.0,2.0,0.0,1.0,2.0,3.0,1.0,5.0,3.0,1.0,1.0,12.0,1
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,4702352,Kobe Sanders,G,27.0,6.0,2.0,1.0,2.0,0.0,0.0,0.0,2.0,4.0,4.0,0.0,0.0,-13.0,1
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,5254165,Keaton Wagler,G,29.0,21.0,3.0,1.0,4.0,0.0,0.0,2.0,6.0,9.0,6.0,5.0,5.0,2.0,1
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,5075626,Baba Miller,F,19.0,19.0,5.0,2.0,1.0,1.0,1.0,1.0,7.0,9.0,3.0,4.0,6.0,-1.0,0
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,5108024,Yanic Konan Niederhauser,C,17.0,6.0,7.0,0.0,0.0,1.0,2.0,1.0,2.0,4.0,1.0,2.0,2.0,0.0,0
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,4065778,Max Strus,G,31.0,14.0,5.0,4.0,4.0,0.0,0.0,1.0,5.0,11.0,7.0,0.0,0.0,3.0,0
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,4398390,Jalen Pickett,G,15.0,7.0,3.0,6.0,1.0,0.0,0.0,0.0,3.0,7.0,5.0,0.0,0.0,-1.0,0
+nba,401910213,2026-12-30T00:00Z,LA Clippers,Indiana Pacers,5106258,Gradey Dick,G,15.0,3.0,0.0,1.0,1.0,0.0,0.0,2.0,1.0,5.0,3.0,0.0,0.0,4.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,3149673,Pascal Siakam,F,33.0,26.0,3.0,3.0,2.0,0.0,0.0,0.0,11.0,16.0,3.0,2.0,2.0,22.0,1
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4017837,Ivica Zubac,C,25.0,11.0,11.0,0.0,0.0,0.0,0.0,1.0,4.0,9.0,0.0,3.0,5.0,-14.0,1
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,3133603,Kelly Oubre Jr.,G,33.0,19.0,2.0,3.0,4.0,2.0,1.0,1.0,5.0,11.0,7.0,5.0,5.0,10.0,1
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4395712,Andrew Nembhard,G,33.0,10.0,0.0,9.0,0.0,1.0,0.0,3.0,5.0,10.0,2.0,0.0,0.0,14.0,1
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4396909,Aaron Nesmith,G,35.0,14.0,5.0,5.0,2.0,3.0,0.0,0.0,6.0,15.0,5.0,0.0,0.0,14.0,1
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,2580365,Larry Nance Jr.,F,8.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,-7.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4278355,Obi Toppin,F,21.0,18.0,3.0,4.0,4.0,0.0,0.0,0.0,6.0,9.0,7.0,2.0,2.0,-7.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4398207,Jalen Slawson,F,12.0,6.0,4.0,0.0,0.0,0.0,2.0,0.0,2.0,3.0,1.0,2.0,4.0,3.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4065731,Jay Huff,C,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,2530530,T.J. McConnell,G,15.0,0.0,3.0,5.0,0.0,0.0,1.0,2.0,0.0,5.0,1.0,0.0,0.0,-12.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,4683935,Blake Wesley,G,14.0,12.0,3.0,2.0,2.0,0.0,0.0,0.0,4.0,6.0,3.0,2.0,2.0,-7.0,0
+nba,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,5157066,Johnny Furphy,G,9.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,-10.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,3032977,Giannis Antetokounmpo,F,34.0,12.0,9.0,4.0,0.0,2.0,0.0,5.0,4.0,15.0,2.0,4.0,10.0,-28.0,1
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,4066261,Bam Adebayo,C,36.0,17.0,6.0,3.0,1.0,2.0,0.0,4.0,6.0,12.0,2.0,4.0,6.0,7.0,1
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,6475,Klay Thompson,G,26.0,13.0,1.0,1.0,4.0,0.0,3.0,1.0,4.0,9.0,8.0,1.0,1.0,-8.0,1
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,4278053,Davion Mitchell,G,37.0,11.0,4.0,9.0,2.0,1.0,0.0,2.0,4.0,8.0,4.0,1.0,1.0,1.0,1
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,4601025,Pelle Larsson,G,18.0,10.0,3.0,1.0,1.0,1.0,0.0,3.0,4.0,7.0,2.0,1.0,1.0,-8.0,1
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,3059319,Andrew Wiggins,F,6.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-19.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,3064482,Bobby Portis,F,4.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-15.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,4431772,Myron Gardner,F,26.0,17.0,7.0,1.0,5.0,3.0,0.0,2.0,5.0,9.0,9.0,2.0,2.0,1.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,4997528,Nikola Jovic,F,22.0,6.0,4.0,4.0,1.0,0.0,0.0,1.0,2.0,4.0,2.0,1.0,1.0,4.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,2528210,Tim Hardaway Jr.,G,18.0,8.0,0.0,1.0,2.0,1.0,0.0,0.0,3.0,6.0,5.0,0.0,0.0,6.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,4066993,Dru Smith,G,9.0,5.0,1.0,0.0,1.0,1.0,0.0,1.0,2.0,2.0,1.0,0.0,0.0,-7.0,0
+nba,401910214,2026-12-30T01:00Z,Miami Heat,Dallas Mavericks,5107157,Ryan Conwell,G,4.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0,-14.0,0
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,3138160,Caleb Martin,F,23.0,3.0,5.0,2.0,1.0,0.0,1.0,1.0,1.0,4.0,2.0,0.0,0.0,-2.0,1
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,4278049,Daniel Gafford,F,32.0,4.0,4.0,2.0,0.0,0.0,2.0,2.0,1.0,5.0,1.0,2.0,4.0,-10.0,1
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,4873153,Morez Johnson Jr.,F,27.0,9.0,6.0,0.0,1.0,2.0,1.0,3.0,3.0,5.0,2.0,2.0,2.0,17.0,1
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,5041939,Cooper Flagg,F,37.0,39.0,11.0,10.0,5.0,3.0,3.0,0.0,13.0,29.0,8.0,8.0,8.0,24.0,1
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,5211175,Zaccharie Risacher,F,27.0,13.0,4.0,1.0,2.0,3.0,0.0,2.0,4.0,8.0,4.0,3.0,4.0,14.0,1
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,4278594,Naji Marshall,F,24.0,15.0,3.0,4.0,2.0,2.0,0.0,2.0,5.0,8.0,3.0,3.0,3.0,21.0,0
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,4593125,Santi Aldama,F,32.0,24.0,5.0,2.0,4.0,1.0,0.0,2.0,9.0,16.0,6.0,2.0,3.0,20.0,0
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,5279129,Sergio de Larrea,F,9.0,4.0,1.0,2.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,1.0,-11.0,0
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,4432582,Max Christie,G,19.0,3.0,3.0,2.0,1.0,1.0,1.0,1.0,1.0,3.0,3.0,0.0,0.0,15.0,0
+nba,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,4896372,Walter Clayton Jr.,G,9.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,2.0,-8.0,0
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,4592479,Julian Champagnie,F,28.0,10.0,6.0,1.0,3.0,1.0,0.0,0.0,3.0,7.0,6.0,1.0,1.0,15.0,1
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,5104157,Victor Wembanyama,F,28.0,25.0,9.0,4.0,3.0,0.0,7.0,4.0,8.0,16.0,8.0,6.0,8.0,14.0,1
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,4395630,Devin Vassell,G,29.0,8.0,3.0,7.0,0.0,0.0,2.0,0.0,4.0,13.0,5.0,0.0,0.0,27.0,1
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,4845367,Stephon Castle,G,29.0,19.0,6.0,8.0,2.0,1.0,0.0,1.0,6.0,9.0,3.0,5.0,5.0,23.0,1
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,5037871,Dylan Harper,G,33.0,20.0,6.0,6.0,2.0,0.0,2.0,2.0,9.0,16.0,4.0,0.0,0.0,-5.0,1
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,6440,Tobias Harris,F,25.0,12.0,7.0,1.0,2.0,0.0,0.0,0.0,4.0,9.0,4.0,2.0,2.0,-1.0,0
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,5061568,Carter Bryant,F,21.0,18.0,3.0,1.0,3.0,1.0,0.0,1.0,6.0,10.0,6.0,3.0,3.0,3.0,0
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,3064560,Luke Kornet,C,20.0,8.0,6.0,0.0,0.0,0.0,0.0,0.0,2.0,3.0,0.0,4.0,4.0,5.0,0
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,3134916,Jordan McLaughlin,G,8.0,0.0,2.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,12.0,0
+nba,401910215,2026-12-30T01:00Z,San Antonio Spurs,Memphis Grizzlies,5107968,Ja'Kobi Gillespie,G,18.0,3.0,0.0,3.0,1.0,0.0,0.0,0.0,1.0,3.0,3.0,0.0,0.0,2.0,0
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4903027,Cedric Coward,F,34.0,19.0,6.0,4.0,1.0,2.0,0.0,1.0,7.0,15.0,6.0,4.0,6.0,8.0,1
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,5041935,Cameron Boozer,F,25.0,2.0,3.0,5.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,2.0,2.0,-10.0,1
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,5112087,Jaylen Wells,F,25.0,15.0,7.0,0.0,3.0,1.0,0.0,0.0,4.0,7.0,3.0,4.0,4.0,-6.0,1
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4600663,Zach Edey,C,21.0,11.0,5.0,0.0,0.0,0.0,1.0,0.0,5.0,12.0,0.0,1.0,3.0,-19.0,1
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4433083,Cam Spencer,G,34.0,12.0,5.0,8.0,1.0,1.0,0.0,1.0,3.0,10.0,4.0,5.0,6.0,-13.0,1
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,2991070,Jerami Grant,F,21.0,5.0,3.0,0.0,1.0,0.0,1.0,2.0,1.0,6.0,4.0,2.0,2.0,-4.0,0
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4595400,Olivier-Maxence Prosper,F,7.0,4.0,1.0,2.0,0.0,0.0,0.0,0.0,1.0,5.0,4.0,2.0,2.0,-4.0,0
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4684806,Taylor Hendricks,F,24.0,11.0,5.0,0.0,1.0,0.0,0.0,0.0,5.0,11.0,4.0,0.0,0.0,-6.0,0
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4432810,Isaiah Stewart,C,17.0,16.0,5.0,0.0,3.0,0.0,2.0,0.0,5.0,10.0,5.0,3.0,4.0,-7.0,0
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4431785,Scotty Pippen Jr.,G,18.0,7.0,5.0,1.0,0.0,0.0,0.0,0.0,1.0,8.0,4.0,5.0,6.0,-28.0,0
+nba,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,4781746,Javon Small,G,14.0,2.0,2.0,3.0,0.0,1.0,0.0,0.0,1.0,6.0,1.0,0.0,0.0,-6.0,0
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,5164559,Nate Ament,F,27.0,11.0,5.0,0.0,3.0,1.0,0.0,0.0,3.0,10.0,7.0,2.0,4.0,-4.0,1
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,5105623,Kel'el Ware,C,36.0,17.0,10.0,4.0,0.0,0.0,1.0,2.0,7.0,15.0,4.0,3.0,4.0,-14.0,1
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,4395725,Tyler Herro,G,36.0,21.0,7.0,4.0,5.0,0.0,0.0,2.0,8.0,15.0,9.0,0.0,0.0,-12.0,1
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,4397475,AJ Green,G,33.0,6.0,1.0,5.0,2.0,1.0,0.0,0.0,2.0,6.0,5.0,0.0,0.0,-2.0,1
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,5082206,Brayden Burries,G,37.0,24.0,5.0,4.0,3.0,3.0,1.0,2.0,7.0,14.0,7.0,7.0,8.0,-7.0,1
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,4397233,Pete Nance,F,11.0,3.0,2.0,0.0,1.0,0.0,1.0,1.0,1.0,2.0,2.0,0.0,0.0,-5.0,0
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,4997526,Ousmane Dieng,F,23.0,9.0,3.0,5.0,1.0,0.0,0.0,3.0,4.0,8.0,2.0,0.0,0.0,-9.0,0
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,4277922,Jericho Sims,C,12.0,0.0,2.0,3.0,0.0,1.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,2.0,0
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,4397114,Cormac Ryan,G,6.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,-5.0,0
+nba,401910216,2026-12-30T01:00Z,Milwaukee Bucks,Oklahoma City Thunder,5214640,Kasparas Jakucionis,G,17.0,13.0,3.0,2.0,2.0,0.0,0.0,0.0,4.0,7.0,4.0,3.0,3.0,-4.0,0
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,4222252,Isaiah Hartenstein,C,32.0,16.0,8.0,4.0,2.0,1.0,1.0,1.0,7.0,8.0,3.0,0.0,0.0,22.0,1
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,2991350,Alex Caruso,G,29.0,11.0,5.0,6.0,1.0,4.0,1.0,1.0,3.0,7.0,3.0,4.0,4.0,21.0,1
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,3133626,Kenrich Williams,G,23.0,5.0,1.0,0.0,1.0,0.0,0.0,1.0,2.0,4.0,3.0,0.0,0.0,10.0,1
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,4278073,Shai Gilgeous-Alexander,G,35.0,40.0,2.0,9.0,3.0,3.0,1.0,1.0,17.0,25.0,3.0,3.0,4.0,15.0,1
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,4683778,Jared McCain,G,32.0,16.0,1.0,2.0,3.0,0.0,0.0,2.0,5.0,13.0,8.0,3.0,3.0,19.0,1
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,4684208,Brooks Barnhizer,F,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-4.0,0
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,5174983,Aday Mara,C,30.0,13.0,11.0,3.0,0.0,0.0,2.0,1.0,4.0,6.0,0.0,5.0,7.0,7.0,0
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,4702384,Nique Clifford,G,13.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,-18.0,0
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,5105800,Josh Dix,G,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-5.0,0
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,5159925,Nikola Topic,G,17.0,2.0,1.0,2.0,0.0,1.0,0.0,1.0,1.0,7.0,2.0,0.0,2.0,-6.0,0
+nba,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,5241364,Bennett Stirtz,G,24.0,13.0,4.0,1.0,3.0,0.0,0.0,1.0,4.0,11.0,9.0,2.0,2.0,-1.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,3064514,Julius Randle,F,35.0,26.0,6.0,4.0,3.0,2.0,0.0,3.0,10.0,20.0,5.0,3.0,5.0,-24.0,1
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4397688,Trey Murphy III,F,29.0,10.0,6.0,1.0,2.0,2.0,0.0,2.0,3.0,10.0,5.0,2.0,2.0,-16.0,1
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,5107173,Danny Wolf,F,27.0,14.0,2.0,3.0,3.0,0.0,0.0,1.0,5.0,6.0,4.0,1.0,1.0,-20.0,1
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4432194,Day'Ron Sharpe,C,29.0,5.0,9.0,5.0,1.0,1.0,1.0,0.0,2.0,12.0,3.0,0.0,0.0,-18.0,1
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,5101761,Mikel Brown Jr.,G,28.0,13.0,1.0,1.0,3.0,0.0,1.0,2.0,4.0,16.0,8.0,2.0,2.0,-16.0,1
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4702670,Grant Nelson,F,9.0,4.0,1.0,2.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,1.0,4.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4712896,Noah Clowney,F,8.0,2.0,2.0,2.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,-3.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4870564,Joshua Jefferson,F,15.0,9.0,1.0,2.0,3.0,0.0,0.0,0.0,3.0,3.0,3.0,0.0,0.0,9.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,5105626,Tyler Bilodeau,F,15.0,6.0,4.0,0.0,2.0,1.0,0.0,1.0,2.0,4.0,3.0,0.0,0.0,13.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,3150844,Moritz Wagner,C,11.0,6.0,4.0,1.0,1.0,0.0,0.0,1.0,2.0,4.0,1.0,1.0,2.0,0.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4277956,Jordan Poole,G,19.0,17.0,1.0,3.0,2.0,1.0,0.0,1.0,4.0,12.0,6.0,7.0,7.0,-1.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,4702177,Keon Ellis,G,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0
+nba,401910217,2026-12-30T03:00Z,Brooklyn Nets,Portland Trail Blazers,5175643,Egor Demin,G,13.0,6.0,2.0,2.0,2.0,0.0,0.0,0.0,2.0,6.0,3.0,0.0,0.0,0.0,0
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,4431736,Toumani Camara,F,37.0,8.0,4.0,4.0,2.0,2.0,0.0,2.0,3.0,9.0,6.0,0.0,0.0,18.0,1
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,4683021,Deni Avdija,F,36.0,34.0,9.0,7.0,3.0,1.0,0.0,4.0,13.0,18.0,7.0,5.0,6.0,9.0,1
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,5105565,Donovan Clingan,C,29.0,13.0,16.0,1.0,0.0,0.0,2.0,1.0,5.0,6.0,0.0,3.0,4.0,22.0,1
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,6606,Damian Lillard,G,26.0,24.0,2.0,3.0,3.0,1.0,1.0,0.0,8.0,16.0,11.0,5.0,5.0,21.0,1
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,4279888,Ja Morant,G,31.0,11.0,1.0,7.0,1.0,0.0,0.0,3.0,5.0,7.0,2.0,0.0,1.0,11.0,1
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,4066211,Robert Williams III,C,17.0,12.0,4.0,2.0,0.0,0.0,1.0,0.0,6.0,7.0,0.0,0.0,0.0,-6.0,0
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,3995,Jrue Holiday,G,30.0,23.0,4.0,3.0,5.0,1.0,0.0,1.0,8.0,16.0,11.0,2.0,2.0,6.0,0
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,4277843,Gary Trent Jr.,G,10.0,2.0,1.0,0.0,0.0,1.0,0.0,1.0,1.0,3.0,2.0,0.0,0.0,-3.0,0
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,4683678,Scoot Henderson,G,14.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,-4.0,0
+nba,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,5081727,Sidy Cissoko,G,11.0,5.0,2.0,2.0,1.0,0.0,1.0,1.0,1.0,2.0,2.0,2.0,2.0,-4.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,1966,LeBron James,F,23.0,16.0,10.0,11.0,3.0,3.0,0.0,3.0,6.0,10.0,6.0,1.0,5.0,34.0,1
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,4870562,Dominick Barlow,F,29.0,22.0,3.0,2.0,2.0,2.0,2.0,1.0,10.0,15.0,4.0,0.0,0.0,31.0,1
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,3059318,Joel Embiid,C,28.0,18.0,11.0,1.0,0.0,0.0,1.0,0.0,5.0,12.0,1.0,8.0,8.0,33.0,1
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,4431678,Tyrese Maxey,G,23.0,18.0,2.0,9.0,3.0,2.0,1.0,1.0,6.0,11.0,7.0,3.0,3.0,36.0,1
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,5124612,VJ Edgecombe,G,30.0,16.0,4.0,4.0,2.0,3.0,2.0,0.0,6.0,12.0,6.0,2.0,2.0,37.0,1
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,3912848,Dean Wade,F,15.0,6.0,2.0,0.0,2.0,1.0,0.0,0.0,2.0,5.0,4.0,0.0,0.0,17.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,4432446,Jabari Walker,F,12.0,6.0,3.0,0.0,2.0,0.0,0.0,1.0,2.0,4.0,3.0,0.0,0.0,-3.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,4711297,Justin Edwards,F,11.0,9.0,1.0,0.0,1.0,0.0,0.0,0.0,3.0,6.0,3.0,2.0,2.0,-6.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,5105637,Adem Bona,C,18.0,5.0,13.0,0.0,0.0,1.0,2.0,0.0,2.0,4.0,0.0,1.0,2.0,16.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,2581018,Kentavious Caldwell-Pope,G,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,7.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,4351851,Anfernee Simons,G,26.0,5.0,2.0,3.0,1.0,1.0,1.0,0.0,1.0,8.0,6.0,2.0,2.0,13.0,0
+nba,401910218,2026-12-30T03:00Z,Philadelphia 76ers,Sacramento Kings,4873090,Labaron Philon Jr.,G,15.0,7.0,1.0,3.0,1.0,0.0,0.0,1.0,1.0,5.0,4.0,4.0,4.0,0.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,3155942,Domantas Sabonis,F,20.0,5.0,11.0,2.0,0.0,0.0,0.0,3.0,2.0,10.0,0.0,1.0,2.0,-27.0,1
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4065732,De'Andre Hunter,F,30.0,4.0,2.0,0.0,1.0,0.0,0.0,1.0,1.0,8.0,5.0,1.0,1.0,-51.0,1
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4431679,Precious Achiuwa,F,21.0,5.0,5.0,0.0,0.0,2.0,0.0,0.0,2.0,3.0,0.0,1.0,2.0,-24.0,1
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,3064440,Zach LaVine,G,20.0,7.0,5.0,0.0,1.0,0.0,0.0,1.0,2.0,9.0,5.0,2.0,2.0,-27.0,1
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,5142620,Darius Acuff Jr.,G,30.0,14.0,6.0,5.0,2.0,0.0,1.0,4.0,4.0,15.0,6.0,4.0,6.0,-34.0,1
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4917149,Alex Karaban,F,16.0,8.0,4.0,1.0,2.0,0.0,1.0,0.0,3.0,6.0,4.0,0.0,0.0,-7.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4433174,Dylan Cardwell,C,15.0,8.0,9.0,1.0,0.0,0.0,0.0,0.0,4.0,5.0,0.0,0.0,2.0,-1.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4898371,Maxime Raynaud,C,22.0,12.0,4.0,3.0,0.0,0.0,0.0,4.0,6.0,11.0,0.0,0.0,0.0,-22.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,3137259,Gabe Vincent,G,7.0,0.0,0.0,1.0,0.0,1.0,0.0,2.0,0.0,4.0,2.0,0.0,0.0,-8.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4066262,Malik Monk,G,28.0,14.0,6.0,8.0,2.0,0.0,0.0,2.0,5.0,18.0,8.0,2.0,2.0,-9.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,4279318,Daeqwon Plowden,G,8.0,8.0,4.0,1.0,1.0,1.0,1.0,0.0,3.0,7.0,3.0,1.0,1.0,5.0,0
+nba,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,5106058,Emanuel Sharp,G,22.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,4.0,3.0,0.0,0.0,-10.0,0
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,3202,Kevin Durant,F,33.0,16.0,3.0,5.0,0.0,1.0,1.0,2.0,4.0,13.0,5.0,8.0,8.0,-21.0,1
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,4432639,Jabari Smith Jr.,F,33.0,13.0,5.0,0.0,3.0,1.0,1.0,2.0,5.0,12.0,8.0,0.0,0.0,-10.0,1
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,4871144,Alperen Sengun,C,38.0,28.0,8.0,6.0,1.0,1.0,0.0,6.0,8.0,13.0,2.0,11.0,12.0,-16.0,1
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,2991230,Fred VanVleet,G,30.0,8.0,2.0,3.0,2.0,1.0,0.0,3.0,3.0,8.0,6.0,0.0,0.0,-10.0,1
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,4684740,Amen Thompson,G,37.0,15.0,8.0,8.0,0.0,1.0,0.0,1.0,7.0,13.0,1.0,1.0,2.0,-23.0,1
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,3136777,Jae'Sean Tate,F,4.0,2.0,3.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,2.0,2.0,1.0,0
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,4592857,Isaiah Crawford,F,11.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,2991235,Steven Adams,C,13.0,2.0,3.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,-4.0,0
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,3102529,Clint Capela,C,4.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,2990992,Marcus Smart,G,16.0,6.0,0.0,2.0,2.0,2.0,0.0,2.0,2.0,4.0,4.0,0.0,0.0,3.0,0
+nba,401910219,2026-12-30T03:30Z,Houston Rockets,Los Angeles Lakers,4711272,Reed Sheppard,G,23.0,23.0,1.0,1.0,7.0,2.0,0.0,0.0,8.0,12.0,9.0,0.0,0.0,-11.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4592691,Jake LaRavia,F,18.0,15.0,4.0,1.0,2.0,1.0,0.0,3.0,6.0,8.0,4.0,1.0,1.0,8.0,1
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4433136,Walker Kessler,C,33.0,13.0,14.0,3.0,0.0,0.0,3.0,3.0,5.0,6.0,0.0,3.0,4.0,14.0,1
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,3907498,Matisse Thybulle,G,24.0,0.0,2.0,2.0,0.0,3.0,0.0,0.0,0.0,3.0,3.0,0.0,0.0,21.0,1
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,3945274,Luka Doncic,G,35.0,40.0,3.0,10.0,6.0,2.0,0.0,1.0,13.0,26.0,16.0,8.0,10.0,21.0,1
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4066457,Austin Reaves,G,35.0,19.0,2.0,7.0,1.0,0.0,0.0,1.0,7.0,15.0,3.0,4.0,4.0,16.0,1
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4278580,Sandro Mamukelashvili,F,20.0,8.0,5.0,2.0,0.0,0.0,0.0,2.0,4.0,7.0,3.0,0.0,1.0,-2.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4433137,Ziaire Williams,F,16.0,2.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,3.0,2.0,2.0,2.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,5060631,Adou Thiero,F,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,5105817,Carson Cooper,C,15.0,4.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,2.0,0.0,2.0,3.0,4.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4277811,Collin Sexton,G,8.0,6.0,0.0,3.0,0.0,1.0,1.0,2.0,3.0,3.0,0.0,0.0,0.0,4.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4397014,Quentin Grimes,G,30.0,21.0,6.0,3.0,7.0,0.0,0.0,4.0,7.0,8.0,7.0,0.0,0.0,11.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4683774,Bronny James,G,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,-3.0,0
+nba,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,4868423,Jaden Hardy,G,2.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,-3.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4395628,Zion Williamson,F,32.0,17.0,5.0,0.0,0.0,2.0,0.0,5.0,5.0,15.0,0.0,7.0,13.0,-27.0,1
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,3442,DeAndre Jordan,C,19.0,7.0,5.0,3.0,0.0,0.0,0.0,1.0,3.0,3.0,0.0,1.0,2.0,-11.0,1
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4437244,Jalen Green,G,28.0,19.0,2.0,1.0,2.0,0.0,0.0,0.0,7.0,14.0,5.0,3.0,3.0,-23.0,1
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4576086,Bryce McGowens,G,27.0,2.0,3.0,1.0,0.0,3.0,0.0,2.0,1.0,5.0,1.0,0.0,1.0,-15.0,1
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,5144091,Jeremiah Fears,G,30.0,8.0,3.0,3.0,0.0,1.0,1.0,3.0,4.0,10.0,2.0,0.0,1.0,-22.0,1
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4277813,Herbert Jones,F,17.0,1.0,1.0,2.0,0.0,1.0,0.0,1.0,0.0,6.0,1.0,1.0,2.0,-6.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4431675,Trendon Watford,F,20.0,2.0,5.0,1.0,0.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4997538,Karlo Matkovic,F,7.0,2.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,2.0,1.0,0.0,0.0,2.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4869780,Derik Queen,C,21.0,15.0,10.0,6.0,0.0,3.0,0.0,4.0,5.0,7.0,0.0,5.0,7.0,-4.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,5061589,Yves Missi,C,7.0,2.0,3.0,1.0,0.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,2.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,3907823,Terance Mann,G,7.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,2.0,0
+nba,401910220,2026-12-31T00:00Z,New Orleans Pelicans,Detroit Pistons,4683634,Bennedict Mathurin,G,25.0,20.0,3.0,1.0,2.0,1.0,0.0,0.0,4.0,9.0,5.0,10.0,13.0,12.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,3157465,Duncan Robinson,F,26.0,11.0,1.0,0.0,3.0,0.0,3.0,2.0,4.0,9.0,7.0,0.0,0.0,22.0,1
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4433621,Jalen Duren,C,16.0,12.0,11.0,1.0,0.0,1.0,0.0,1.0,3.0,7.0,1.0,6.0,9.0,9.0,1
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4395702,Isaiah Joe,G,31.0,20.0,4.0,4.0,1.0,4.0,0.0,2.0,5.0,11.0,5.0,9.0,9.0,20.0,1
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4684742,Ausar Thompson,G,23.0,10.0,6.0,5.0,0.0,1.0,3.0,2.0,4.0,7.0,0.0,2.0,2.0,18.0,1
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,5107199,Daniss Jenkins,G,33.0,15.0,4.0,7.0,3.0,0.0,0.0,1.0,5.0,12.0,8.0,2.0,2.0,26.0,1
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4278562,Paul Reed,F,22.0,2.0,5.0,2.0,0.0,2.0,3.0,1.0,1.0,5.0,1.0,0.0,0.0,12.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4397882,Tolu Smith,F,10.0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,-3.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4683771,Ronald Holland II,F,24.0,11.0,6.0,0.0,1.0,1.0,1.0,3.0,4.0,9.0,2.0,2.0,2.0,-1.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,2596112,Javonte Green,G,7.0,6.0,0.0,0.0,2.0,0.0,0.0,0.0,2.0,4.0,3.0,0.0,0.0,-13.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4066372,Kevin Huerter,G,24.0,12.0,0.0,2.0,2.0,2.0,0.0,2.0,5.0,6.0,3.0,0.0,0.0,8.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,4700852,Chaz Lanier,G,6.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,3.0,3.0,0.0,0.0,-3.0,0
+nba,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,5258459,Ebuka Okorie,G,17.0,12.0,0.0,5.0,2.0,0.0,0.0,1.0,4.0,7.0,3.0,2.0,2.0,-5.0,0
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,5142718,AJ Dybantsa,F,32.0,19.0,7.0,2.0,0.0,0.0,0.0,3.0,5.0,14.0,2.0,9.0,12.0,-12.0,1
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,5160992,Alex Sarr,C,32.0,24.0,4.0,1.0,2.0,0.0,2.0,1.0,10.0,13.0,3.0,2.0,2.0,2.0,1
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,4277905,Trae Young,G,32.0,17.0,1.0,9.0,2.0,1.0,0.0,3.0,4.0,11.0,8.0,7.0,8.0,-18.0,1
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,5104155,Bilal Coulibaly,G,30.0,9.0,2.0,1.0,1.0,0.0,1.0,0.0,4.0,6.0,3.0,0.0,1.0,1.0,1
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,5238230,Tre Johnson,G,28.0,12.0,3.0,5.0,2.0,2.0,0.0,2.0,4.0,12.0,7.0,2.0,2.0,-1.0,1
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,2581184,Anthony Gill,F,1.0,3.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,0
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,5106708,John Ukomadu,F,26.0,6.0,2.0,2.0,1.0,2.0,1.0,0.0,2.0,7.0,4.0,1.0,2.0,-13.0,0
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,4278129,Deandre Ayton,C,12.0,0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-10.0,0
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,4432819,Tre Mann,G,22.0,6.0,5.0,2.0,1.0,1.0,0.0,1.0,2.0,7.0,3.0,1.0,2.0,-15.0,0
+nba,401910221,2026-12-31T00:30Z,Washington Wizards,Toronto Raptors,4845374,Bub Carrington,G,24.0,4.0,1.0,3.0,0.0,2.0,1.0,3.0,1.0,1.0,0.0,2.0,2.0,0.0,0
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4395625,RJ Barrett,F,36.0,35.0,5.0,6.0,2.0,0.0,0.0,3.0,12.0,20.0,7.0,9.0,13.0,18.0,1
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,5093267,Collin Murray-Boyles,F,31.0,16.0,7.0,5.0,1.0,0.0,1.0,3.0,5.0,10.0,1.0,5.0,6.0,8.0,1
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,3134908,Jakob Poeltl,C,31.0,19.0,9.0,2.0,0.0,1.0,0.0,0.0,9.0,14.0,0.0,1.0,3.0,-12.0,1
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4432241,Jamal Shead,G,34.0,17.0,5.0,10.0,1.0,0.0,0.0,3.0,7.0,14.0,4.0,2.0,2.0,-1.0,1
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4684272,Ja'Kobe Walter,G,37.0,9.0,4.0,1.0,1.0,3.0,0.0,2.0,3.0,10.0,7.0,2.0,3.0,3.0,1
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4431893,Jamison Battle,F,14.0,8.0,5.0,1.0,2.0,1.0,0.0,0.0,3.0,6.0,4.0,0.0,0.0,10.0,0
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,5149115,Allen Graves,F,25.0,5.0,2.0,1.0,1.0,0.0,2.0,0.0,1.0,2.0,2.0,2.0,2.0,19.0,0
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4432586,Nate Bittle,C,8.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,0.0,0.0,11.0,0
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4432737,Jaden Bradley,G,14.0,4.0,3.0,2.0,0.0,1.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,14.0,0
+nba,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,4702656,Alijah Martin,G,10.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,-5.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4251,Paul George,F,33.0,25.0,5.0,3.0,4.0,2.0,0.0,3.0,9.0,15.0,7.0,3.0,3.0,19.0,1
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4065648,Jayson Tatum,F,35.0,24.0,6.0,10.0,2.0,1.0,1.0,4.0,6.0,14.0,8.0,10.0,13.0,1.0,1
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4397424,Neemias Queta,C,20.0,11.0,5.0,0.0,1.0,1.0,2.0,0.0,3.0,9.0,1.0,4.0,4.0,-10.0,1
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,3078576,Derrick White,G,28.0,5.0,3.0,2.0,1.0,1.0,1.0,1.0,2.0,12.0,8.0,0.0,0.0,-7.0,1
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4683689,Jordan Walsh,G,7.0,2.0,4.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,-8.0,1
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4065804,Sam Hauser,F,18.0,6.0,3.0,0.0,2.0,1.0,0.0,1.0,2.0,7.0,6.0,0.0,0.0,12.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,5142621,Chris Cenac Jr.,F,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,-3.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4277951,Luka Garza,C,5.0,3.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,2.0,7.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4351852,Mitchell Robinson,C,19.0,2.0,7.0,1.0,0.0,2.0,0.0,2.0,1.0,1.0,0.0,0.0,0.0,18.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4066354,Payton Pritchard,G,35.0,27.0,5.0,3.0,5.0,1.0,0.0,2.0,10.0,19.0,12.0,2.0,2.0,19.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4397251,Ron Harper Jr.,G,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,4593841,Baylor Scheierman,G,26.0,5.0,8.0,0.0,1.0,0.0,0.0,0.0,2.0,5.0,3.0,0.0,0.0,17.0,0
+nba,401910222,2026-12-31T01:00Z,Boston Celtics,Chicago Bulls,5175647,Hugo Gonzalez,G,9.0,5.0,2.0,0.0,1.0,1.0,0.0,0.0,2.0,2.0,1.0,0.0,0.0,10.0,0
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4432822,Isaac Okoro,F,17.0,8.0,4.0,1.0,2.0,0.0,0.0,0.0,3.0,5.0,3.0,0.0,0.0,-1.0,1
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4711294,Matas Buzelis,F,29.0,16.0,7.0,1.0,3.0,0.0,0.0,1.0,5.0,13.0,9.0,3.0,3.0,2.0,1
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4278067,Nic Claxton,C,28.0,7.0,12.0,3.0,0.0,0.0,0.0,0.0,2.0,4.0,0.0,3.0,3.0,7.0,1
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,2595516,Norman Powell,G,29.0,17.0,0.0,0.0,3.0,3.0,0.0,3.0,5.0,12.0,5.0,4.0,4.0,-6.0,1
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4871145,Josh Giddey,G,20.0,8.0,5.0,6.0,1.0,0.0,1.0,2.0,2.0,10.0,5.0,3.0,3.0,-5.0,1
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4066650,Zach Collins,F,8.0,2.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,4.0,2.0,0.0,0.0,-14.0,0
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4431687,Patrick Williams,F,19.0,5.0,2.0,1.0,1.0,0.0,1.0,0.0,2.0,3.0,2.0,0.0,0.0,-1.0,0
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,5095151,Caleb Wilson,F,22.0,3.0,5.0,1.0,0.0,0.0,0.0,3.0,1.0,11.0,7.0,1.0,2.0,-17.0,0
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,5242496,Noa Essengue,F,18.0,11.0,1.0,0.0,2.0,1.0,1.0,1.0,4.0,8.0,6.0,1.0,2.0,-24.0,0
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,2990984,Buddy Hield,G,22.0,10.0,6.0,1.0,2.0,2.0,0.0,0.0,3.0,11.0,9.0,2.0,2.0,-6.0,0
+nba,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,4395626,Tre Jones,G,28.0,13.0,3.0,5.0,0.0,1.0,0.0,3.0,3.0,8.0,1.0,7.0,8.0,-10.0,0
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,4870562,Dominick Barlow,F,29.0,5.0,3.0,4.0,0.0,0.0,1.0,1.0,2.0,4.0,0.0,1.0,1.0,-14.0,1
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,5105637,Adem Bona,C,19.0,2.0,6.0,0.0,0.0,1.0,1.0,0.0,1.0,4.0,0.0,0.0,0.0,10.0,1
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,3917376,Jaylen Brown,G,37.0,36.0,6.0,3.0,3.0,3.0,1.0,3.0,14.0,21.0,7.0,5.0,8.0,-1.0,1
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,4431678,Tyrese Maxey,G,38.0,34.0,5.0,8.0,1.0,2.0,1.0,3.0,12.0,23.0,8.0,9.0,11.0,11.0,1
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,5124612,VJ Edgecombe,G,28.0,8.0,4.0,2.0,0.0,1.0,1.0,2.0,2.0,4.0,1.0,4.0,4.0,2.0,1
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,3912848,Dean Wade,F,26.0,3.0,6.0,2.0,1.0,1.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,4.0,0
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,4432446,Jabari Walker,F,12.0,3.0,3.0,0.0,1.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,-7.0,0
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,2581018,Kentavious Caldwell-Pope,G,24.0,11.0,1.0,1.0,3.0,1.0,0.0,0.0,4.0,9.0,7.0,0.0,0.0,-12.0,0
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,4351851,Anfernee Simons,G,24.0,15.0,3.0,0.0,3.0,0.0,0.0,1.0,6.0,11.0,6.0,0.0,0.0,-17.0,0
+nba,401910223,2026-12-31T02:00Z,Philadelphia 76ers,Phoenix Suns,4873090,Labaron Philon Jr.,G,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,3.0,3.0,0.0,0.0,-6.0,0
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,4066383,Miles Bridges,F,40.0,33.0,6.0,6.0,6.0,1.0,0.0,2.0,11.0,14.0,8.0,5.0,6.0,17.0,1
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,4888725,Ryan Dunn,F,20.0,3.0,5.0,2.0,1.0,1.0,0.0,0.0,1.0,3.0,2.0,0.0,0.0,-6.0,1
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,5203685,Khaman Maluach,C,19.0,2.0,8.0,0.0,0.0,0.0,1.0,1.0,1.0,2.0,0.0,0.0,0.0,8.0,1
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,3136193,Devin Booker,G,38.0,36.0,1.0,6.0,5.0,1.0,0.0,7.0,11.0,20.0,9.0,9.0,11.0,-17.0,1
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,3907497,Dejounte Murray,G,21.0,9.0,1.0,3.0,1.0,0.0,0.0,0.0,2.0,9.0,3.0,4.0,4.0,-15.0,1
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,4431695,Drew Timme,F,9.0,5.0,2.0,1.0,1.0,0.0,0.0,0.0,2.0,3.0,1.0,0.0,0.0,6.0,0
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,4601023,Oso Ighodaro,F,13.0,4.0,6.0,0.0,0.0,1.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,-13.0,0
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,5105977,Rasheer Fleming,F,6.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,3913174,Luke Kennard,G,21.0,9.0,1.0,1.0,3.0,0.0,0.0,1.0,3.0,6.0,4.0,0.0,0.0,14.0,0
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,4278402,Jordan Goodwin,G,27.0,3.0,7.0,1.0,1.0,2.0,0.0,1.0,1.0,7.0,5.0,0.0,0.0,4.0,0
+nba,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,4278585,Collin Gillespie,G,27.0,19.0,2.0,4.0,3.0,1.0,0.0,2.0,6.0,14.0,8.0,4.0,4.0,21.0,0
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,3934719,OG Anunoby,F,40.0,25.0,8.0,2.0,3.0,1.0,2.0,3.0,10.0,17.0,8.0,2.0,2.0,1.0,1
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,3136195,Karl-Anthony Towns,C,37.0,20.0,13.0,8.0,1.0,1.0,1.0,2.0,6.0,8.0,1.0,7.0,7.0,6.0,1
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,3062679,Josh Hart,G,35.0,15.0,7.0,6.0,3.0,1.0,1.0,0.0,5.0,10.0,6.0,2.0,2.0,-4.0,1
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,3147657,Mikal Bridges,G,33.0,14.0,1.0,0.0,2.0,1.0,0.0,2.0,5.0,10.0,6.0,2.0,3.0,-5.0,1
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,3934672,Jalen Brunson,G,39.0,23.0,4.0,6.0,1.0,0.0,0.0,3.0,8.0,24.0,7.0,6.0,10.0,-6.0,1
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,5211983,Pacome Dadiet,F,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,4.0,0
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,4432808,James Wiseman,C,8.0,6.0,2.0,0.0,0.0,1.0,1.0,1.0,3.0,3.0,0.0,0.0,0.0,7.0,0
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,2528426,Jordan Clarkson,G,10.0,5.0,2.0,0.0,1.0,0.0,0.0,2.0,2.0,3.0,2.0,0.0,0.0,6.0,0
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,3914044,Landry Shamet,G,24.0,5.0,2.0,0.0,0.0,2.0,0.0,0.0,1.0,4.0,2.0,3.0,3.0,5.0,0
+nba,401910224,2026-12-31T02:00Z,New York Knicks,Utah Jazz,4277869,Jose Alvarado,G,13.0,2.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0,2.0,2.0,6.0,0
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4066336,Lauri Markkanen,F,35.0,24.0,8.0,1.0,5.0,2.0,0.0,3.0,7.0,16.0,11.0,5.0,5.0,12.0,1
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4277961,Jaren Jackson Jr.,F,20.0,8.0,4.0,2.0,0.0,1.0,0.0,1.0,4.0,11.0,3.0,0.0,2.0,-7.0,1
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,3133602,Svi Mykhailiuk,G,27.0,23.0,6.0,3.0,7.0,1.0,0.0,1.0,7.0,10.0,9.0,2.0,2.0,-8.0,1
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4433627,Keyonte George,G,37.0,19.0,4.0,11.0,2.0,1.0,0.0,5.0,3.0,12.0,8.0,11.0,11.0,3.0,1
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4873138,Ace Bailey,G,32.0,12.0,4.0,5.0,0.0,0.0,0.0,1.0,5.0,10.0,3.0,2.0,2.0,10.0,1
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,5105839,Brice Sensabaugh,F,22.0,14.0,4.0,1.0,3.0,0.0,0.0,1.0,4.0,14.0,11.0,3.0,3.0,5.0,0
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4277919,Mo Bamba,C,28.0,6.0,12.0,1.0,0.0,0.0,2.0,1.0,3.0,5.0,1.0,0.0,0.0,2.0,0
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4065663,Josh Okogie,G,16.0,0.0,0.0,0.0,0.0,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,-14.0,0
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4432174,Cam Thomas,G,12.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,5.0,2.0,1.0,2.0,-16.0,0
+nba,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,4683766,Isaiah Collier,G,12.0,0.0,1.0,3.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,2.0,-7.0,0
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,4432639,Jabari Smith Jr.,F,38.0,28.0,2.0,3.0,4.0,0.0,3.0,0.0,11.0,17.0,6.0,2.0,2.0,-5.0,1
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,4871144,Alperen Sengun,C,34.0,17.0,10.0,9.0,0.0,0.0,0.0,4.0,8.0,20.0,2.0,1.0,2.0,0.0,1
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,2990992,Marcus Smart,G,33.0,10.0,3.0,2.0,2.0,3.0,1.0,1.0,3.0,12.0,11.0,2.0,2.0,0.0,1
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,4684740,Amen Thompson,G,38.0,15.0,7.0,5.0,0.0,1.0,0.0,0.0,5.0,9.0,2.0,5.0,8.0,-5.0,1
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,4711272,Reed Sheppard,G,31.0,15.0,2.0,5.0,3.0,4.0,2.0,3.0,5.0,10.0,6.0,2.0,2.0,-1.0,1
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,3136777,Jae'Sean Tate,F,13.0,2.0,6.0,1.0,0.0,1.0,0.0,1.0,0.0,2.0,1.0,2.0,6.0,3.0,0
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,4592857,Isaiah Crawford,F,21.0,3.0,3.0,1.0,1.0,1.0,1.0,0.0,1.0,5.0,4.0,0.0,0.0,-2.0,0
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,3102529,Clint Capela,C,12.0,4.0,11.0,0.0,0.0,0.0,0.0,1.0,2.0,7.0,0.0,0.0,0.0,1.0,0
+nba,401910225,2026-12-31T03:00Z,Houston Rockets,Golden State Warriors,3037789,Bogdan Bogdanovic,G,21.0,11.0,2.0,2.0,1.0,1.0,0.0,0.0,3.0,11.0,6.0,4.0,5.0,4.0,0
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4897449,Malevy Leons,F,26.0,4.0,8.0,2.0,0.0,0.0,0.0,2.0,2.0,7.0,1.0,0.0,0.0,1.0,1
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4997536,Gui Santos,F,27.0,16.0,5.0,3.0,2.0,0.0,0.0,2.0,5.0,9.0,4.0,4.0,4.0,-13.0,1
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,5175737,Yaxel Lendeborg,F,36.0,19.0,7.0,2.0,1.0,2.0,2.0,5.0,6.0,11.0,5.0,6.0,9.0,9.0,1
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4397886,Charles Bassey,C,29.0,8.0,11.0,2.0,0.0,0.0,1.0,0.0,4.0,10.0,0.0,0.0,0.0,-2.0,1
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4709138,Brandin Podziemski,G,34.0,26.0,4.0,2.0,6.0,1.0,0.0,0.0,10.0,21.0,11.0,0.0,0.0,5.0,1
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,2990969,Georges Niang,F,22.0,10.0,5.0,1.0,2.0,0.0,0.0,3.0,4.0,7.0,3.0,0.0,0.0,0.0,0
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,3213,Al Horford,C,19.0,2.0,6.0,3.0,0.0,2.0,0.0,2.0,1.0,7.0,6.0,0.0,0.0,3.0,0
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4397040,Brandon Williams,G,23.0,18.0,2.0,3.0,1.0,0.0,0.0,0.0,5.0,16.0,5.0,7.0,8.0,2.0,0
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4433149,LJ Cryer,G,13.0,3.0,2.0,4.0,0.0,1.0,0.0,0.0,0.0,3.0,3.0,3.0,3.0,0.0,0
+nba,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,4897262,Will Richard,G,12.0,0.0,1.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0
