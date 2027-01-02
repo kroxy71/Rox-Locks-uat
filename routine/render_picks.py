@@ -343,17 +343,26 @@ def cards(d, outdir, repo):
         ver = d.get('version') or ''
         if secs or lists:
             files += ourcard.draw_paged(outdir, 'card_kc', 'KINGCAP', 'PICKS' + ((' \u00b7 ' + ver.upper()) if ver else ''), d['date'], secs, lists, [])
-    picks, values, recs = ourcard.build(repo, d['date'])
-    secs = ourcard.our_sections(picks)
+    now = datetime.datetime.now(datetime.timezone.utc)      # Jan 2 2027 (Keith): games already started are left out
+    if d.get('as_of'):                                       # tests only
+        now = datetime.datetime.fromisoformat(d['as_of'])
+    only = {str(x) for x in d['early_games']} if d.get('early_games') else None
+    picks, values, recs = ourcard.build(repo, d['date'], only=only, now=now)
+    trial, trec = ourcard.build_trial(repo, d['date'], only, now)      # NFL + college, marked ON TRIAL
+    if trial and trec:
+        recs = recs + [trec]
+    secs = ourcard.our_sections(picks) + ourcard.our_sections(trial)
+    if only:        # the soonest game first
+        secs.sort(key=lambda s: min((r.get('start') or '~' for r in s['rows']), default='~'))
     try:                                       # Jan 1 2027 (Keith): the pre-game sim line for each game we have picks on
-        sm = ourcard.sim_section(repo, d['date'], picks)
+        sm = ourcard.sim_section(repo, d['date'], picks, 12 if only else 8, only, now)
         if sm:
             secs.append(sm)
     except Exception as e:  # pragma: no cover
         print('sims skipped:', e)
-    pls = ourcard.make_parlays(picks)          # Dec 31 (Keith): two $20 parlays from our picks, saved for the next morning's grading
+    pls = [] if only else ourcard.make_parlays(picks)          # Dec 31 (Keith): two $20 parlays from our picks, saved for the next morning's grading
     try:                                       # and the YOLO: our picks + KingCap's + the cappers', 6+ legs, +300 or more
-        yo = ourcard.make_yolo(d['date'], picks, [] if d.get('ours_only') else d.get('picks', []),
+        yo = None if only else ourcard.make_yolo(d['date'], picks, [] if d.get('ours_only') else d.get('picks', []),
                                ourcard.load(os.path.join(repo, 'data', 'cappers.json'), {}))
         if yo:
             pls.append(yo)
@@ -365,8 +374,8 @@ def cards(d, outdir, repo):
     with open(os.path.join(outdir, 'parlays.json'), 'w', encoding='utf-8') as f:
         json.dump({'date': d['date'], 'parlays': pls}, f, ensure_ascii=False)
     if secs:
-        files += ourcard.draw_paged(outdir, 'card_rl', 'ROX LOCKS', 'OUR PICKS', d['date'], secs, [], recs)
-    return files, (ourcard.text_section(d['date'], picks, values, recs) if picks else ''), len(picks)
+        files += ourcard.draw_paged(outdir, 'card_rl', 'ROX LOCKS', 'EARLY GAMES' if only else 'OUR PICKS', d['date'], secs, [], recs)
+    return files, (ourcard.text_section(d['date'], picks, [] if only else values, recs, trial, not only) if picks or trial else ''), len(picks) + len(trial)
 
 
 def main():
@@ -382,6 +391,9 @@ def main():
     if d.get('ours_only'):   # no KingCap stream today: our picks only (Keith, Dec 29); never published to the page
         d = dict(d, version='Our picks', picks=[], slips=[], parlays=[], leans=[], videos=[], no_slips_note=False)
     subject, html_out, full_text, web_text, kc = render(d, th, tt)
+    if d.get('early_games'):   # not "Rox Locks Picks": the runs search for those words to see whether the main email is out
+        dt = datetime.date.fromisoformat(d['date'])
+        subject = d.get('subject_prefix', '') + 'Rox Locks Early Games for %s%d, %d' % (dt.strftime('%A, %b '), dt.day, dt.year)
     os.makedirs(outdir, exist_ok=True)
     for f in os.listdir(outdir):   # old cards from an earlier render
         if f.startswith('card_') and f.endswith(('.png', '.gif')):
@@ -389,7 +401,9 @@ def main():
     w = lambda n, s: open(os.path.join(outdir, n), 'w', encoding='utf-8', newline='\n').write(s)
     files, our_txt, n_ours = cards(d, outdir, repo)
     if d.get('ours_only'):
-        full_text = SITE_LINK_TEXT + '\n\n' + (our_txt or 'No picks of ours today.')
+        full_text = SITE_LINK_TEXT + '\n\n' + (our_txt or ('No pick passed our rules for these games; the simulations are in the picture.' if d.get('early_games') else 'No picks of ours today.'))
+        if d.get('early_games'):
+            full_text += '\nEARLYGAMES: ' + ','.join(str(x) for x in d['early_games'])
     elif our_txt:   # ours go in the plain text too, before the KCDATA / Videos lines
         cut = full_text.find('\nKCDATA:') if '\nKCDATA:' in full_text else full_text.rfind('\n')
         full_text = full_text[:cut] + '\n\n' + our_txt + full_text[cut:]

@@ -122,12 +122,15 @@ def cards(a, live, new, today, outdir):
     if a.mode == 'morning':
         repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         secs, w, l, u = ourcard.our_result_sections(repo, y)
+        tsecs, tw, tl, tu = ourcard.our_result_sections(repo, y, ourcard.ON_TRIAL)   # Jan 2 2027 (Keith): football, its own count
         pls = ourcard.saved_parlays(repo, y)       # Dec 31 (Keith): last night's two $20 parlays, won or lost
         ps = ourcard.parlay_section(pls, ourcard.parlay_results(repo, y, pls))
         if ps and any(r.get('state') for r in ps['rows']):
             secs.append(dict(ps, rows=[r for r in ps['rows'] if r.get('state')]))
+        for s in tsecs:
+            secs.append(dict(s, title='%s (trial, all football %d-%d, %+.1fu)' % (s['title'], tw, tl, tu)))
         if secs:
-            files += ourcard.draw_paged(outdir, 'card_rl_res', 'ROX LOCKS', 'RESULTS %d-%d' % (w, l), y, secs, [], ourcard.build(repo, today.isoformat())[2])
+            files += ourcard.draw_paged(outdir, 'card_rl_res', 'ROX LOCKS', 'RESULTS %d-%d' % (w, l), y, secs, [], ourcard.build(repo, today.isoformat())[2] + [x for x in [ourcard.build_trial(repo, y)[1]] if x and tsecs])
     return files
 
 

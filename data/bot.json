@@ -1,27 +1,27 @@
 {
  "version": 1,
  "start": 1000,
- "bankroll": 1341.44,
+ "bankroll": 1601.44,
  "at_risk": 50,
- "updated": "2027-01-01T23:03:45Z",
+ "updated": "2027-01-02T16:06:13Z",
  "record": {
-  "w": 98,
+  "w": 99,
   "l": 170,
   "p": 1
  },
  "public_record": {
   "w": 130,
-  "l": 64,
+  "l": 65,
   "p": 0
  },
- "public_bankroll": 776.2,
+ "public_bankroll": 751.2,
  "kingcap_record": {
   "w": 41,
   "l": 35,
   "p": 1
  },
  "kingcap_profit": -65.58,
- "note": "Only the longshot today: Mavericks ML +520, $50 at risk. The 6:00 PM ET deadline passed without KingCap's picks; the cappers' picks were read, but none was on the winner of an NBA game still to play. NBA: no single had enough edge at odds from -250 to +200, and only one favorite (Celtics) qualified as a parlay leg. NHL and college football: today's games had started or were about to, so no goal bet. NFL: no games today. No sport is cut back on closing prices. Nothing new to grade (graded this morning).",
+ "note": "Placed 1 bet, $50 at risk: only the long shot today. The 11:00 AM deadline passed without KingCap's picks (12 capper bets were in, none on a game side). No other bet qualified: NFL, college football and NBA had no moneyline with enough edge (best inside the odds limits: Mavericks +196, 0.2%); Louisiana Tech +400 (1.3%) was under the edge line and too long. NHL: Senators +120 had 3.0% edge, but the line moved away from them and no expert backs them. No parlay: only LSU was strong enough for a leg. No goal prop: the best edge was Matthew Tkachuk at 2.7% (4% needed); touchdown props stay paused. No public comparison bet, because the card has no moneyline bet. Grading was already done this morning.",
  "bets": [
   {
    "id": "2026-11-08-1",
@@ -16981,8 +16981,14 @@
      "book": "FanDuel",
      "model_p": 0.176,
      "implied_p": 0.1613,
-     "status": "pending",
-     "result": ""
+     "status": "won",
+     "result": "Mavericks 114-104",
+     "close": {
+      "odds": 530,
+      "line": null,
+      "book": "DraftKings"
+     },
+     "clv": "missed"
     }
    ],
    "odds": 520,
@@ -16993,6 +16999,44 @@
    "edge": 0.0147,
    "sources": "Market 15.6%, Kalshi 14.5%, Polymarket 15.5%, ESPN 21.9%, OddsShark 117-105 Houston; sharp money on Dallas (15% of bets, 52% of money); line moved from Houston -16.5 to -13.5. Kyrie Irving, P.J. Washington and Dereck Lively are out and Cooper Flagg is doubtful. FanDuel +520, DraftKings +510.",
    "why": "Best expected return of today's long shots (1.09 per dollar) because 52% of the money but only 15% of the bets are on Dallas; that signal is most of the edge, and the model still expects Dallas to lose about 5 times in 6.",
+   "status": "won",
+   "profit": 260.0,
+   "result": "Mavericks 114-104",
+   "clv": "missed"
+  },
+  {
+   "id": "2027-01-02-1",
+   "date": "2027-01-02",
+   "placed": "2027-01-02T16:06:02Z",
+   "cat": "longshot",
+   "title": "Ty Mueller anytime goal",
+   "call": "Going for it: Ty Mueller (Canucks) scores a goal (+1100) - $50 pays $600.00",
+   "legs": [
+    {
+     "sp": "NHL",
+     "kind": "atg",
+     "game": "Vancouver Canucks @ Utah Mammoth",
+     "start": "2027-01-03T03:00Z",
+     "sel": "Ty Mueller anytime goal",
+     "team": "Vancouver Canucks",
+     "opp": "Utah Mammoth",
+     "player": "Ty Mueller",
+     "odds": 1100,
+     "book": "FanDuel",
+     "model_p": 0.102,
+     "implied_p": 0.0833,
+     "status": "pending",
+     "result": ""
+    }
+   ],
+   "odds": 1100,
+   "book": "FanDuel",
+   "stake": 50,
+   "to_win": 550.0,
+   "model_p": 0.102,
+   "edge": 0.0187,
+   "sources": "Goal Test model 10.2% vs FanDuel +1100 (8.3%), DraftKings +1100; 0 goals on 15 shots in 18 games this season, about 16 minutes a night, no regular power-play time; RotoWire does not list him as hurt; no expert backs him. Next best: Ryan Winterton (Kraken) 13.7% at FanDuel +750, return 1.16 per dollar",
+   "why": "Highest expected return of today's long shots (1.22 per dollar), but he has no goals this season and the model expects him to miss about 9 times in 10.",
    "status": "pending",
    "profit": null,
    "result": ""
@@ -20310,9 +20354,9 @@
    "pct_bets": 85,
    "source": "ScoresAndOdds",
    "stake": 25,
-   "status": "pending",
-   "profit": null,
-   "result": ""
+   "status": "lost",
+   "profit": -25,
+   "result": "Rockets 104-114"
   }
  ],
  "days": [
@@ -21852,9 +21896,38 @@
    },
    "bankroll": 1341.44,
    "public_bankroll": 776.2
+  },
+  {
+   "date": "2027-01-01",
+   "bot": {
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "profit": 260.0
+   },
+   "public": {
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "profit": -25
+   },
+   "kingcap": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "smart": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "profit": 0
+   },
+   "bankroll": 1601.44,
+   "public_bankroll": 751.2
   }
  ],
- "graded_at": "2027-01-01T16:01:30Z",
+ "graded_at": "2027-01-02T15:01:12Z",
  "smart_record": {
   "w": 8,
   "l": 24,

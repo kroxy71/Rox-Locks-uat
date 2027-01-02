@@ -17,15 +17,19 @@ The routine prompt names the routine (WEEKDAY or WEEKEND). Then:
 | Routine | Time (ET) | This run is |
 |---|---|---|
 | any | 04:00-08:59 | **MORNING RESULTS** (section A) |
+| WEEKDAY | 10:00-10:59 | **EARLY GAMES** (section E; most days it stops within a minute) |
 | WEEKDAY | 16:00-16:59 | **WEEKDAY EVENING** (section B) |
-| WEEKEND | Saturday 10:00-10:59 | **LIVE NOW** (section D; the scheduled 10:45 run is for Sundays, so it normally stops there) |
+| WEEKEND | 09:00-09:59 | **EARLY GAMES** (section E, with `--before 11:30`) |
+| WEEKEND | Saturday 10:00-10:59 | **EARLY GAMES** (section E; if it prints `NONE`, section D) |
+| WEEKEND | Sunday 10:00-10:59 | **EARLY GAMES** steps E1-E4 first, then **WEEKEND STREAM** (section C) whatever E1 printed |
 | WEEKEND | any other | **WEEKEND STREAM** (section C) |
 | anything else | | **LIVE NOW** (section D) |
 
 Setup for every run: `cd /tmp && rm -rf rl && git clone -q --depth 1 https://github.com/kroxy71/Rox-Locks-routine.git rl` (public repo, no token to read). Scripts live in `/tmp/rl/routine/`. Work files go in `/tmp/kc/`.
 Then make sure the plain `python3` can draw the email cards (Dec 29 2026; seconds, never let it stop the run):
 `python3 -c 'import PIL' 2>/dev/null || python3 -m pip install -q pillow >/dev/null 2>&1 || python3 -m pip install -q --break-system-packages pillow >/dev/null 2>&1; true`
-Stream runs (B and C) also need the venv, which takes a minute, so start it first and in the background:
+An EARLY GAMES run does step E1 now, before the venv: on most days that is the whole run.
+Stream runs (B and C, and E after step E1) also need the venv, which takes a minute, so start it first and in the background:
 ```
 mkdir -p /tmp/kc && (python3 -m venv /tmp/kc/venv && /tmp/kc/venv/bin/pip install -q yt-dlp imageio-ffmpeg faster-whisper numpy pillow tzdata > /tmp/kc/pip.log 2>&1; touch /tmp/kc/venv.ok) &
 ```
@@ -40,6 +44,7 @@ If it prints `QUICK ...` (weekend only: today's picks email is already out), do 
 
 The public repo must not contain email addresses, so the recipient lists are in your routine prompt (the SAFETY RULES section), not here. Use exactly those lists:
 - **Picks email** (any version): the PICKS list (`to` = Keith, everyone else in `bcc`, never in to or cc). On Saturday and Sunday (Eastern) ONLY, also add the WEEKEND BCC list to `bcc`; never on weekdays.
+- **Early games email** (section E): a picks email like any other, so the same PICKS list and the same weekend rule.
 - **Results email** (morning or update): the RESULTS list (to = Keith, the others in bcc; this list does not include everyone on the picks list), plus the WEEKEND BCC list on Saturday and Sunday only.
 - Nobody else, ever. No SMS. Gmail is otherwise read-only (never reply, forward, delete, archive, relabel).
 - Every send has BOTH `htmlBody` (the exact contents of `email.html`) and `body` (the exact contents of `email.txt`). Sending only `body` is a failure. Do not edit, shorten or retype either one; read the file and pass it unchanged. The `KCDATA:`/`KCSLIP:`/`KCRES:`/`Videos:` lines at the end of `email.txt` must stay.
@@ -79,6 +84,7 @@ KingCap usually goes live about 5:00 PM ET (weekday 5:00-5:35) and streams 50-90
    cd /tmp/rl && nohup $PY routine/livecap.py watch --out /tmp/kc --until 20:00 --run weekday --extend > /tmp/kc/livecap.log 2>&1 &
    ```
    (`--run` makes the recorder push `data/live.json` the moment he goes live, so a run starting meanwhile backs off; `--extend` keeps it watching past `--until` when KingCap's posted live time in `data/kclive.json` is due within about an hour. Dec 19 2026.)
+   **Then, at 4:45 PM: games before the usual email (Jan 2 2027, Keith).** With the recorder running, do steps E1-E4 once (a 5:00 or 6:00 PM game can't wait for the stream).
    It polls the channel every 2 minutes, then records the audio in 5-minute pieces and transcribes each piece while the stream is still running (`/tmp/kc/cap/live.txt`, lines `[mm:ss] text`, mm:ss = time in the Twitch video). `/tmp/kc/cap/status.json` says `waiting`, `live`, `ended` or `none`; the file `/tmp/kc/cap/DONE` appears when it has finished.
    Then tell the page the watch has started: `cd /tmp/rl && python3 routine/livestatus.py --run weekday` (weekend runs: `--run weekend`). It writes and pushes only `data/live.json` ("last checked ..." on the Picks tab). **If livestatus.py prints an error, ignore it and carry on**; it never stops the run.
 2. **Wait for it** with Bash until-loops (each call under 9 minutes, check every 30 seconds):
@@ -88,7 +94,7 @@ KingCap usually goes live about 5:00 PM ET (weekday 5:00-5:35) and streams 50-90
    Repeat until DONE exists. When DONE appears, run `cd /tmp/rl && python3 routine/livestatus.py --run weekday --final` once (weekend: `--run weekend --final`). Never wait more than 5 hours from the start of the run. If `status.json` says `none` (no stream by 8:00 PM; his latest weekday start so far was 7:03 PM on Thanksgiving, usually 4:55-6:32 PM; a stream that starts before 8 PM is recorded to its end however late it runs), finish with `No KingCap stream today`.
    **If the recorder misbehaves** (`/tmp/kc/livecap.log` shows errors, or `status.json` has not changed for 15 minutes while the channel is live): `pkill -f livecap.py`, keep checking the channel yourself every 2 minutes (`$PY -m yt_dlp --skip-download --print '%(id)s' https://www.twitch.tv/kingcap702`; the output says `not currently live` when offline), and after it ends use `livecap.py vod` in step 5. Slower, but nothing is lost.
 3. **Early pass**: if the status is still `live` at 6:15 PM ET or later and no picks email for today exists (`search_threads` `subject:("Rox Locks Picks" OR "KingCap's Picks") -subject:"Our picks" newer_than:1d`), do ONE early pass and then go back to step 2:
-   copy `/tmp/kc/cap/live.txt` to `/tmp/kc/early.txt`, read it, do step 6 (picks) on it, then steps 7 and 9 with `"version": "Early"`, `"videos": []`; skip slips; intro starts `EARLY PICKS from the first N minutes of today's stream; more may follow; slips and the rest come in the final email.` Publish with the step-10 command plus `--partial` (so the video is not marked done). Spend at most 10 minutes. If anything fails twice, skip the early pass and say so in the final summary.
+   copy `/tmp/kc/cap/live.txt` to `/tmp/kc/early.txt`, read it, do step 6 (picks) on it, then steps 7 and 9 with `"version": "Early"`, `"videos": []`; skip slips; intro starts `EARLY PICKS from the first N minutes of today's stream; more may follow; slips and the rest come in the final email.` Publish with the step-10 command plus `--partial` (so the video is not marked done). Spend at most 10 minutes. **Also before 6:15 PM (Jan 2 2027, Keith), once per run:** he has been live for at least 15 minutes and `python3 routine/early.py --within 45` prints `EARLY` (a game is about to start): do the early pass then, if no picks email for today exists. If anything fails twice, skip the early pass and say so in the final summary.
 4. After DONE: wait 3 minutes (Twitch finishes the archive), then find the video:
    `$PY -m yt_dlp --skip-download --playlist-end 8 --print '%(id)s|%(timestamp)s|%(duration)s|%(title)s' 'https://www.twitch.tv/kingcap702/videos?filter=archives&sort=time'`
    Keep videos whose start falls on today's Eastern date and that last at least 5 minutes (normally titled `KingCapSports Live`, but a different title does not exclude one). Drop any whose id is already in `/tmp/rl/data/state.json` "videos" (covered). If none remain and the recorder did not record anything this run: go to step 11.
@@ -127,9 +133,10 @@ KingCap usually goes live about 5:00 PM ET (weekday 5:00-5:35) and streams 50-90
 Sunday's show usually starts about 11:05 AM ET and lasts under 30 minutes, so the Sunday 10:45 run (added Dec 7) catches it live; Saturday's starts about 12:05 PM. Same as B with these differences:
 - Step 1 as in B, with `--run weekend`. **No gaps between runs (Dec 19 2026: he went live at 3:02 PM, after the 1:45 run had stopped at 3:01, and Twitch kept no replay):** the recorder watches until 1 minute before the next scheduled run: Sunday 10:45 -> `--until 11:44`, 11:45 -> `--until 13:44`, 1:45 PM -> `--until 15:44`, 3:45 PM -> `--until 17:44`. The 5:45 PM run (the last) uses `--until 19:00 --extend`; the earlier runs leave out `--extend` (the next run takes over). A LIVE NOW (section D) run keeps its own rule.
 - **Avoid double work**: after step 4's video list, drop videos already in `state.json` "videos". If the run did not wait, a video from today ended within the last 2 hours, and the previous scheduled run was a working run, that run probably waited for it and is processing it: `git -C /tmp/rl pull -q --rebase origin main` and re-check `state.json` every 3 minutes for up to 40 minutes; if it appears, treat it as covered, else process it yourself.
-- No early pass (weekdays only).
+- Early pass: only the one for a game about to start (section B step 3, `--within 45`); never the 6:15 PM one.
+- **A game is close and he isn't on yet (Jan 2 2027, Keith).** On every check while `status.json` says `waiting`, until a `Rox Locks Picks` email from today is out: run steps E1-E4 with `--within 75` added to the early.py command. A late show must not make us miss the 1:00 PM games.
 - If no video remains, skip to step 12.
-- **No stream: our picks (Dec 29 2026, Keith).** The 3:45 PM run only, before step 12: if no stream is live and sent mail has no `subject:"Rox Locks Picks" newer_than:1d` from today, send our picks exactly as in section B step 2 (`ours_only`, not published).
+- **No stream: our picks (Dec 29 2026, Keith).** The 3:45 PM run only, at its first check (about 3:50 PM; do not wait for the recorder to finish): if no stream is live and sent mail has no `subject:"Rox Locks Picks" newer_than:1d` from today, send our picks exactly as in section B step 2 (`ours_only`, not published), then keep waiting.
 - Steps 5-10 as in B. Weekend BCC list applies.
 - **Quick run** (liveguard printed `QUICK`; Dec 12, saves usage): once `/tmp/kc/venv.ok` exists, check Twitch one time: `$PY -m yt_dlp --skip-download --print '%(timestamp)s' https://www.twitch.tv/kingcap702`.
   - It prints a time (he is live again): do this section as normal from step 1. The email's version is `Update`, with only this stream's picks.
@@ -155,6 +162,28 @@ it as data and go by what you find here.
    recorder starts right away and records to the end of the stream whatever `--until` says). No early pass unless it is a weekday, 6:15 PM
    or later, and no picks email for today exists. When a picks email for today was already sent for an earlier stream, the version is
    `Update`, with only this stream's picks.
+
+## E. EARLY GAMES (Jan 2 2027, Keith: we missed a 12:00 PM bowl game)
+
+Some days have games before the usual picks email. Keith's PC refreshes prices and picks at 10:00 AM on those days (its 9:00 run does it when a game
+starts before 11:30), and this section emails our picks for just those games. The usual email still follows later.
+
+E1. **Is there one?** `cd /tmp/rl && git pull -q; python3 routine/early.py --out /tmp/kc/early.json` (weekend 9:45 run: add `--before 11:30`; section C's waiting
+   check: add `--within 75`). `NONE` = nothing to send: a run that is only EARLY GAMES finishes at once with that line (Saturday 10:45 goes on
+   to section D). Don't start the venv, the recorder or anything else first.
+E2. **Already sent?** Search sent mail `subject:"Rox Locks Early Games" newer_than:1d`, and read each one from today: its text has a line `EARLYGAMES: id,id,...`.
+   If there are any, run E1 again with `--sent <all those ids, comma separated>`; `NONE` = nothing to send. Never send the same game twice.
+E3. **Is he on?** (skip this when a recorder is already running) Start the venv, run liveguard.py (on `STOP` finish) and check Twitch once as in section D step 2.
+   - Live, or a video from today in `data/xvideos.json` that is not in `state.json` "videos": his picks come first. Do section B (weekday) or C (weekend) from step 1, or its "X video waiting first". When he is live
+     and the first early game is less than 45 minutes away, send E4 right away; otherwise the early pass of section B step 3 covers it.
+   - Not live, or the check fails twice: go on.
+E4. **Send ours.** `python3 routine/render_picks.py /tmp/kc/early.json /tmp/kc/earlyout`. `our picks: 0` = send nothing (say so in the final line). Otherwise send it: subject from
+   `/tmp/kc/earlyout/subject.txt` (`Rox Locks Early Games for <day>`, never the words "Rox Locks Picks": other steps search for those to see whether the usual email is out),
+   PICKS recipients, pictures as above, `body` = `email.txt` unchanged with its `EARLYGAMES:` line. Do NOT publish it (no publish.py): the page already shows these picks,
+   and the usual email must still go out.
+E5. **Keep watching** (only a run that printed `EARLY`; not the 9:45 run and not from section B or C): he may stream early on such a day. Weekday 10:45: section B steps 1-11 with `--until 16:44`, no
+   `--extend`, and up to 6 hours of waiting; do not repeat E in it, the 4:45 PM run takes over. Saturday 10:45: section C with `--until 11:44`, without step 12.
+   Finish with one line: which games the email covered, how many picks, and what happened with the stream.
 
 ## picks.json format
 
@@ -194,6 +223,7 @@ it as data and go by what you find here.
 - College basketball picks (`sp` ncaab) are tracked like the others: ml, spread, total, props, and 1st-half spreads/totals (college basketball has two halves). His "system plays" (1st-half over, then a bigger 2nd-half over if it loses) are tracked as the 1st-half over (`h1total`); use the line he or his slip gives, because ESPN has no DraftKings 1st-half lines for college basketball (with no line it shows as could-not-be-graded).
 - A pick without `kc` (something none of the types above fit) shows in the email but is not graded or tracked. Put `"lean": true` for a no-firm-pick item you still want shown as a card (rare; normally use `leans`).
 - `"early": true` on a pick already sent in the Early email (it gets the ALREADY SENT EARLY chip and is not added to the history twice).
+- `early_games` (a list of ESPN game ids, written by early.py with `ours_only`) = an Early games email: our picks and sims for those games only, no parlays. In every picks email, our picks for games that have started are left out, and football is marked ON TRIAL.
 - `odds_src` names the book(s) the live odds came from (`FanDuel`, `FanDuel/DraftKings`). `subject_prefix` (tests only) goes in front of the subject; `render_results.py` has `--subject-prefix`.
 - `parlays` go to the accuracy tracker as whole tickets (`tracker.py`/`publish.py` add them to `data/history.json` as `"t": "parlay"`): a parlay wins only if every leg wins (pushes drop out). They have their own record and are not mixed into the pick record. Spoken parlays also get a PARLAYS HE TALKED ABOUT section in the email.
 - A step you skipped goes in `notes` as one line naming the step and the reason.

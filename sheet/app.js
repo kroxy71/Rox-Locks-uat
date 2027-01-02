@@ -1024,6 +1024,12 @@
   const BETN = { shots: (k) => k.need + '+ shots on goal', goal: () => 'Anytime goal', td: () => 'Anytime TD', rec: (k) => k.need + '+ receiving yards', rush: (k) => k.need + '+ rushing yards',
     pass: (k) => k.need + '+ passing yards', rr: (k) => k.need + '+ rush + rec yards', ml: (k) => k.team + ' to win', total: (k) => (k.side === 'over' ? 'Over ' : 'Under ') + k.line + ' points',
     pts: (k) => k.need + '+ points', reb: (k) => k.need + '+ rebounds', ast: (k) => k.need + '+ assists', threes: (k) => k.need + '+ threes made' };
+  // Jan 2 2027 (Keith): every pick shows its start time; older hockey picks get it from the saved games list
+  function startOf(sp, k) {
+    for (const n of ((topOf(sp) || {}).nights || [topOf(sp) || {}])) { const P = (n.picks || []).some((p) => p.pid === k.pid && p.kind === k.kind && p.need === k.need && p.odds === k.odds); if (!P) continue;
+      const g = (n.games || []).find((x) => String(x.id) === String(k.eid || k.gid) || (!k.eid && !k.gid && (x.home === k.team || x.away === k.team))); if (g) return g.start; }
+    return null;
+  }
   function pickLine(k, sp) {
     sp = sp || 'nhl';
     const pc = (v) => Math.round(100 * v) + '%', fr = (a) => a[0] + ' of ' + (a[1] === 5 || a[1] === 10 ? 'his last ' + a[1] : a[1]);
@@ -1033,7 +1039,7 @@
     const why = k.kind === 'goal' ? 'Our chance ' + pc(k.p) + ' vs the price\'s ' + pc(k.price) + (k.g10 ? '. ' + k.g10[0] + ' goals in his last ' + k.g10[1] : '') + (k.gt ? '. Goal Test pick' : '')
       : k.kind === 'shots' || !k.kind ? 'Our chance ' + pc(k.p) + ' vs the price\'s ' + pc(k.price) + ' (' + (k.xs || 0).toFixed(1) + ' expected shots). Hit it in ' + fr(k.r5) + ', ' + fr(k.r10) + (k.rs ? ', and ' + k.rs[0] + ' of ' + k.rs[1] + ' games this season' : '')
       : 'Our chance ' + pc(k.p) + ' vs the price\'s ' + pc(k.price) + '. ' + (k.kind === 'td' ? 'Scored' : 'Reached it') + ' in ' + fr(k.r5 || [0, 0]) + ', ' + fr(k.r10 || [0, 0]) + (k.rs ? ', and ' + k.rs[0] + ' of ' + k.rs[1] + ' games this season' : '') + (k.inj ? '. Listed ' + k.inj : '');
-    const when = sp !== 'nhl' && k.start ? ' \u00b7 ' + fmtTime.format(new Date(k.start)) : '';
+    const st0 = k.start || startOf(sp, k), when = st0 ? ' \u00b7 ' + fmtTime.format(new Date(st0)) : '';
     const id = k.kind + '|' + (k.pid || k.name), fresh = lv && LIVE[sp].fresh && Date.now() - (LIVE[sp].fresh[id] || 0) < 9000;
     return '<li class="pk' + (lv ? ' lv-' + lv.st : '') + (fresh ? ' justhit' : '') + '"><div class="pk-h"><b>' + esc(k.name) + '</b> <span class="pk-g">' + esc(k.team + (k.opp ? (k.home === false ? ' @ ' : ' v ') + k.opp : '')) + when + '</span></div><div class="pk-b"><span class="pk-bet">' + bet + '</span> <span class="pk-o">' + esc(k.odds) + '</span> <small>' + esc(BOOKN[k.book] || k.book || '') + '</small>' + (pay20(k.odds) ? ' <span class="pk-pay">$' + STAKE + ' pays ' + money(pay20(k.odds)) + '</span>' : '') + res + liveBadge(lv, k) + '</div><div class="pk-w">' + esc(why) + '.</div></li>';
   }
@@ -1051,7 +1057,7 @@
     const bet = k.kind === 'ml' ? esc(k.team) + ' to win' : (k.side === 'over' ? 'Over ' : 'Under ') + k.line + ' ' + unit;
     const res = k.hit == null ? (k.got != null ? ' <span class="count-pill">push</span>' : '') : ' <b class="' + (k.hit ? 'pos' : 'neg') + '">' + (k.hit ? '\u2705 ' : '\u274c ') + esc(k.kind === 'ml' ? k.got + ' final' : k.got + ' ' + unit) + '</b>';
     const why = 'Our chance ' + pc(k.p) + ' vs the price\'s ' + pc(k.price) + (k.kind === 'total' && k.tot ? ' (our total ' + k.tot.toFixed(1) + ' ' + unit + ')' : '');
-    return '<li class="pk"><div class="pk-h"><b>' + bet + '</b> <span class="pk-g">' + esc(g) + (k.day ? ' \u00b7 ' + esc(fmtShort.format(new Date(k.day + 'T12:00:00Z'))) : '') + '</span></div><div class="pk-b"><span class="pk-o">' + esc(k.odds) + '</span> <small>' + esc(BOOKN[k.book] || k.book || '') + '</small>' + res + '</div><div class="pk-w">' + why + '</div></li>';
+    return '<li class="pk"><div class="pk-h"><b>' + bet + '</b> <span class="pk-g">' + esc(g) + (k.start ? ' \u00b7 ' + esc(fmtTime.format(new Date(k.start))) : '') + (k.day ? ' \u00b7 ' + esc(fmtShort.format(new Date(k.day + 'T12:00:00Z'))) : '') + '</span></div><div class="pk-b"><span class="pk-o">' + esc(k.odds) + '</span> <small>' + esc(BOOKN[k.book] || k.book || '') + '</small>' + res + '</div><div class="pk-w">' + why + '</div></li>';
   }
   const gpRec = (L) => { const d = (a) => { a = parseInt(String(a).replace('\u2212', '-'), 10); return a > 0 ? 1 + a / 100 : 1 + 100 / -a; }, G = L.filter((k) => k.hit != null), w = G.filter((k) => k.hit).length; return { n: G.length, w, u: G.reduce((x, k) => x + (k.hit ? d(k.odds) - 1 : -1), 0) }; };
   const gpUnits = (u) => '<b class="' + (u >= 0 ? 'pos' : 'neg') + '">' + (u >= 0 ? '+' : '\u2212') + Math.abs(u).toFixed(2) + 'u</b>';
@@ -1059,7 +1065,7 @@
     sp = sp || 'nhl';
     const P = T.game_picks; if (!P) return '';
     const R = ((topOf(sp) || {}).record || {}).game_picks || [], u = GPU(sp);
-    return '<div class="plc gpc"><h4>' + (FBS(sp) ? '\ud83c\udfc8' : '\ud83c\udfd2') + ' Game picks <span class="ourpick">TRIAL</span> <span class="pc-s">moneylines and totals, their own record, not in the email</span></h4><div class="pcards">' + GPC(sp).map(([t, l, d]) => {
+    return '<div class="plc gpc"><h4>' + (FBS(sp) ? '\ud83c\udfc8' : '\ud83c\udfd2') + ' Game picks <span class="ourpick">TRIAL</span> <span class="pc-s">moneylines and totals, their own record' + (FBS(sp) ? ', marked ON TRIAL in the email' : ', not in the email') + '</span></h4><div class="pcards">' + GPC(sp).map(([t, l, d]) => {
       const G = P.filter((k) => k.tier === t), r = gpRec(R.filter((k) => k.tier === t));
       return '<div class="pc1 pc-' + t + '"><h4>' + l + '</h4><p class="pc-d">' + esc(d) + '</p>' + (G.length ? '<ul class="pks">' + G.map((k) => gameLine(k, u)).join('') + '</ul>' : '<p class="note">' + (t === 'lean' ? 'No prices yet.' : 'Nothing passes the rule today.') + '</p>') + (r.n ? '<p class="pc-r">So far: ' + r.w + '-' + (r.n - r.w) + ', ' + gpUnits(r.u) + '</p>' : '') + '</div>';
     }).join('') + '</div>' + (T.game_rules ? '<details class="note"><summary>How game picks work</summary>' + esc(T.game_rules) + ' Graded the next morning from the final scores (overtime' + (FBS(sp) ? '' : ' and shootouts') + ' count' + (FBS(sp) ? 's' : '') + ', a total landing on the line is a push).</details>' : '') + '</div>';
@@ -1252,16 +1258,17 @@
   }
   // Jan 1 2027 (Keith): the pre-game simulation on every Matchups card. Football: 10,000 runs of the game (score and each top player's yards
   // move together); hockey: every possible score from the goal model, with its chance
-  const SIMU = { pass: 'pass yds', rec: 'rec yds', rush: 'rush yds', rr: 'rush+rec yds' };
+  const SIMU = { pass: 'pass yds', rec: 'rec yds', rush: 'rush yds', rr: 'rush+rec yds', pts: 'pts', reb: 'reb', ast: 'ast' };
   function simBox(sp, g) {
     const s = sp === 'nhl' ? (g.gm || {}).sim : g.sim; if (!s || !s.story) return '';
     const pc = (v) => Math.round(100 * v) + '%';
     let more = '';
+    const nba = sp === 'nba';
     if (sp === 'nhl') more = (s.top || []).length ? '<p class="note">Likeliest final scores (' + esc(g.home) + ' first): ' + s.top.slice(0, 4).map((t) => t[0] + '-' + t[1] + ' ' + pc(t[2])).join(' \u00b7 ') + '. ' + (s.scorers || []).map((x) => esc(x.name) + ' scores ' + pc(x.p)).join(', ') + '</p>' : '';
-    else if ((s.players || []).length) more = '<table class="data mini"><thead><tr><th>Player</th><th class="n">Sim median</th><th class="n">Middle half</th><th class="n">TD</th></tr></thead><tbody>' +
-      s.players.map((x) => '<tr><td><b>' + esc(x.name) + '</b> <small>' + esc(x.team) + '</small></td><td class="n">' + x.med + ' <small>' + esc(SIMU[x.k] || '') + '</small></td><td class="n">' + x.lo + '\u2013' + x.hi + '</td><td class="n">' + (x.td != null ? pc(x.td) : '\u2013') + '</td></tr>').join('') + '</tbody></table>';
+    else if ((s.players || []).length) more = '<table class="data mini"><thead><tr><th>Player</th><th class="n">Sim median</th><th class="n">Middle half</th>' + (nba ? '' : '<th class="n">TD</th>') + '</tr></thead><tbody>' +
+      s.players.map((x) => '<tr><td><b>' + esc(x.name) + '</b> <small>' + esc(x.team) + '</small></td><td class="n">' + x.med + ' <small>' + esc(SIMU[x.k] || '') + '</small></td><td class="n">' + x.lo + '\u2013' + x.hi + '</td>' + (nba ? '' : '<td class="n">' + (x.td != null ? pc(x.td) : '\u2013') + '</td>') + '</tr>').join('') + '</tbody></table>';
     return '<details class="simb"><summary><span class="k">\ud83c\udfb2 Game sim</span> ' + esc(s.story) + '</summary>' + more +
-      '<p class="note">' + (sp === 'nhl' ? 'Every possible score from our goal model (scaled to the blended total), with overtime going 51% to the home team.' : 'The game played ' + (s.n || 10000).toLocaleString() + ' times from our game line. Each player\'s yards rise and fall with his team\'s simulated points. "Middle half" = half the runs landed in this range.') + ' A picture of what is likely, not a pick.</p></details>';
+      '<p class="note">' + (sp === 'nhl' ? 'Every possible score from our goal model (scaled to the blended total), with overtime going 51% to the home team.' : 'The game played ' + (s.n || 10000).toLocaleString() + ' times from our game line. Each player\'s ' + (nba ? 'points and assists' : 'yards') + ' rise and fall with his team\'s simulated points. "Middle half" = half the runs landed in this range.') + ' A picture of what is likely, not a pick.</p></details>';
   }
   function ourTile(g) {   // Dec 31 (Keith): our own model next to the market's numbers
     const m = g.gm; if (!m) return '';

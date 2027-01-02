@@ -29,7 +29,7 @@ except Exception:  # pragma: no cover
 SPORTS = ('nhl', 'nba')          # in the email; nfl / ncaaf join after they pass the season test
 ON_TRIAL = ('nfl', 'ncaaf')
 BOOK = {'draftkings': 'DraftKings', 'fanduel': 'FanDuel', 'betmgm': 'BetMGM', 'williamhill_us': 'Caesars', 'betrivers': 'BetRivers',
-        'fanatics': 'Fanatics', 'espnbet': 'ESPN BET', 'betonlineag': 'BetOnline', 'lowvig': 'LowVig', 'pinnacle': 'Pinnacle'}
+        'fanatics': 'Fanatics', 'espnbet': 'ESPN BET', 'espn': 'ESPN line', 'betonlineag': 'BetOnline', 'lowvig': 'LowVig', 'pinnacle': 'Pinnacle'}
 STAT = {'shots': 'shots on goal', 'pts': 'points', 'reb': 'rebounds', 'ast': 'assists', 'threes': 'made threes',
         'rush': 'rushing yards', 'rec': 'receiving yards', 'td': 'anytime TD', 'pass': 'passing yards', 'rr': 'rush + rec yards'}
 
@@ -109,7 +109,7 @@ def goal_list(repo, day):
         lg = (b.get('legs') or [{}])[0].get('spec') or {}
         p = b.get('p')
         out.append({'sp': 'nhl', 'kind': 'goal', 'tier': 'goal', 'name': name, 'team': lg.get('team', ''),
-                    'odds': b.get('last') or b.get('odds'), 'book': 'draftkings', 'p': p, 'res': b.get('res'), 'eid': b.get('eid'),
+                    'odds': b.get('last') or b.get('odds'), 'book': 'draftkings', 'p': p, 'res': b.get('res'), 'eid': b.get('eid'), 'start': b.get('start'),
                     'why': (b.get('note') or '').split(' Last 5: ')[-1].split(' \u00b7 ')[0] if 'Last 5:' in (b.get('note') or '') else ''})
     w = l = 0
     units = 0.0
@@ -123,7 +123,66 @@ def goal_list(repo, day):
     return out, (w, l, units)
 
 
-def build(repo, day, nhl_day=None):
+def _nights(repo, sp, day):
+    """that sport's saved lists for the day ({} when there are none)"""
+    d = load(os.path.join(repo, 'sheet', 'data', '%s_top10.json' % sp), {}) or {}
+    for n in [d] + (d.get('nights') or []):
+        if n.get('day') == day:
+            return n
+    return {}
+
+
+def game_index(repo, day):
+    """Jan 2 2027 (Keith): {(sport, game id): game} and {(sport, team): game} of the day, for the start time on every pick"""
+    out = {}
+    for sp in ('nfl', 'ncaaf', 'nba', 'nhl'):
+        for g in _nights(repo, sp, day).get('games') or []:
+            out[(sp, str(g.get('id')))] = out[(sp, g.get('home'))] = out[(sp, g.get('away'))] = g
+    return out
+
+
+def et_time(iso):
+    try:
+        t = datetime.datetime.fromisoformat(str(iso).replace('Z', '+00:00')).astimezone(ET)
+        return t.strftime('%I:%M %p').lstrip('0') + ' ET'
+    except ValueError:
+        return ''
+
+
+def timed(picks, idx, only=None, now=None):
+    """adds each pick's start time and game; only = keep these game ids; now = leave out games that have started"""
+    out = []
+    for p in picks:
+        g = idx.get((p['sp'], str(p.get('gid') or p.get('eid') or ''))) or idx.get((p['sp'], p.get('team'))) or {}
+        p = dict(p, start=p.get('start') or g.get('start'), gid=p.get('gid') or p.get('eid') or g.get('id'),
+                 game=('%s @ %s' % (g['away'], g['home'])) if g.get('home') else '')
+        if only is not None and str(p['gid']) not in only:
+            continue
+        if now and p['start'] and datetime.datetime.fromisoformat(p['start'].replace('Z', '+00:00')) <= now:
+            continue
+        out.append(p)
+    return out
+
+
+def build_trial(repo, day, only=None, now=None):
+    """Jan 2 2027 (Keith): football's picks go in the email marked ON TRIAL: the NFL and college cards plus the trial moneylines and
+    totals (not the leans). Kept apart from our picks: never in the parlays or in our record. Returns (picks, record line)"""
+    picks, n, w, u = [], 0, 0, 0.0
+    for sp in ON_TRIAL:
+        d = _nights(repo, sp, day)
+        L = (d.get('picks') or []) + [p for p in d.get('game_picks') or [] if p.get('tier') != 'lean']
+        picks += [dict(p, sp=sp, name=pname(p)) for p in L]
+        t = ((load(os.path.join(repo, 'sheet', 'data', '%s_top10.json' % sp), {}) or {}).get('record') or {}).get('tot') or {}
+        for k in ('pick', 'game_total', 'game_ml'):
+            n += t.get(k + '_n') or 0
+            w += t.get(k + '_hits') or 0
+            u += t.get(k + '_profit') or 0
+    picks = timed(picks, game_index(repo, day), only, now)
+    picks.sort(key=lambda p: (ON_TRIAL.index(p['sp']), p.get('start') or '', -(p.get('p') or 0)))
+    return picks, rec_line('Football trial', n, w, u)
+
+
+def build(repo, day, nhl_day=None, only=None, now=None):
     picks, recs = [], []
     for sp in SPORTS:
         d = load(os.path.join(repo, 'sheet', 'data', '%s_top10.json' % sp), {}) or {}
@@ -154,6 +213,7 @@ def build(repo, day, nhl_day=None):
         for f in sorted((v.get('flags') or []) + (v.get('props') or []), key=lambda f: -(f.get('edge') or 0))[:3]:
             values.append(f)
     order = {'likely': 0, 'threes': 1, 'goal': 1, 'td': 1, 'value': 2}
+    picks = timed(picks, game_index(repo, nhl_day or day), only, now)
     picks.sort(key=lambda p: (SPORTS.index(p['sp']) if p['sp'] in SPORTS else 9, order.get(p.get('tier'), 5), -(p.get('p') or 0)))
     return picks, values, [r for r in recs if r]
 
@@ -203,16 +263,17 @@ def html_section(day, picks, values, recs):
     return head + ''.join(rows) + val + foot
 
 
-def text_section(day, picks, values, recs):
+def text_section(day, picks, values, recs, trial=(), parlays=True):
     L = ['OUR PICKS (Rox Locks)']
-    for p in picks:
-        L.append('[%s] %s: %s %s (%s %s), our chance %s%s' % (
-            p['sp'].upper(), TIER.get(p.get('tier'), ''), p.get('name', ''), bet_text(p), odds_s(p.get('odds')),
-            BOOK.get(p.get('book'), p.get('book') or ''), '%d%%' % round(100 * p['p']) if p.get('p') else '?',
+    for p in list(picks) + list(trial):
+        when = ', '.join(x for x in (p.get('game'), et_time(p.get('start'))) if x)
+        L.append('[%s] %s: %s %s%s (%s %s), our chance %s%s' % (
+            p['sp'].upper(), 'ON TRIAL' if p['sp'] in ON_TRIAL else TIER.get(p.get('tier'), ''), p.get('name', ''), bet_text(p), (' [%s]' % when) if when else '', odds_s(p.get('odds')),
+            BOOK.get(p.get('book'), p.get('book') or ''), 'on trial' if p['sp'] in ON_TRIAL and p.get('kind') in ('ml', 'total') else '%d%%' % round(100 * p['p']) if p.get('p') else '?',
             ('; ' + (p.get('why') or reason(p))) if (p.get('why') or reason(p)) else ''))
-    if not picks:
+    if not picks and not trial:
         L.append('No picks of ours tonight: nothing passed our rules.')
-    for pl in make_parlays(picks):
+    for pl in make_parlays(picks) if parlays else []:
         L.append('Parlay (%s, %s, $%d pays %s): %s' % (pl['kind'], pl['odds'], pl['stake'], money(pl['pays']),
                  ' + '.join('%s %s' % (x['name'], x['bet']) for x in pl['legs'])))
     for f in values:
@@ -257,6 +318,8 @@ STYLE = os.environ.get('RL_CARD_STYLE', 'A')   # Dec 31: Keith chose A, the brig
 
 
 def sec_title(sp, tier, kinds=()):
+    if tier == 'trial':
+        return 'ON TRIAL'
     if sp == 'NBA' and tier == 'likely':
         ks = [NBA_STAT.get(k, str(k).upper()) for k in dict.fromkeys(kinds)] or ['POINTS']
         return ' & '.join(ks) if len(ks) <= 2 else 'POINTS, REBOUNDS & ASSISTS'
@@ -355,7 +418,7 @@ def our_sections(picks):
     out, kinds = {}, {}
     for p in picks:
         sp = p['sp'].upper()
-        key = (sp, p.get('tier') or '')
+        key = (sp, 'trial' if p['sp'] in ON_TRIAL else p.get('tier') or '')
         n1 = p.get('why') or reason(p)
         if p.get('kind') == 'goal' and n1:
             n1 = 'Last 5 games: ' + n1
@@ -369,19 +432,22 @@ def our_sections(picks):
         # Dec 31 (Keith): no "our chance vs the price" line any more; the chance is in the tag, the payout under the price
         opp = ((' @ ' if p.get('home') is False else ' vs ') + p['opp']) if p.get('opp') else ''
         pay = pay20(p.get('odds'))
-        out.setdefault(key, []).append({'label': (p.get('team', '') + opp).strip(), 'name': p.get('name', ''), 'bet': bet_text(p),
+        who = (p.get('team', '') + opp).strip() if p.get('opp') else p.get('game') or p.get('team', '')
+        out.setdefault(key, []).append({'label': ' \u00b7 '.join(x for x in (who, et_time(p.get('start'))) if x), 'name': p.get('name', ''), 'bet': bet_text(p),
                                         'team': p.get('team', ''), 'sub': '%s \u00b7 %s%s' % (bet_text(p), p.get('team', ''), opp),
                                         'notes': [x for x in (n1, n2) if x],
                                         'right': odds_s(p.get('odds')), 'rcol': GOOD,
                                         'rsub': ('$%d pays %s' % (STAKE, money(pay))) if pay else '', 'rsubcol': TEXT,
-                                        'tag': ('%d%% CHANCE' % round(100 * p['p'])) if p.get('p') else '', 'tagcol': ICE})
+                                        'start': p.get('start') or '',
+                                        # the trial moneyline / total chances are our raw model's and lost in the backtest: no big number on them
+                                        'tag': 'TRIAL' if p['sp'] in ON_TRIAL and p.get('kind') in ('ml', 'total') else ('%d%% CHANCE' % round(100 * p['p'])) if p.get('p') else '', 'tagcol': ICE})
         kinds.setdefault(key, []).append(p.get('kind'))
     keys = sorted(out, key=lambda k: (SP_ORDER.index(k[0]) if k[0] in SP_ORDER else 99, {'likely': 0, 'threes': 1, 'goal': 1, 'td': 1, 'value': 2}.get(k[1], 5)))
     return [{'sp': k[0], 'title': '%s - %s' % (SP_NAME.get(k[0], k[0]), sec_title(k[0], k[1], kinds[k])), 'rows': out[k]} for k in keys]
 
 
 # ---------- pre-game sims (Jan 1 2027, Keith): one line per game we have picks on ----------
-def sim_section(repo, day, picks, most=8):
+def sim_section(repo, day, picks, most=8, only=None, now=None):
     rows, seen = [], set()
     want = {(p.get('sp'), str(p.get('gid') or p.get('eid') or '')) for p in picks}
     for sp in SPORTS + ('nfl', 'ncaaf'):    # football's picks aren't in the email yet, but its game sims are (up to 4 a sport, soonest first)
@@ -393,12 +459,16 @@ def sim_section(repo, day, picks, most=8):
         for g in sorted(d.get('games') or [], key=lambda g: g.get('start') or ''):
             s_ = (g.get('gm') or {}).get('sim') if sp == 'nhl' else g.get('sim')
             gid = str(g.get('id') or g.get('gid') or '')
-            if not s_ or not s_.get('story') or (sp, gid) in seen or (not fb and (sp, gid) not in want) or (fb and (n_sp >= 4 or g.get('state') == 'post')):
+            if only is not None and s_ and s_.get('story') and gid in only:
+                pass        # an Early games email: the sim of every one of its games
+            elif only is not None or not s_ or not s_.get('story') or (sp, gid) in seen or (not fb and (sp, gid) not in want) or (fb and (n_sp >= 4 or g.get('state') == 'post')):
+                continue
+            if now and g.get('start') and datetime.datetime.fromisoformat(g['start'].replace('Z', '+00:00')) <= now:
                 continue
             n_sp += 1
             seen.add((sp, gid))
             bits = s_['story'].split(' \u00b7 ')
-            rows.append({'label': '%s \u00b7 %s @ %s' % (sp.upper(), g.get('away', ''), g.get('home', '')), 'name': bits[0], 'bet': '',
+            rows.append({'label': ' \u00b7 '.join(x for x in (sp.upper(), '%s @ %s' % (g.get('away', ''), g.get('home', '')), et_time(g.get('start'))) if x), 'name': bits[0], 'bet': '',
                          'sub': ' \u00b7 '.join(bits[1:3]), 'notes': [' \u00b7 '.join(bits[3:])] if len(bits) > 3 else [],
                          'right': '', 'rcol': TEXT, 'rsub': '', 'rsubcol': TEXT, 'tag': 'SIM', 'tagcol': ICE})
     rows = rows[:most]
@@ -754,16 +824,17 @@ def kc_result_sections(graded, kcpicks=None):
     return secs, sum(x['state'] == 'hit' for x in rows), sum(x['state'] == 'miss' for x in rows)
 
 
-def our_result_sections(repo, day):
+def our_result_sections(repo, day, sports=SPORTS):
     """our graded picks for one day: Sharp Sheet lists (hit / got) and our anytime goals (res)"""
     out, hits, miss, u, kinds = {}, 0, 0, 0.0, {}
-    for sp in SPORTS:
+    trial = sports == ON_TRIAL
+    for sp in sports:
         d = load(os.path.join(repo, 'sheet', 'data', '%s_top10.json' % sp), {}) or {}
         nights = (d.get('nights') or []) + ([d] if d.get('day') == day and not d.get('nights') else [])
         for n in nights:
             if n.get('day') != day:
                 continue
-            for p in n.get('picks') or []:
+            for p in (n.get('picks') or []) + ([k for k in n.get('game_picks') or [] if k.get('tier') != 'lean'] if trial else []):
                 if p.get('kind') == 'goal' or p.get('hit') is None:
                     continue
                 p = dict(p, name=pname(p))
@@ -781,10 +852,10 @@ def our_result_sections(repo, day):
                        'sub': '%s \u00b7 %s %s' % (bet_text(p), odds_s(p.get('odds')), BOOK.get(p.get('book'), '')), 'notes': [x for x in (n1, n2) if x],
                        'tag': ('%+.2fu' % un) if un is not None else '', 'tagcol': HIT_C if st == 'hit' else MISS_C, 'rsub': res20(p.get('odds'), st == 'hit'),
                        'rsubcol': HIT_C if st == 'hit' else MISS_C}
-                out.setdefault((sp.upper(), p.get('tier') or ''), []).append(_res_right(row, st))
-                kinds.setdefault((sp.upper(), p.get('tier') or ''), []).append(p.get('kind'))
+                out.setdefault((sp.upper(), 'trial' if trial else p.get('tier') or ''), []).append(_res_right(row, st))
+                kinds.setdefault((sp.upper(), 'trial' if trial else p.get('tier') or ''), []).append(p.get('kind'))
     g = load(os.path.join(repo, 'data', 'nhl_picks.json'), {}) or {}
-    for b in g.get('bets') or []:
+    for b in [] if trial else g.get('bets') or []:
         if b.get('date') != day or b.get('res') not in ('win', 'loss'):
             continue
         st = 'hit' if b['res'] == 'win' else 'miss'

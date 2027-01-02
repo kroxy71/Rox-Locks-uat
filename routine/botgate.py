@@ -16,6 +16,7 @@ Prints key=value lines; the last line is decision=SKIP|WAIT|POLL|GRADE|GO|DONE:
   POLL  - like WAIT but the deadline is at most 35 minutes away: run again with --poll, which pulls the repo
           every 5 minutes until KingCap's picks arrive or the deadline passes, then prints decision=GO
   GRADE - grade earlier bets and publish (set waiting), then stop: no new bets yet
+  (a weekday with at least half its games before 6 PM: the card is built at the 11:00 run, deadline 11:00)
   GO    - grade (if not done today) and build today's card now
   DONE  - today's own bets are already placed: grade only if graded_today=no, else stop
 Reads data/bot.json, data/history.json, data/cappers.json. Standard library only.
@@ -73,6 +74,17 @@ def state(repo, now):
     return kc, cp, own, graded
 
 
+def mostly_early(repo, now):
+    """Jan 2 2027 (Keith): a weekday where at least half of the games start before the 6 PM deadline (MLK Day): bet at 11:00 AM"""
+    try:
+        import early
+        G = early.games(now.date(), repo)
+        return bool(G) and 2 * sum(1 for g in G if g['t'].hour < 18) >= len(G)
+    except Exception as ex:
+        print('note: schedule not checked (%s)' % type(ex).__name__)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--now', default='')
@@ -82,6 +94,8 @@ def main():
     a = ap.parse_args()
     now = to_et(a.now) if a.now else datetime.datetime.now(ET)
     grade_slots, check_slots, dl = PLAN[now.weekday()]
+    if now.weekday() < 5 and mostly_early(a.repo, now):
+        check_slots, dl = ['11:00'] + check_slots, '11:00'
     deadline = now.replace(hour=int(dl[:2]), minute=int(dl[3:]), second=0, microsecond=0)
     slot = slot_of(now)
     kc, cp, own_today, graded_today = state(a.repo, now)
