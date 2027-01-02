@@ -267,9 +267,9 @@ def text_section(day, picks, values, recs, trial=(), parlays=True):
     L = ['OUR PICKS (Rox Locks)']
     for p in list(picks) + list(trial):
         when = ', '.join(x for x in (p.get('game'), et_time(p.get('start'))) if x)
-        L.append('[%s] %s: %s %s%s (%s %s), our chance %s%s' % (
+        L.append('[%s] %s: %s %s%s (%s %s)%s%s' % (
             p['sp'].upper(), 'ON TRIAL' if p['sp'] in ON_TRIAL else TIER.get(p.get('tier'), ''), p.get('name', ''), bet_text(p), (' [%s]' % when) if when else '', odds_s(p.get('odds')),
-            BOOK.get(p.get('book'), p.get('book') or ''), 'on trial' if p['sp'] in ON_TRIAL and p.get('kind') in ('ml', 'total') else '%d%%' % round(100 * p['p']) if p.get('p') else '?',
+            BOOK.get(p.get('book'), p.get('book') or ''), '' if p['sp'] in ON_TRIAL and p.get('kind') in ('ml', 'total') else ', our chance %s' % ('%d%%' % round(100 * p['p']) if p.get('p') else '?'),
             ('; ' + (p.get('why') or reason(p))) if (p.get('why') or reason(p)) else ''))
     if not picks and not trial:
         L.append('No picks of ours tonight: nothing passed our rules.')

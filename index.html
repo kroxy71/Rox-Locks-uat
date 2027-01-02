@@ -889,7 +889,7 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
   };
   // Dec 7: Games became Game Center; the Cappers and Bet Slip tabs were removed (old links and saved tabs land here)
   const TAB_OLD = { games: "center", cappers: "center", slip: "picks" };
-  const BUILD = "2027-01-02b";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
+  const BUILD = "2027-01-02c";   // bump on every index.html change; open pages compare this with the published copy and reload themselves
   const st = { tab: "picks", lists: {}, err: null, sel: {}, msgs: {}, checked: null, loaded: false, slips: {} };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -2445,7 +2445,7 @@ body[data-tab="picks"] #bot,body[data-tab="picks"] #side{display:none}
   const legNames = l => glAsk(l.spec, l.text).players;
   // capper bets: one line on the closed bet; inside, a line under each run of legs from the same game
   function betLines(b, det, sm, ul){
-    const holder = el("div", "gline"); holder.textContent = "Finding the game…"; sm.append(holder);
+    const holder = el("div", "gline"); holder.textContent = b.start && glShow(b) ? fmtTime(new Date(b.start)) + " ET" : "Finding the game…"; sm.append(holder);   // Jan 2 2027 (Keith): our goal picks know their start time
     const put = a => {
       const ids = Array.from(new Set(a.flat().map(g => g.id))), lis = Array.from(ul.children);
       const top = ids.length > 1 ? gamesLine(ids) : ids.length ? gameLine(GL.g[ids[0]]) : el("div", "gline", "Game not found"); const old = sm.querySelector(".gline"); if (old) old.replaceWith(top);
